@@ -1,0 +1,1827 @@
+{
+  "country": "Kyrgyzstan",
+  "sources": [
+    {
+      "id": "kg-cedaw-co-2021",
+      "kind": "pdf",
+      "title": "Concluding Observations on the Fifth Periodic Report of Kyrgyzstan",
+      "authors": [],
+      "org": "UN Committee on the Elimination of Discrimination against Women",
+      "container": "United Nations Official Document System",
+      "publisher": "United Nations",
+      "date": "2021-11-29",
+      "doc_symbol": "CEDAW/C/KGZ/CO/5",
+      "pages": "17",
+      "url": "https://documents.un.org/doc/undoc/gen/n21/351/71/pdf/n2135171.pdf",
+      "type": "UN treaty body",
+      "notes": "Official CEDAW Committee review of Kyrgyzstan (Nov 2021): 2017 domestic violence act, bride kidnapping, quotas, employment, migration, marriage."
+    },
+    {
+      "id": "kg-cedaw-inquiry-2018",
+      "kind": "pdf",
+      "title": "Inquiry concerning Kyrgyzstan under Article 8 of the Optional Protocol to the Convention on the Elimination of All Forms of Discrimination against Women",
+      "authors": [],
+      "org": "UN Committee on the Elimination of Discrimination against Women",
+      "container": "United Nations Official Document System",
+      "publisher": "United Nations",
+      "date": "2018-09-21",
+      "doc_symbol": "CEDAW/C/OP.8/KGZ/1",
+      "pages": "22",
+      "url": "https://documents.un.org/doc/undoc/gen/n18/294/30/pdf/n1829430.pdf",
+      "type": "UN treaty body",
+      "notes": "CEDAW inquiry into bride kidnapping after a 2013 submission by 14 organizations; country visit in Dec 2016 with interviews of 30+ victims, court statistics, crisis centres."
+    },
+    {
+      "id": "kg-hrw-2006",
+      "kind": "pdf",
+      "title": "Reconciled to Violence: State Failure to Stop Domestic Abuse and Abduction of Women in Kyrgyzstan",
+      "authors": [],
+      "org": "Human Rights Watch",
+      "container": "Human Rights Watch, vol. 18, no. 9 (D)",
+      "publisher": "Human Rights Watch",
+      "date": "2006-09",
+      "pages": "144",
+      "url": "https://www.hrw.org/reports/2006/kyrgyzstan0906/kyrgyzstan0906web.pdf",
+      "type": "NGO report",
+      "notes": "Field report based on interviews with survivors, Kyrgyz NGO leaders, police and officials (2005); covers 2003 domestic violence law, polygyny, crisis centres and bride kidnapping."
+    },
+    {
+      "id": "kg-loc-cs-11",
+      "kind": "html",
+      "title": "Social Structure",
+      "authors": [
+        "Curtis, Glenn E."
+      ],
+      "org": "Library of Congress, Federal Research Division",
+      "container": "Kyrgyzstan: A Country Study, edited by Glenn E. Curtis (countrystudies.us)",
+      "publisher": "GPO for the Library of Congress",
+      "date": "1996",
+      "url": "https://countrystudies.us/kyrgyzstan/11.htm",
+      "type": "country study",
+      "notes": "Public-domain Library of Congress country study (1996); section on clans, family, wedding customs and the role of women. Curtis is the volume editor."
+    },
+    {
+      "id": "kg-opcion-2018",
+      "kind": "pdf",
+      "title": "Is There a Revival of Patriarchal Traditions in Kyrgyzstan?",
+      "authors": [
+        "Tugelbaeva, Bermeta G.",
+        "Khamzayeva, Saule D.",
+        "Khamzaeva, Altynai D.",
+        "Khamzaeva, Aira D.",
+        "Khamzaeva, Dzhamilia D."
+      ],
+      "org": "",
+      "container": "Opción: Revista de Ciencias Humanas y Sociales, no. 87",
+      "publisher": "Universidad del Zulia, Facultad Experimental de Ciencias",
+      "date": "2018",
+      "pages": "15",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/7361118.pdf",
+      "type": "journal article",
+      "notes": "Open-access article by Bishkek-based (KRSU) scholars: adat, kalym and levirate, 1920s Soviet bans, Soviet-era labor, and a field survey on bride kidnapping and polygamy today. Metadata from the Dialnet record; Dialnet spells one author 'Khamzaev, Aira D.' while the PDF has 'Khamzaeva'."
+    },
+    {
+      "id": "kg-unwomen-2013",
+      "kind": "html",
+      "title": "New Law in Kyrgyzstan Toughens Penalties for Bride Kidnapping",
+      "authors": [],
+      "org": "UN Women",
+      "container": "UN Women News and Stories",
+      "publisher": "UN Women",
+      "date": "2013-02",
+      "url": "https://www.unwomen.org/en/news/stories/2013/2/new-law-in-kyrgyzstan-toughens-penalties-for-bride-kidnapping",
+      "type": "intergovernmental report",
+      "notes": "UN Women story on the 2012-2013 Criminal Code amendment; quotes Women Support Center volunteer and expert and MP Ainuru Altybaeva. Date from URL path (Feb 2013); page shows no day."
+    },
+    {
+      "id": "kg-unwomen-altybaeva-2017",
+      "kind": "html",
+      "title": "In the Words of Ainuru Altybaeva: “Bride Kidnapping Is Not a Tradition, It’s a Crime”",
+      "authors": [
+        "Altybaeva, Ainuru"
+      ],
+      "org": "UN Women",
+      "container": "UN Women News and Stories",
+      "publisher": "UN Women",
+      "date": "2017-10",
+      "url": "https://www.unwomen.org/en/news/stories/2017/10/in-the-words-of-ainuru-altybaeva",
+      "type": "intergovernmental report",
+      "notes": "First-person account by the Kyrgyz MP who initiated the law raising bride-kidnapping penalties. Date from URL path (Oct 2017)."
+    },
+    {
+      "id": "kg-rferl-2018",
+      "kind": "html",
+      "title": "Kyrgyz Bride Kidnapping Ends in Brutal Stabbing, Prompting Outrage",
+      "authors": [
+        "Toktonazarova, Nurzhan"
+      ],
+      "org": "Radio Free Europe/Radio Liberty",
+      "container": "RFE/RL",
+      "publisher": "Radio Free Europe/Radio Liberty",
+      "date": "2018-05-29",
+      "url": "https://www.rferl.org/a/kyrgyz-bride-kidnapping-ends-in-brutal-stabbing-prompting-outrage/29257873.html",
+      "type": "news",
+      "notes": "RFE/RL Kyrgyz Service report on the killing of Burulai Turdaaly Kyzy in a police precinct; interviews her father, prosecutor and police. Author and date from page metadata."
+    },
+    {
+      "id": "kg-hrw-2021",
+      "kind": "html",
+      "title": "Another Woman Killed in Scourge of Kyrgyzstan ‘Bride Kidnappings’",
+      "authors": [
+        "Sultanalieva, Syinat"
+      ],
+      "org": "Human Rights Watch",
+      "container": "Human Rights Watch Dispatches",
+      "publisher": "Human Rights Watch",
+      "date": "2021-04-09",
+      "url": "https://www.hrw.org/news/2021/04/09/another-woman-killed-scourge-kyrgyzstan-bride-kidnappings",
+      "type": "NGO report",
+      "notes": "Dispatch by HRW's Kyrgyz researcher on the abduction and killing of Aizada Kanatbekova and police inaction; links it to the 2018 Burulai case."
+    },
+    {
+      "id": "kg-hrw-2024",
+      "kind": "html",
+      "title": "Kyrgyz Police Go Unpunished for Failing to Protect Women",
+      "authors": [
+        "Sultanalieva, Syinat"
+      ],
+      "org": "Human Rights Watch",
+      "container": "Human Rights Watch Dispatches",
+      "publisher": "Human Rights Watch",
+      "date": "2024-09-16",
+      "url": "https://www.hrw.org/news/2024/09/16/kyrgyz-police-go-unpunished-failing-protect-women",
+      "type": "NGO report",
+      "notes": "Aftermath of the Kanatbekova case: 2024 court rulings acquitting the former Bishkek police chief of negligence."
+    },
+    {
+      "id": "kg-diplomat-2021",
+      "kind": "html",
+      "title": "Aizada Kanatbekova: A Young Woman Kidnapped and Murdered in Kyrgyzstan",
+      "authors": [
+        "Putz, Catherine"
+      ],
+      "org": "",
+      "container": "The Diplomat",
+      "publisher": "Diplomat Media",
+      "date": "2021-04-08",
+      "url": "https://thediplomat.com/2021/04/aizada-kanatbekova-a-young-woman-kidnapped-and-murdered-in-kyrgyzstan/",
+      "type": "news",
+      "notes": "Regional journalism on the Kanatbekova case, protests, and reactions from Kyrgyz MPs; cites a UNDP estimate of coerced marriages."
+    },
+    {
+      "id": "kg-rferl-2011",
+      "kind": "html",
+      "title": "One Year On, Kyrgyz President's Greatest Achievement May Be Yet to Come",
+      "authors": [
+        "Djumataeva, Venera"
+      ],
+      "org": "Radio Free Europe/Radio Liberty",
+      "container": "RFE/RL",
+      "publisher": "Radio Free Europe/Radio Liberty",
+      "date": "2011-06-27",
+      "url": "https://www.rferl.org/a/kyrgyzstan_president_roza_otunbaeva_stepping_/24247889.html",
+      "type": "news",
+      "notes": "Profile of Roza Otunbaeva's presidency by the director of RFE/RL's Kyrgyz Service. Author from page metadata and sign-off; date from page metadata."
+    },
+    {
+      "id": "kg-rferl-datka-2014",
+      "kind": "html",
+      "title": "Who Was Kurmanjan Datka and What Does She Mean to the Kyrgyz People?",
+      "authors": [
+        "Pannier, Bruce"
+      ],
+      "org": "Radio Free Europe/Radio Liberty",
+      "container": "Qishloq Ovozi blog, RFE/RL",
+      "publisher": "Radio Free Europe/Radio Liberty",
+      "date": "2014-12-31",
+      "url": "https://www.rferl.org/a/qishloq-ovozi-who-was-kurmanjan-datka/26770979.html",
+      "type": "news",
+      "notes": "Blog post built on an interview with Kyrgyz historian Tynchtykbek Tchoroev about the 19th-century Alai ruler Kurmanjan Datka. Date from page metadata."
+    },
+    {
+      "id": "kg-un-quotas-2021",
+      "kind": "pdf",
+      "title": "Kyrgyz Republic: Special Measures to Ensure That Gender Quotas Bring More Women into Local Politics",
+      "authors": [],
+      "org": "United Nations in Kyrgyzstan",
+      "container": "United Nations Kyrgyz Republic (kyrgyzstan.un.org)",
+      "publisher": "United Nations",
+      "date": "2021-06-02",
+      "pages": "10",
+      "url": "https://kyrgyzstan.un.org/sites/default/files/2021-08/UN%20Brief_Special%20Measures%20to%20Ensure%20Gender%20Quotas%20Bring%20More%20Women%20into%20Local%20Politics.pdf",
+      "type": "intergovernmental report",
+      "notes": "UN brief on gender quotas in national and local elections, 2005-2021 (UN Women/UNDP support). Infographic layout: some text runs out of order, only clean spans used."
+    }
+  ],
+  "quotes": [
+    {
+      "id": "kg-q01",
+      "text": "My sister experienced all of those terrible things and once she decided to finally divorce him, she was killed by her husband.",
+      "speaker": "Kamilla (pseudonym)",
+      "speaker_role": "volunteer with the Women Support Center, Bishkek NGO, sister of a bride-kidnapping victim",
+      "source_id": "kg-unwomen-2013",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "New law in Kyrgyzstan toughens penalties for bride kidnapping",
+      "paragraph": "5",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "context": "Told to UN Women in 2013 about her sister Kulipa, who was kidnapped for marriage at 19."
+    },
+    {
+      "id": "kg-q02",
+      "text": "I wanted them to know that bride kidnapping is not a beautiful Kyrgyz tradition, it is a crime. If they broke the law, they would be punished. I think it is not right to start a family out of violence.",
+      "speaker": "Ainuru Altybaeva",
+      "speaker_role": "Member of Parliament of Kyrgyzstan, initiator of the bride-kidnapping law",
+      "source_id": "kg-unwomen-altybaeva-2017",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "In the words of Ainuru Altybaeva: “Bride kidnapping is not a tradition, it’s a crime”",
+      "paragraph": "6",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "context": "Altybaeva describing her campaign in clubs, universities and the media for tougher penalties."
+    },
+    {
+      "id": "kg-q03",
+      "text": "The penalty for stealing cattle was 11 years. But the penalty for bride kidnapping was up to three years of jail sentence or just a fine.",
+      "speaker": "Ainuru Altybaeva",
+      "speaker_role": "Member of Parliament of Kyrgyzstan",
+      "source_id": "kg-unwomen-altybaeva-2017",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "In the words of Ainuru Altybaeva: “Bride kidnapping is not a tradition, it’s a crime”",
+      "paragraph": "3",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "context": "Altybaeva explaining what she found when she studied the law before drafting her amendment."
+    },
+    {
+      "id": "kg-q04",
+      "text": "I cried, I resisted, I asked them not to force me, because I was still so young. This resistance went on until 5 a.m. the next morning.",
+      "speaker": "Shoira S. (pseudonym)",
+      "speaker_role": "survivor of bride kidnapping in Bishkek (2002, aged 18), quoted by Human Rights Watch",
+      "source_id": "kg-hrw-2006",
+      "pdf_page": 119,
+      "printed_page": "115",
+      "section": "Consequences of Abduction: Physical and emotional pain and suffering",
+      "paragraph": null,
+      "era": "independence",
+      "topic": "bride-kidnapping",
+      "context": "Recalling the night she was kidnapped; interviewed by HRW in November 2005."
+    },
+    {
+      "id": "kg-q05",
+      "text": "I'm still afraid; afraid that it will happen again. I won't talk to any men. I'm afraid of everything now.",
+      "speaker": "Feruza F. (pseudonym)",
+      "speaker_role": "survivor of abduction for forced marriage, quoted by Human Rights Watch",
+      "source_id": "kg-hrw-2006",
+      "pdf_page": 120,
+      "printed_page": "116",
+      "section": "Consequences of Abduction: Physical and emotional pain and suffering",
+      "paragraph": null,
+      "era": "independence",
+      "topic": "bride-kidnapping",
+      "context": "Describing lasting trauma years after escaping; interviewed by HRW in November 2005."
+    },
+    {
+      "id": "kg-q06",
+      "text": "It's crazy that there's only a 20,000 som fine for abduction. He takes her, rapes her, and throws her out and gets just a fine",
+      "speaker": "Zhanna Saralaeva",
+      "speaker_role": "activist, Association of Women Leaders of Jalal Abad and Kaniet Crisis Center",
+      "source_id": "kg-hrw-2006",
+      "pdf_page": 124,
+      "printed_page": "120",
+      "section": "No Justice for Victims of Abduction: The law against bride-kidnapping",
+      "paragraph": null,
+      "era": "independence",
+      "topic": "bride-kidnapping",
+      "context": "Criticizing the pre-2013 Criminal Code, which allowed a fine instead of prison; interviewed by HRW in November 2005."
+    },
+    {
+      "id": "kg-q07",
+      "text": "For most serious crimes you get a jail sentence, but for abduction they give the option of a fine. Accomplices and others complicit should also get jail time",
+      "speaker": "Medina Aitieva",
+      "speaker_role": "sociologist, American University of Central Asia, Bishkek",
+      "source_id": "kg-hrw-2006",
+      "pdf_page": 124,
+      "printed_page": "120",
+      "section": "No Justice for Victims of Abduction: The law against bride-kidnapping",
+      "paragraph": null,
+      "era": "independence",
+      "topic": "bride-kidnapping",
+      "context": "Interviewed by HRW in October 2005 on weaknesses of Article 155 of the Criminal Code."
+    },
+    {
+      "id": "kg-q08",
+      "text": "We did research on how many women married by agreement and how many were kidnapped. I was surprised that some 40 percent of women in the city were kidnapped and in villages it was more like 60 percent",
+      "speaker": "Turganbubu Orunbaeva",
+      "speaker_role": "founder of the NGO Bakubat, Naryn, which helps victims of abduction",
+      "source_id": "kg-hrw-2006",
+      "pdf_page": 94,
+      "printed_page": "90",
+      "section": "Bride-kidnapping: Abductions for Forced Marriage on the Rise",
+      "paragraph": null,
+      "era": "independence",
+      "topic": "bride-kidnapping",
+      "context": "Interviewed by HRW in Naryn, November 2005; her figures are her own estimates."
+    },
+    {
+      "id": "kg-q09",
+      "text": "It's shameful that I worked for 15 years and I have nothing to show for it.",
+      "speaker": "Tursunai T. (pseudonym)",
+      "speaker_role": "survivor abducted by strangers and forced to herd their sheep, quoted by Human Rights Watch",
+      "source_id": "kg-hrw-2006",
+      "pdf_page": 123,
+      "printed_page": "119",
+      "section": "Consequences of Abduction: New brides forced to work as unpaid servants for their in-laws",
+      "paragraph": null,
+      "era": "independence",
+      "topic": "labor",
+      "context": "On the unpaid labor she did for her abductor's family before she fled; interviewed November 2005."
+    },
+    {
+      "id": "kg-q10",
+      "text": "If a man uses violence to get a wife, it's a signal that he will use violence in the future.",
+      "speaker": "Bektur Davletov",
+      "speaker_role": "intern with the Bishkek NGO Diamond",
+      "source_id": "kg-hrw-2006",
+      "pdf_page": 121,
+      "printed_page": "117",
+      "section": "Consequences of Abduction: Domestic violence",
+      "paragraph": null,
+      "era": "independence",
+      "topic": "domestic-violence",
+      "context": "Explaining the link between kidnapping and later domestic violence; interviewed by HRW in October 2005."
+    },
+    {
+      "id": "kg-q11",
+      "text": "Abduction, it's just called this. Ninety-nine percent of women agree to the kidnapping.",
+      "speaker": "Senior police officer, Jalal Abad City Police Department (name withheld)",
+      "speaker_role": "Kyrgyz police official, quoted by Human Rights Watch",
+      "source_id": "kg-hrw-2006",
+      "pdf_page": 125,
+      "printed_page": "121",
+      "section": "No Justice for Victims of Abduction: The law not enforced",
+      "paragraph": null,
+      "era": "independence",
+      "topic": "bride-kidnapping",
+      "context": "Example of police attitudes recorded by HRW in November 2005; shows why victims rarely saw cases pursued."
+    },
+    {
+      "id": "kg-q12",
+      "text": "I can't stop thinking how it could have been me or any young Kyrgyz woman walking down the street that morning.",
+      "speaker": "Syinat Sultanalieva",
+      "speaker_role": "Kyrgyz researcher, Europe and Central Asia Division, Human Rights Watch",
+      "source_id": "kg-hrw-2021",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Another Woman Killed in Scourge of Kyrgyzstan ‘Bride Kidnappings’",
+      "paragraph": "2",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "context": "Written days after Aizada Kanatbekova was abducted in Bishkek and killed in April 2021."
+    },
+    {
+      "id": "kg-q13",
+      "text": "And how many beaten, raped? How long will this last?",
+      "speaker": "Aisuluu Mamashova",
+      "speaker_role": "Member of Parliament (Ata Meken faction)",
+      "source_id": "kg-diplomat-2021",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Aizada Kanatbekova: A Young Woman Kidnapped and Murdered in Kyrgyzstan",
+      "paragraph": "13",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "context": "Speaking in parliament after the April 2021 killing of Aizada Kanatbekova."
+    },
+    {
+      "id": "kg-q14",
+      "text": "The police officers showed negligence and did not fulfill their assigned duties",
+      "speaker": "Mambetaly Turdumamatov",
+      "speaker_role": "district prosecutor, Chui province",
+      "source_id": "kg-rferl-2018",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Kyrgyz Bride Kidnapping Ends in Brutal Stabbing, Prompting Outrage",
+      "paragraph": "17",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "context": "Told RFE/RL after Burulai Turdaaly Kyzy was stabbed to death inside a police precinct in May 2018."
+    },
+    {
+      "id": "kg-q15",
+      "text": "This time, I want to set an example in our part of the world that it is possible to say 'goodbye' to power. You can step away from power.",
+      "speaker": "Roza Otunbaeva",
+      "speaker_role": "President of Kyrgyzstan (2010-2011)",
+      "source_id": "kg-rferl-2011",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "One Year On, Kyrgyz President's Greatest Achievement May Be Yet to Come",
+      "paragraph": "45",
+      "era": "today",
+      "topic": "leadership",
+      "context": "Said in Vienna in June 2011, reaffirming that she would not run again and would leave office."
+    },
+    {
+      "id": "kg-q16",
+      "text": "in the case of Kurmanjan, it's a reminder that a wife, a woman, could lead her nation.",
+      "speaker": "Tynchtykbek Tchoroev",
+      "speaker_role": "Kyrgyz historian, Kyrgyz National University",
+      "source_id": "kg-rferl-datka-2014",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Who Was Kurmanjan Datka and What Does She Mean to the Kyrgyz People?",
+      "paragraph": "18",
+      "era": "pre-soviet",
+      "topic": "leadership",
+      "context": "Interviewed by RFE/RL in 2014 about the 19th-century Alai ruler Kurmanjan Datka."
+    },
+    {
+      "id": "kg-q17",
+      "text": "the main message of the life of Kurmanjan, a hero of freedom for the Kyrgyz women.",
+      "speaker": "Tynchtykbek Tchoroev",
+      "speaker_role": "Kyrgyz historian, Kyrgyz National University",
+      "source_id": "kg-rferl-datka-2014",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Who Was Kurmanjan Datka and What Does She Mean to the Kyrgyz People?",
+      "paragraph": "9",
+      "era": "pre-soviet",
+      "topic": "marriage",
+      "context": "Describing Kurmanjan Datka's insistence on marrying for love."
+    },
+    {
+      "id": "kg-q18",
+      "text": "The Committee concludes that women in the State party do not enjoy the same right as men to freely choose a spouse and to enter into marriage only with their free and full consent.",
+      "speaker": "CEDAW Committee",
+      "speaker_role": "UN Committee on the Elimination of Discrimination against Women",
+      "source_id": "kg-cedaw-inquiry-2018",
+      "pdf_page": 14,
+      "printed_page": null,
+      "section": "VII. Legal findings: B. Violations of rights under the Convention",
+      "paragraph": "73",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "context": "Legal finding of the 2018 inquiry into bride kidnapping in Kyrgyzstan."
+    }
+  ],
+  "facts": [
+    {
+      "id": "kg-f01",
+      "era": "pre-soviet",
+      "topic": "nomadic-life",
+      "date": null,
+      "claim": "In traditional nomadic Kyrgyz society women had set roles but, outside the religious elite, were not secluded; the herding economy made them close to equal partners in work.",
+      "source_id": "kg-loc-cs-11",
+      "passage": "In traditional Kyrgyz society, women had assigned roles, although only the religious elite sequestered women as was done in other Muslim societies. Because of the demands of the nomadic economy, women worked as virtual equals with men, having responsibility for chores such as milking as well as child-rearing and the preparation and storage of food.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Social Structure",
+      "paragraph": "1"
+    },
+    {
+      "id": "kg-f02",
+      "era": "pre-soviet",
+      "topic": "oral-tradition",
+      "date": null,
+      "claim": "Kyrgyz oral literature tells of Janyl-myrza, a young woman who led her tribe to freedom.",
+      "source_id": "kg-loc-cs-11",
+      "passage": "Kyrgyz oral literature includes the story of Janyl-myrza, a young woman who led her tribe to liberation from the enemy when no man in the tribe could do so.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Social Structure",
+      "paragraph": "1"
+    },
+    {
+      "id": "kg-f03",
+      "era": "pre-soviet",
+      "topic": "adat",
+      "date": null,
+      "claim": "Customary law (adat) from tribal times included bride kidnapping, bride price (kalym), levirate and sororate, and gave women lower status than men.",
+      "source_id": "kg-opcion-2018",
+      "passage": "Many adat (Customary law of certain Moslem peoples) rules established in tribal times (blood vengeance, bride kidnapping, kalym paying, levirate, sororate) indicate that women's status was generally much lower than the man's status, besides, she was limited to rights.",
+      "pdf_page": 5,
+      "printed_page": null,
+      "section": "4. Results",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f04",
+      "era": "pre-soviet",
+      "topic": "adat",
+      "date": null,
+      "claim": "Under adat the fine for killing a woman was half the fine for killing a man.",
+      "source_id": "kg-opcion-2018",
+      "passage": "woman was considered as a half man in a nomadic society, as indicated by the adat rules of that time, establishing a fine for killing a woman equal to half the fine for killing a man.",
+      "pdf_page": 5,
+      "printed_page": null,
+      "section": "4. Results",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f05",
+      "era": "pre-soviet",
+      "topic": "dress",
+      "date": null,
+      "claim": "Nomadic Kyrgyz women did not wear the veil and mixed freely with men, a result of the moving herding life.",
+      "source_id": "kg-opcion-2018",
+      "passage": "Women from the nomadic tribes did not wear a veil and communicated freely with men. Nevertheless, this was a forced situation, conditioned by their travelling lifestyle",
+      "pdf_page": 5,
+      "printed_page": null,
+      "section": "4. Results",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f06",
+      "era": "pre-soviet",
+      "topic": "property",
+      "date": null,
+      "claim": "Under Kyrgyz customary law only men held property rights; women were under the guardianship of husbands, fathers or brothers.",
+      "source_id": "kg-opcion-2018",
+      "passage": "Kyrgyz customary law analysis revealed that the holder of property rights was always a man; women did not have these rights. They were in the custody of their husbands, fathers or brothers.",
+      "pdf_page": 6,
+      "printed_page": null,
+      "section": "4. Results",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f07",
+      "era": "pre-soviet",
+      "topic": "bride-kidnapping",
+      "date": null,
+      "claim": "NGO leaders and sociologists who studied the history of Kyrgyz marriage say arranged marriage was the tradition and abduction was rare.",
+      "source_id": "kg-hrw-2006",
+      "passage": "NGO leaders and sociologists who have carefully examined marriage practices common during the country's history argue that arranged marriage is in fact the tradition in Kyrgyzstan and that, historically, abduction was rare",
+      "pdf_page": 91,
+      "printed_page": "87",
+      "section": "Bride-kidnapping: Background",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f08",
+      "era": "pre-soviet",
+      "topic": "bride-kidnapping",
+      "date": null,
+      "claim": "Ala kachuu traditionally took three forms (elopement, staged kidnapping, real abduction); real abduction without the woman's consent was rare because it could start feuds between families.",
+      "source_id": "kg-opcion-2018",
+      "passage": "Only the third type was a real kidnapping without the girl's consent. People went in for it on a rare occasion because it could cause a conflict between families",
+      "pdf_page": 3,
+      "printed_page": null,
+      "section": "2. Literature Review",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f09",
+      "era": "pre-soviet",
+      "topic": "marriage",
+      "date": null,
+      "claim": "Kurmanjan Datka was married off to a man she did not want and fled back to her family, a serious break with custom.",
+      "source_id": "kg-rferl-datka-2014",
+      "passage": "She was given in marriage to a man she did not want and she fled back to her family. Such a thing is not heard of even today in the arranged marriages of people in the sedentary parts of Central Asia",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Who Was Kurmanjan Datka and What Does She Mean to the Kyrgyz People?",
+      "paragraph": "7"
+    },
+    {
+      "id": "kg-f10",
+      "era": "pre-soviet",
+      "topic": "leadership",
+      "date": "1832",
+      "claim": "Kurmanjan married Alymbek Datka, a man she loved, in 1832.",
+      "source_id": "kg-rferl-datka-2014",
+      "passage": "Kurmanjan's decision to marry a man she loved was also not the custom, though in her case the affection was reciprocated by Alymbek Datka (1799-1862), the son of Asan-biy from the tribe of Bargy, a part of the Kyrgyz tribe of Adygene, whom she married in 1832.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Who Was Kurmanjan Datka and What Does She Mean to the Kyrgyz People?",
+      "paragraph": "8"
+    },
+    {
+      "id": "kg-f11",
+      "era": "pre-soviet",
+      "topic": "leadership",
+      "date": null,
+      "claim": "After her husband's assassination Kurmanjan became datka (ruler), with her authority approved by the Kokand khan and the emir of Bukhara.",
+      "source_id": "kg-rferl-datka-2014",
+      "passage": "After her powerful husband's assassination, Kurmanjan became datka, a transfer of power approved not only by the Kokand khan, who ruled lands that included Osh and Kurmanjan's homeland in the Alai Mountains, but also by Muzaffar, the emir of Bukhara",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Who Was Kurmanjan Datka and What Does She Mean to the Kyrgyz People?",
+      "paragraph": "11"
+    },
+    {
+      "id": "kg-f12",
+      "era": "pre-soviet",
+      "topic": "leadership",
+      "date": null,
+      "claim": "The Russians gave her the title 'queen of the Alai'; historian Tynchtykbek Tchoroev says she was also a tool for keeping the Kyrgyz at peace under colonial rule.",
+      "source_id": "kg-rferl-datka-2014",
+      "passage": "Tynch notes that while the Russians treated Kurmanjan with respect and even bestowed the title \"tsaritsa Alaia\" (queen of the Alai) on her, she was still \"one of the tools to persuade the other Kyrgyz people in that region to live in peace within the framework of colonial Russia.\"",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Who Was Kurmanjan Datka and What Does She Mean to the Kyrgyz People?",
+      "paragraph": "20"
+    },
+    {
+      "id": "kg-f13",
+      "era": "early-soviet",
+      "topic": "kalym",
+      "date": "1921",
+      "claim": "In 1921 a Soviet decree for Turkestan banned kalym (bride price) and polygamy as harmful survivals of clan life.",
+      "source_id": "kg-opcion-2018",
+      "passage": "in 1921 the Turkestan Commission of All-Russian Central Executive Committee issued a Decree on the Prohibition of Kalym and Polygamy, declaring that these customs were harmful vestiges of the patrimonial lifestyle, against which people should fight.",
+      "pdf_page": 2,
+      "printed_page": null,
+      "section": "2. Literature Review",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f14",
+      "era": "early-soviet",
+      "topic": "legal-equality",
+      "date": null,
+      "claim": "Early constitutions of the Soviet Central Asian republics, including Kyrgyzstan, made resisting women's emancipation a punishable offense.",
+      "source_id": "kg-opcion-2018",
+      "passage": "This provision established that resistance to the actual emancipation of women (giving minors in marriage, kalym, organized resistance to women's involvement in agriculture, industrial production, education, public administration and socio-political life) shall be punishable by law.",
+      "pdf_page": 3,
+      "printed_page": null,
+      "section": "2. Literature Review",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f15",
+      "era": "early-soviet",
+      "topic": "zhenotdel",
+      "date": "1926",
+      "claim": "Party women's departments handled family and marriage cases; in 1926, 148 Kyrgyz were taken to court for accepting kalym or forcing women into marriage.",
+      "source_id": "kg-opcion-2018",
+      "passage": "The women's departments, established by the party bodies, considered court cases and appeals involving the family-marriage and domestic relations. As a result, 148 Kyrgyz people were brought up before the court in 1926 for accepting the kalym and for forced a woman into marriage.",
+      "pdf_page": 3,
+      "printed_page": null,
+      "section": "2. Literature Review",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f16",
+      "era": "early-soviet",
+      "topic": "emancipation",
+      "date": "1917",
+      "claim": "After 1917 the Soviet state pushed women's emancipation by force and persuasion: campaigns against the veil, literacy drives and work for women.",
+      "source_id": "kg-opcion-2018",
+      "passage": "The Soviet government began pursuing a policy of violent and non-violent emancipation of women after the Revolution of 1917. Agitation among women for stopping wearing veils, educational measures taken to eliminate their illiteracy, and small business opened for women have generally a favorable effect on the growth of women's self-awareness.",
+      "pdf_page": 6,
+      "printed_page": null,
+      "section": "4. Results",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f17",
+      "era": "early-soviet",
+      "topic": "collectivization",
+      "date": "1930s",
+      "claim": "Most Kyrgyz stayed nomadic until forced collectivization in the 1930s moved them into settlements and collective farms.",
+      "source_id": "kg-loc-cs-11",
+      "passage": "The majority of Kyrgyz continued a nomadic lifestyle until the Soviet campaigns of forcible collectivization forced them first into transitional settlements and then into cities and towns or state and collective farms in the 1930s.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Social Structure",
+      "paragraph": "1"
+    },
+    {
+      "id": "kg-f18",
+      "era": "late-soviet",
+      "topic": "labor",
+      "date": null,
+      "claim": "By about 1990 women were almost half of Soviet workers but were concentrated in low-paid fields such as health and social services.",
+      "source_id": "kg-opcion-2018",
+      "passage": "although the number of Soviet women participating in production reached almost 50% by the beginning of the 1990s, women worked mainly in lower-paying industries. For example, 82% of women worked in public health and social services",
+      "pdf_page": 6,
+      "printed_page": null,
+      "section": "4. Results",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f19",
+      "era": "late-soviet",
+      "topic": "labor",
+      "date": null,
+      "claim": "Soviet women earned 30 to 35 percent less than men and met a 'glass ceiling'.",
+      "source_id": "kg-opcion-2018",
+      "passage": "Moreover, women lagged behind men in wages by 30-35%. In the Soviet era, women's emancipation was not without barriers alike those known in the literature as the Glass Ceiling Phenomenon.",
+      "pdf_page": 6,
+      "printed_page": null,
+      "section": "4. Results",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f20",
+      "era": "late-soviet",
+      "topic": "leadership",
+      "date": null,
+      "claim": "In Soviet Kyrgyzstan women in top posts (Central Committee, ministers, plant directors) were rare.",
+      "source_id": "kg-opcion-2018",
+      "passage": "In Kyrgyzstan, for example, invisible gender boundaries led to the situation, when a woman working at a senior management level (for example, as a member of the Central Committee of the Communist Party, minister, Plant Superintendant, etc.) was a quite rare thing to see.",
+      "pdf_page": 6,
+      "printed_page": null,
+      "section": "4. Results",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f21",
+      "era": "late-soviet",
+      "topic": "bride-kidnapping",
+      "date": null,
+      "claim": "Soviet repression, propaganda and prosecution cut real bride kidnappings, leaving mostly staged ones.",
+      "source_id": "kg-opcion-2018",
+      "passage": "The most severe behavioral forms, such as the tradition of bride kidnapping, were subjected to political repressions, propaganda and criminal prosecution. This significantly reduced the number of real cases and led to the practice of imitating the kidnapping.",
+      "pdf_page": 12,
+      "printed_page": null,
+      "section": "5. Discussion",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f22",
+      "era": "late-soviet",
+      "topic": "bride-kidnapping",
+      "date": null,
+      "claim": "The director of the Sezim Crisis Centre told UN investigators that bride kidnapping was not criminalized in the Soviet era, so it came to be seen as harmless.",
+      "source_id": "kg-cedaw-inquiry-2018",
+      "passage": "The Director of the Sezim Crisis Centre in Bishkek informed the designated members that, during the Soviet era, bride kidnapping was not criminalized, which led to the perception that it was a harmless tradition.",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": "VI. Findings of fact: A. Gender stereotypes and sociocultural context of bride kidnapping",
+      "paragraph": "23"
+    },
+    {
+      "id": "kg-f23",
+      "era": "late-soviet",
+      "topic": "bride-kidnapping",
+      "date": null,
+      "claim": "A 2004 village survey found non-consensual kidnapping rose across generations: 27% of women aged 76+, 47% of those 36-56, and 63% of those 16-25.",
+      "source_id": "kg-hrw-2006",
+      "passage": "63 percent of married women and girls ages 16 to 25 had been kidnapped without their consent, compared to 47 percent of married women ages 36 to 56, and only 27 percent of married women aged 76 or older.",
+      "pdf_page": 94,
+      "printed_page": "90",
+      "section": "Bride-kidnapping: Abductions for Forced Marriage on the Rise",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f24",
+      "era": "independence",
+      "topic": "leadership",
+      "date": "1991",
+      "claim": "In the first years of independence women in Kyrgyzstan held senior posts, including state procurator, education minister, ambassador to the US and foreign minister.",
+      "source_id": "kg-loc-cs-11",
+      "passage": "In modern times, especially in the first years of independence, women have played more prominent roles in Kyrgyzstan than elsewhere in Central Asia. Since 1991 women have occupied the positions of state procurator (the top law enforcement official in the national government), minister of education, ambassador to the United States and Canada, and minister of foreign affairs.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Social Structure",
+      "paragraph": "1"
+    },
+    {
+      "id": "kg-f25",
+      "era": "independence",
+      "topic": "bride-kidnapping",
+      "date": null,
+      "claim": "A member of parliament told UN investigators that after the Soviet collapse a 'lost generation' of men turned to bride kidnapping to assert masculinity and identity.",
+      "source_id": "kg-cedaw-inquiry-2018",
+      "passage": "A member of parliament explained that, after the collapse of the Soviet Union, a \"lost generation\" of Kyrgyz men had sought reaffirmation of their masculinity and cultural identity in practices such as bride kidnapping.",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": "VI. Findings of fact: A. Gender stereotypes and sociocultural context of bride kidnapping",
+      "paragraph": "23"
+    },
+    {
+      "id": "kg-f26",
+      "era": "independence",
+      "topic": "polygamy",
+      "date": null,
+      "claim": "Research by the Soros Foundation-Kyrgyzstan found polygyny increased after independence.",
+      "source_id": "kg-hrw-2006",
+      "passage": "Recent research conducted by the Soros Foundation-Kyrgyzstan found that polygyny has been on the increase in Kyrgyzstan since the country attained independence",
+      "pdf_page": 14,
+      "printed_page": "10",
+      "section": "Background: Increased prevalence of polygyny",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f27",
+      "era": "independence",
+      "topic": "polygamy",
+      "date": null,
+      "claim": "Up to 40 percent of women seeking help at crisis centers had problems tied to unregistered polygynous marriages.",
+      "source_id": "kg-hrw-2006",
+      "passage": "The report stated that up to 40 percent of women who have appealed to women's crisis centers for assistance complained of problems associated with their having been in unregistered, polygynous marriages",
+      "pdf_page": 15,
+      "printed_page": "11",
+      "section": "Background: Increased prevalence of polygyny",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f28",
+      "era": "independence",
+      "topic": "poverty",
+      "date": null,
+      "claim": "Poverty after independence kept many women from leaving violent or forced marriages.",
+      "source_id": "kg-hrw-2006",
+      "passage": "As described below, poverty is frequently cited in explanations for violence against women, and women's poverty is an important factor that inhibits women from leaving violent or forced marriages.",
+      "pdf_page": 8,
+      "printed_page": "4",
+      "section": "Background: Political and economic development in Kyrgyzstan",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f29",
+      "era": "independence",
+      "topic": "ngos",
+      "date": null,
+      "claim": "By 2006 more than a dozen women's rights groups across Kyrgyzstan worked on domestic violence.",
+      "source_id": "kg-hrw-2006",
+      "passage": "There are more than a dozen active women's rights groups, located all over Kyrgyzstan, that are engaged in a variety of ways with the problem of domestic violence.",
+      "pdf_page": 15,
+      "printed_page": "11",
+      "section": "Background: Women's rights NGOs, crisis centers and shelters",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f30",
+      "era": "independence",
+      "topic": "ngos",
+      "date": "1998",
+      "claim": "The Sezim Crisis Centre in Bishkek, founded in 1998, had helped more than 4,000 victims of gender-based violence by the time of the 2016 UN visit.",
+      "source_id": "kg-cedaw-inquiry-2018",
+      "passage": "According to the Director of the Sezim Crisis Centre, more than 4,000 victims of gender-based violence have received assistance at the centre since its establishment in 1998.",
+      "pdf_page": 10,
+      "printed_page": null,
+      "section": "VI. Findings of fact: G. Access to remedies, protection and rehabilitation for victims of bride kidnapping",
+      "paragraph": "51"
+    },
+    {
+      "id": "kg-f31",
+      "era": "independence",
+      "topic": "bride-kidnapping",
+      "date": null,
+      "claim": "Bride kidnapping was already a crime under Article 155 of the Criminal Code before the 2013 reform.",
+      "source_id": "kg-hrw-2006",
+      "passage": "Bride-kidnapping is illegal in Kyrgyzstan. Article 155 of the Criminal Code outlaws non-consensual marriage by abduction.",
+      "pdf_page": 123,
+      "printed_page": "119",
+      "section": "No Justice for Victims of Abduction: The law against bride-kidnapping",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f32",
+      "era": "independence",
+      "topic": "bride-kidnapping",
+      "date": null,
+      "claim": "Expert estimates of the share of marriages that began with kidnapping ranged from about 30 percent to as much as 80 percent in some areas.",
+      "source_id": "kg-hrw-2006",
+      "passage": "Some put the figure at about 30 percent of all marriages and others say that in some areas up to 80 percent of marriages take place through kidnapping.",
+      "pdf_page": 93,
+      "printed_page": "89",
+      "section": "Bride-kidnapping: Abductions for Forced Marriage on the Rise",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f33",
+      "era": "independence",
+      "topic": "bride-kidnapping",
+      "date": null,
+      "claim": "Sociologists from the American University of Central Asia estimated that 35-45 percent of married ethnic Kyrgyz women had been married against their will through kidnapping.",
+      "source_id": "kg-hrw-2006",
+      "passage": "35-45 per cent of married ethnic Kyrgyz women are married against their will as a result of bride-kidnapping",
+      "pdf_page": 94,
+      "printed_page": "90",
+      "section": "Bride-kidnapping: Abductions for Forced Marriage on the Rise",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f34",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2003",
+      "claim": "In 2003 Kyrgyzstan adopted a domestic violence law drafted with major input from local women's groups after years of lobbying.",
+      "source_id": "kg-hrw-2006",
+      "passage": "In 2003 the government adopted the Law on Social-Legal Protection from Domestic Violence, the result of years of lobbying by local women's rights groups, which contributed significantly to drafting the law.",
+      "pdf_page": 40,
+      "printed_page": "36",
+      "section": "Redress: The laws on domestic violence",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f35",
+      "era": "today",
+      "topic": "parliament",
+      "date": "2006-03-22",
+      "claim": "On 22 March 2006 President Bakiev decreed at least 30 percent women in central and local government.",
+      "source_id": "kg-hrw-2006",
+      "passage": "President Bakiev took an important step toward promoting the role of women in public life by signing a decree on March 22, 2006, to achieve greater gender parity in government by ensuring at least 30 percent female representation in central and local government",
+      "pdf_page": 11,
+      "printed_page": "7",
+      "section": "Background: The subordination of women in Kyrgyz society",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f36",
+      "era": "today",
+      "topic": "parliament",
+      "date": "2007",
+      "claim": "Gender quotas in parliamentary elections raised women's share of parliament from zero in 2005 to 25.5 percent in 2007.",
+      "source_id": "kg-un-quotas-2021",
+      "passage": "The use of gender quotas in parliamentarian elections was an undoubtedly effective measure, having increased the representation of women in the parliament from zero in 2005 to 25.5 percent in 2007.",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": "Actions and measures the country has taken to promote women's participation in public life and decision-making",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f37",
+      "era": "today",
+      "topic": "parliament",
+      "date": null,
+      "claim": "The quota requires at least 30 percent women on party lists for parliament and reserves 30 percent of local council seats for women.",
+      "source_id": "kg-un-quotas-2021",
+      "passage": "Gender representation in the political sphere is guaranteed with a quota that women make up at least 30% of parties' lists of candidates to Parliament and that 30 % of mandates on local councils be reserved for women deputies.",
+      "pdf_page": 3,
+      "printed_page": null,
+      "section": "Women representation in Parliament and Local Councils",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f38",
+      "era": "today",
+      "topic": "parliament",
+      "date": null,
+      "claim": "Parties weakened the quota by removing women from lists after registration and after elections.",
+      "source_id": "kg-un-quotas-2021",
+      "passage": "Parties were able to avoid the full impact of the gender quota by pushing women candidates off the lists post-CEC-registration and again post-election.",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": "Actions and measures the country has taken to promote women's participation in public life and decision-making",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f39",
+      "era": "today",
+      "topic": "parliament",
+      "date": "2021",
+      "claim": "In 2021 women held 15 percent of seats in the Zhogorku Kenesh, and a new mixed electoral system was set to cut the candidate quota from 30 to 18 percent.",
+      "source_id": "kg-cedaw-co-2021",
+      "passage": "The low representation of women in the Zhogorku Kenesh (15 per cent) and in local councils, and the introduction of the mixed electoral system, which will lower the quota for women candidates from 30 to 18 per cent",
+      "pdf_page": 8,
+      "printed_page": null,
+      "section": "Participation in political and public life",
+      "paragraph": "25 (a)"
+    },
+    {
+      "id": "kg-f40",
+      "era": "today",
+      "topic": "leadership",
+      "date": "2010",
+      "claim": "A 2010 referendum confirmed Roza Otunbaeva as president, the first woman to lead a post-Soviet Central Asian state.",
+      "source_id": "kg-rferl-2011",
+      "passage": "It was one year ago that a nationwide referendum overwhelmingly approved Roza Otunbaeva as president of Kyrgyzstan, making her the first woman leader of a post-Soviet country in Central Asia",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "One Year On, Kyrgyz President's Greatest Achievement May Be Yet to Come",
+      "paragraph": "1"
+    },
+    {
+      "id": "kg-f41",
+      "era": "today",
+      "topic": "leadership",
+      "date": "2010",
+      "claim": "The 14-member interim government formed in 2010 chose Otunbaeva as its leader because of her experience as foreign minister and ambassador.",
+      "source_id": "kg-rferl-2011",
+      "passage": "Otunbaeva was chosen for the job by the 14 members of a hastily formed interim government -- all of whom were active opposition politicians -- because of her experience as foreign minister and ambassador to Washington and London, among other places.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "One Year On, Kyrgyz President's Greatest Achievement May Be Yet to Come",
+      "paragraph": "11"
+    },
+    {
+      "id": "kg-f42",
+      "era": "today",
+      "topic": "leadership",
+      "date": "2011",
+      "claim": "Otunbaeva pledged not to run again and to leave office voluntarily.",
+      "source_id": "kg-rferl-2011",
+      "passage": "She has said she will not run in the next presidential election scheduled to be held in the fall and will leave office voluntarily",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "One Year On, Kyrgyz President's Greatest Achievement May Be Yet to Come",
+      "paragraph": "43"
+    },
+    {
+      "id": "kg-f43",
+      "era": "today",
+      "topic": "leadership",
+      "date": "2010-12-28",
+      "claim": "By Otunbaeva's decree of 28 December 2010, 2011 was named the Year of Kurmanjan Datka for her 200th birth anniversary.",
+      "source_id": "kg-rferl-datka-2014",
+      "passage": "It is interesting to mention that in accordance with the decree signed by Otunbaeva on December 28, 2010, 2011 was declared the Year of Kurmanjan Datka in Kyrgyzstan in honor of the 200th anniversary of her birth.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Who Was Kurmanjan Datka and What Does She Mean to the Kyrgyz People?",
+      "paragraph": "29"
+    },
+    {
+      "id": "kg-f44",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2012-12-20",
+      "claim": "Parliament approved tougher penalties for bride kidnapping on 20 December 2012.",
+      "source_id": "kg-unwomen-2013",
+      "passage": "In a step in the right direction, on 20 December 2012, the Parliament approved legislation toughening the penalty for the widely-practiced custom of bride-kidnapping.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "New law in Kyrgyzstan toughens penalties for bride kidnapping",
+      "paragraph": "9"
+    },
+    {
+      "id": "kg-f45",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2013-01-26",
+      "claim": "President Almazbek Atambayev signed the Criminal Code amendment on 26 January 2013.",
+      "source_id": "kg-unwomen-2013",
+      "passage": "The President of Kyrgyzstan, Almazbek Atambayev, gave the amendment to the Criminal Code his official approval on 26 January 2013.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "New law in Kyrgyzstan toughens penalties for bride kidnapping",
+      "paragraph": "10"
+    },
+    {
+      "id": "kg-f46",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2013",
+      "claim": "The 2013 law raised the maximum sentence to 10 years for kidnapping a girl under 17 for marriage and 7 years for an adult woman.",
+      "source_id": "kg-cedaw-inquiry-2018",
+      "passage": "In 2013, the maximum penalties were increased to 10 years' imprisonment for the abduction for forced marriage of a person under the age of 17 years (article 154 (2)) and to seven years' imprisonment for the kidnapping of a person over that age (article 155 (2)).",
+      "pdf_page": 3,
+      "printed_page": null,
+      "section": "V. Legal framework on bride kidnapping in Kyrgyzstan",
+      "paragraph": "15"
+    },
+    {
+      "id": "kg-f47",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2013",
+      "claim": "The NGO Women Support Centre estimated at least 11,800 abductions of women and girls a year, with over 2,000 reported rapes.",
+      "source_id": "kg-unwomen-2013",
+      "passage": "According to data by the NGO Women Support Centre, which works to eliminate violence against women, there are at least 11,800 cases of forced abduction of women and girls every year in Kyrgyzstan, with more than 2,000 of those girls reported being raped as well",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "New law in Kyrgyzstan toughens penalties for bride kidnapping",
+      "paragraph": "7"
+    },
+    {
+      "id": "kg-f48",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2013",
+      "claim": "According to the Women Support Centre, only one in 700 cases was pursued by the justice system.",
+      "source_id": "kg-unwomen-2013",
+      "passage": "Only one out of 700 cases is pursued by the justice sector, says Rimma Sultanova, an expert with the Women Support Centre, a statistic emblematic she says of the ineffective law enforcement and justice sector.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "New law in Kyrgyzstan toughens penalties for bride kidnapping",
+      "paragraph": "8"
+    },
+    {
+      "id": "kg-f49",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2013-11-29",
+      "claim": "On 29 November 2013, 14 organizations asked the CEDAW Committee to investigate Kyrgyzstan's failure to stop bride kidnapping.",
+      "source_id": "kg-cedaw-inquiry-2018",
+      "passage": "On 29 November 2013, the Committee on the Elimination of Discrimination against Women received information from 14 organizations pursuant to article 8 of the Optional Protocol to the Convention on the Elimination of All Forms of Discrimination against Women.",
+      "pdf_page": 1,
+      "printed_page": null,
+      "section": "I. Introduction",
+      "paragraph": "1"
+    },
+    {
+      "id": "kg-f50",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": null,
+      "claim": "Of 197 bride-kidnapping cases opened under Article 155 in 2011-2016, 112 reached court; 38 people were convicted in 2015 and 27 in 2016.",
+      "source_id": "kg-cedaw-inquiry-2018",
+      "passage": "of the 197 criminal cases initiated under article 155 of the Criminal Code from 2011 to 2016, 112 were referred to the courts, 26 were terminated upon withdrawal of the complaint and 32 were suspended because the accused had evaded criminal proceedings; 38 perpetrators were convicted in 2015 and 27 in 2016.",
+      "pdf_page": 7,
+      "printed_page": null,
+      "section": "VI. Findings of fact: E. Role of the judiciary and law enforcement agencies in investigating, prosecuting and punishing cases of bride kidnapping",
+      "paragraph": "33"
+    },
+    {
+      "id": "kg-f51",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": null,
+      "claim": "UN investigators reported about 12,000 bride kidnappings a year, though the practice was not widespread in Soviet times.",
+      "source_id": "kg-cedaw-inquiry-2018",
+      "passage": "While bride kidnapping was not widespread during Soviet times, the number of cases per year is currently estimated at 12,000.",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": "VI. Findings of fact: A. Gender stereotypes and sociocultural context of bride kidnapping",
+      "paragraph": "23"
+    },
+    {
+      "id": "kg-f52",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2016",
+      "claim": "In a 2016 UNFPA and UN Women national survey about 80 percent opposed bride kidnapping.",
+      "source_id": "kg-cedaw-inquiry-2018",
+      "passage": "In a national survey conducted by the United Nations Population Fund and the United Nations Entity for Gender Equality and the Empowerment of Women (UN-Women) in 2016, approximately 80 per cent of the respondents opposed bride kidnapping",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": "VI. Findings of fact: A. Gender stereotypes and sociocultural context of bride kidnapping",
+      "paragraph": "20"
+    },
+    {
+      "id": "kg-f53",
+      "era": "today",
+      "topic": "ngos",
+      "date": "2016",
+      "claim": "Of 13 NGO crisis centres in an association supporting survivors, only seven were working in 2016 because of lack of funds.",
+      "source_id": "kg-cedaw-inquiry-2018",
+      "passage": "An association of 13 non-governmental crisis centres provides social and legal support to victims of gender-based violence. However, only seven were operational at the time of the visit, owing to limited funding.",
+      "pdf_page": 10,
+      "printed_page": null,
+      "section": "VI. Findings of fact: G. Access to remedies, protection and rehabilitation for victims of bride kidnapping",
+      "paragraph": "52"
+    },
+    {
+      "id": "kg-f54",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2017-04-27",
+      "claim": "A new Act on Protection and Defence against Domestic Violence was adopted on 27 April 2017, along with harsher penalties for kidnapping girls and women into child or forced marriage.",
+      "source_id": "kg-cedaw-co-2021",
+      "passage": "The Committee welcomes the adoption of the Act on Protection and Defence against Domestic Violence (Act No. 63 of 27 April 2017) and the introduction of more severe penalties for bride kidnapping of women and girls for the purposes of child marriage and forced marriage.",
+      "pdf_page": 5,
+      "printed_page": null,
+      "section": "Gender-based violence against women and harmful practices",
+      "paragraph": "21"
+    },
+    {
+      "id": "kg-f55",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2021",
+      "claim": "The CEDAW Committee noted a spike in domestic violence during the COVID-19 lockdown and continuing bride kidnapping.",
+      "source_id": "kg-cedaw-co-2021",
+      "passage": "However, the Committee remains concerned about the high incidence of gender-based violence against women in the State party, including the spike in domestic violence during the lockdown in the context of the coronavirus disease (COVID-19) pandemic, and the persistence of the harmful practice of bride kidnapping.",
+      "pdf_page": 5,
+      "printed_page": null,
+      "section": "Gender-based violence against women and harmful practices",
+      "paragraph": "21"
+    },
+    {
+      "id": "kg-f56",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2021",
+      "claim": "In 2021 the CEDAW Committee found bride kidnapping, child and forced marriage still common, especially in rural areas, despite being crimes.",
+      "source_id": "kg-cedaw-co-2021",
+      "passage": "That the prevalence of non-consensual bride kidnapping, child marriage and forced marriage remains high, especially in rural areas, despite their criminalization under articles 175, 177 and 178 of the Criminal Code",
+      "pdf_page": 16,
+      "printed_page": null,
+      "section": "Marriage and family relations",
+      "paragraph": "49 (b)"
+    },
+    {
+      "id": "kg-f57",
+      "era": "today",
+      "topic": "marriage",
+      "date": "2021",
+      "claim": "Women married only by religious ceremony (nikah) without civil registration have no Family Code protection.",
+      "source_id": "kg-cedaw-co-2021",
+      "passage": "That women who undergo a religious wedding ceremony (nikah) without civil marriage registration do not benefit from the protection of the Family Code and are denied economic protection upon dissolution of the union",
+      "pdf_page": 16,
+      "printed_page": null,
+      "section": "Marriage and family relations",
+      "paragraph": "49 (a)"
+    },
+    {
+      "id": "kg-f58",
+      "era": "today",
+      "topic": "labor",
+      "date": "2021",
+      "claim": "In 2021 only 44 percent of women were employed, and a gender pay gap persisted.",
+      "source_id": "kg-cedaw-co-2021",
+      "passage": "The low employment rate of women (44 per cent) and the persistent gender pay gap, including barriers to women's promotion to management positions",
+      "pdf_page": 10,
+      "printed_page": null,
+      "section": "Employment",
+      "paragraph": "33 (a)"
+    },
+    {
+      "id": "kg-f59",
+      "era": "today",
+      "topic": "labor-migration",
+      "date": "2021",
+      "claim": "The CEDAW Committee said discrimination in labor law pushes women into labor migration and leaves them open to trafficking.",
+      "source_id": "kg-cedaw-co-2021",
+      "passage": "Discrimination in labour legislation that prompts labour migration and makes women vulnerable to trafficking in persons",
+      "pdf_page": 11,
+      "printed_page": null,
+      "section": "Employment",
+      "paragraph": "33 (d)"
+    },
+    {
+      "id": "kg-f60",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2018-05",
+      "claim": "In May 2018 Burulai Turdaaly Kyzy was killed by a man who had kidnapped her twice, after police left them alone in a room at the station.",
+      "source_id": "kg-hrw-2021",
+      "passage": "The case is similar to that of Burulai Turdaly kyzy, a young woman who was murdered by her two-time kidnapper in May 2018, after officers left them alone together in a room at the police station.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Another Woman Killed in Scourge of Kyrgyzstan ‘Bride Kidnappings’",
+      "paragraph": "6"
+    },
+    {
+      "id": "kg-f61",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2018-05",
+      "claim": "Officials said investigators had let Burulai and her abductor be alone together in the precinct.",
+      "source_id": "kg-rferl-2018",
+      "passage": "When her father arrived at the police precinct, officials said that Turdaaly Kyzy and her abductor had been allowed by investigators to be alone in a room together, for unknown reasons.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Kyrgyz Bride Kidnapping Ends in Brutal Stabbing, Prompting Outrage",
+      "paragraph": "11"
+    },
+    {
+      "id": "kg-f62",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2018-05",
+      "claim": "Burulai was a medical school graduate who had planned to marry another man in August.",
+      "source_id": "kg-rferl-2018",
+      "passage": "Relatives said Turdaaly Kyzy, a graduate of a medical school in the Kyrgyz capital Bishkek, had been planning to marry a Kyrgyz man identified only by his first initial \"N.\" A ceremony was set for August.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Kyrgyz Bride Kidnapping Ends in Brutal Stabbing, Prompting Outrage",
+      "paragraph": "5"
+    },
+    {
+      "id": "kg-f63",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2021-04-05",
+      "claim": "On 5 April 2021 Aizada Kanatbekova, 27, was abducted in daylight in Bishkek and found strangled two days later.",
+      "source_id": "kg-hrw-2021",
+      "passage": "On April 5, several men abducted 27-year-old Aizada Kanatbekova in broad daylight in Kyrgyzstan's capital, Bishkek. One of them had allegedly been stalking her for months. Two days later, a farmer found Kanatbekova's body in a car outside Bishkek. Police confirmed she was strangled to death.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Another Woman Killed in Scourge of Kyrgyzstan ‘Bride Kidnappings’",
+      "paragraph": "1"
+    },
+    {
+      "id": "kg-f64",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2021-04",
+      "claim": "Her killing sparked protests outside police headquarters in Bishkek and Osh.",
+      "source_id": "kg-hrw-2021",
+      "passage": "People in Bishkek and Osh, shocked and angry at yet another woman's murder, protested outside police headquarters in each city.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Another Woman Killed in Scourge of Kyrgyzstan ‘Bride Kidnappings’",
+      "paragraph": "7"
+    },
+    {
+      "id": "kg-f65",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2024-09-13",
+      "claim": "In September 2024 the Bishkek City Court upheld the acquittal of the former Bishkek police chief on negligence charges in Kanatbekova's death.",
+      "source_id": "kg-hrw-2024",
+      "passage": "On September 13, the Bishkek City Court upheld a May 2024 district court acquittal of the then-Bishkek police chief, Bakyt Matmusaev, of negligence charges in Kanatbekova's death.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Kyrgyz Police Go Unpunished for Failing to Protect Women",
+      "paragraph": "2"
+    },
+    {
+      "id": "kg-f66",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2019",
+      "claim": "UNDP estimated in 2019 that about 14 percent of Kyrgyz women under 24 were married through some form of coercion.",
+      "source_id": "kg-diplomat-2021",
+      "passage": "In 2019, the U.N. Development Program estimated that around 14 percent of Kyrgyz women under 24 years old were married through some kind of coercion.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Aizada Kanatbekova: A Young Woman Kidnapped and Murdered in Kyrgyzstan",
+      "paragraph": "15"
+    },
+    {
+      "id": "kg-f67",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": null,
+      "claim": "In a field survey, 39 percent of mostly young male parents did not see bride kidnapping as violence against women or a crime.",
+      "source_id": "kg-opcion-2018",
+      "passage": "a significant share of mostly young male parents (39%) living in urban and rural families do not consider the bride kidnapping tradition as violence against women that is discriminative and criminally punishable.",
+      "pdf_page": 10,
+      "printed_page": null,
+      "section": "4. Results",
+      "paragraph": null
+    },
+    {
+      "id": "kg-f68",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2012",
+      "claim": "Altybaeva says her law was adopted in 2011 and signed in 2012, and that kidnappings fell tenfold a year later.",
+      "source_id": "kg-unwomen-altybaeva-2017",
+      "passage": "The law was adopted in 2011, signed by president in 2012. One year after the law was adopted, the number of bride kidnappings has reduced by 10 times.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "In the words of Ainuru Altybaeva: “Bride kidnapping is not a tradition, it’s a crime”",
+      "paragraph": "7"
+    },
+    {
+      "id": "kg-f69",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2012",
+      "claim": "RFE/RL dates the reform to 2012 and says the maximum term rose from 3 to 10 years.",
+      "source_id": "kg-rferl-2018",
+      "passage": "In 2012, Kyrgyz lawmakers strengthened the punishment, raising the maximum prison term from 3 to 10 years.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Kyrgyz Bride Kidnapping Ends in Brutal Stabbing, Prompting Outrage",
+      "paragraph": "21"
+    },
+    {
+      "id": "kg-f70",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2013",
+      "claim": "UN Women reported the new maximum as up to 10 years, against a previous maximum of three years.",
+      "source_id": "kg-unwomen-2013",
+      "passage": "Once published in early February, the new sentence for forcing women into marriage will now range up to 10 years. The offense was previously punishable by a maximum three-year prison term.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "New law in Kyrgyzstan toughens penalties for bride kidnapping",
+      "paragraph": "11"
+    },
+    {
+      "id": "kg-f71",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": null,
+      "claim": "Since the reform, witnesses or relatives, not only the victim, can report a bride kidnapping, according to Altybaeva.",
+      "source_id": "kg-unwomen-altybaeva-2017",
+      "passage": "Now, a witness or a family member can also report cases of bride kidnapping. Before, this was considered a private matter, and only the victim could report it.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "In the words of Ainuru Altybaeva: “Bride kidnapping is not a tradition, it’s a crime”",
+      "paragraph": "8"
+    },
+    {
+      "id": "kg-f72",
+      "era": "independence",
+      "topic": "marriage",
+      "date": null,
+      "claim": "In the 1990s a full Kyrgyz wedding still involved bride payment, dowry, a sacrifice and exchange of clothing, which few could afford.",
+      "source_id": "kg-loc-cs-11",
+      "passage": "The full observance of the most important family event, the wedding celebration, requires considerable expense that relatively few Kyrgyz can afford: payment for a bride, dowry, animal sacrifice, and an exchange of clothing between the relatives of the bride and the groom.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Social Structure",
+      "paragraph": "1"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1832",
+      "event": "Kurmanjan marries Alymbek Datka by her own choice",
+      "fact_ids": [
+        "kg-f10"
+      ]
+    },
+    {
+      "date": "1921",
+      "event": "Soviet decree in Turkestan bans kalym and polygamy",
+      "fact_ids": [
+        "kg-f13"
+      ]
+    },
+    {
+      "date": "1926",
+      "event": "148 Kyrgyz taken to court over kalym and forced marriage",
+      "fact_ids": [
+        "kg-f15"
+      ]
+    },
+    {
+      "date": "1930s",
+      "event": "Forced collectivization ends most nomadic life",
+      "fact_ids": [
+        "kg-f17"
+      ]
+    },
+    {
+      "date": "1991",
+      "event": "Independence; women take top state posts",
+      "fact_ids": [
+        "kg-f24"
+      ]
+    },
+    {
+      "date": "1998",
+      "event": "Sezim Crisis Centre opens in Bishkek",
+      "fact_ids": [
+        "kg-f30"
+      ]
+    },
+    {
+      "date": "2003",
+      "event": "First domestic violence law adopted",
+      "fact_ids": [
+        "kg-f34"
+      ]
+    },
+    {
+      "date": "2006-03-22",
+      "event": "Presidential decree sets 30% target for women in government",
+      "fact_ids": [
+        "kg-f35"
+      ]
+    },
+    {
+      "date": "2007",
+      "event": "Gender quota in electoral law; women reach 25.5% of parliament",
+      "fact_ids": [
+        "kg-f36"
+      ]
+    },
+    {
+      "date": "2010",
+      "event": "Roza Otunbaeva becomes president",
+      "fact_ids": [
+        "kg-f40",
+        "kg-f41"
+      ]
+    },
+    {
+      "date": "2012-12-20",
+      "event": "Parliament passes tougher bride-kidnapping penalties",
+      "fact_ids": [
+        "kg-f44"
+      ]
+    },
+    {
+      "date": "2013-01-26",
+      "event": "President signs the bride-kidnapping amendment",
+      "fact_ids": [
+        "kg-f45",
+        "kg-f46"
+      ]
+    },
+    {
+      "date": "2013-11-29",
+      "event": "14 organizations ask CEDAW to investigate bride kidnapping",
+      "fact_ids": [
+        "kg-f49"
+      ]
+    },
+    {
+      "date": "2017-04-27",
+      "event": "New domestic violence act adopted",
+      "fact_ids": [
+        "kg-f54"
+      ]
+    },
+    {
+      "date": "2018-05",
+      "event": "Burulai Turdaaly Kyzy killed inside a police station",
+      "fact_ids": [
+        "kg-f60",
+        "kg-f61"
+      ]
+    },
+    {
+      "date": "2021-04-05",
+      "event": "Aizada Kanatbekova abducted in Bishkek and killed",
+      "fact_ids": [
+        "kg-f63",
+        "kg-f64"
+      ]
+    },
+    {
+      "date": "2021-11-29",
+      "event": "CEDAW reviews Kyrgyzstan; notes 15% women in parliament",
+      "fact_ids": [
+        "kg-f39",
+        "kg-f56"
+      ]
+    },
+    {
+      "date": "2024-09-13",
+      "event": "Court upholds acquittal of ex-police chief in Kanatbekova case",
+      "fact_ids": [
+        "kg-f65"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Kurmanjan Datka",
+      "dates": "1811-1907",
+      "summary": "A Kyrgyz woman of the Alai Mountains who fled an unwanted marriage and later married Alymbek Datka for love in 1832. After his assassination she became datka (ruler), recognized by Kokand and Bukhara, and the Russians later called her 'queen of the Alai'. Kyrgyzstan declared 2011 the Year of Kurmanjan Datka.",
+      "fact_ids": [
+        "kg-f09",
+        "kg-f10",
+        "kg-f11",
+        "kg-f12",
+        "kg-f43"
+      ]
+    },
+    {
+      "name": "Roza Otunbaeva (Otunbayeva)",
+      "dates": "president 2010-2011",
+      "summary": "A former foreign minister and ambassador chosen to lead the interim government after the April 2010 revolution. A 2010 referendum confirmed her as president, the first woman to lead a post-Soviet Central Asian state, and she promised to leave office voluntarily.",
+      "fact_ids": [
+        "kg-f40",
+        "kg-f41",
+        "kg-f42",
+        "kg-f43"
+      ]
+    },
+    {
+      "name": "Ainuru Altybaeva",
+      "dates": "Member of Parliament (2010s)",
+      "summary": "Kyrgyz member of parliament and women's rights activist who initiated the law raising penalties for bride kidnapping. She campaigned in the media and at universities that bride kidnapping is a crime, not a tradition.",
+      "fact_ids": [
+        "kg-f68",
+        "kg-f71"
+      ]
+    },
+    {
+      "name": "Burulai Turdaaly Kyzy",
+      "dates": "died May 2018, aged 20",
+      "summary": "A young medical school graduate from near Bishkek who was kidnapped twice by the same man. In May 2018 police left her alone with him in a room at a police precinct, where he killed her; the case drew national outrage over police failures.",
+      "fact_ids": [
+        "kg-f60",
+        "kg-f61",
+        "kg-f62"
+      ]
+    }
+  ],
+  "then_and_now": [
+    {
+      "theme": "bride kidnapping",
+      "then_fact_ids": [
+        "kg-f07",
+        "kg-f08",
+        "kg-f21"
+      ],
+      "now_fact_ids": [
+        "kg-f51",
+        "kg-f56"
+      ],
+      "note": "Sources describe non-consensual kidnapping as rare before the 20th century and reduced in the Soviet period, but common today, estimated at about 12,000 cases a year."
+    },
+    {
+      "theme": "women in political leadership",
+      "then_fact_ids": [
+        "kg-f11",
+        "kg-f20"
+      ],
+      "now_fact_ids": [
+        "kg-f36",
+        "kg-f39",
+        "kg-f40"
+      ],
+      "note": "A 19th-century woman ruler and rare Soviet-era women leaders, against quotas, a woman president (2010-2011) and 15 percent women in parliament in 2021."
+    },
+    {
+      "theme": "bride price and marriage law",
+      "then_fact_ids": [
+        "kg-f13",
+        "kg-f15"
+      ],
+      "now_fact_ids": [
+        "kg-f57",
+        "kg-f72"
+      ],
+      "note": "Kalym was banned in 1921 and prosecuted in the 1920s; bride payment persisted at weddings in the 1990s and unregistered religious marriages leave women unprotected today."
+    },
+    {
+      "theme": "punishing bride kidnapping",
+      "then_fact_ids": [
+        "kg-f15",
+        "kg-f31"
+      ],
+      "now_fact_ids": [
+        "kg-f46",
+        "kg-f50"
+      ],
+      "note": "148 people were taken to court in 1926; after the 2013 reform 38 people were convicted in 2015 and 27 in 2016."
+    },
+    {
+      "theme": "women and work",
+      "then_fact_ids": [
+        "kg-f01",
+        "kg-f18",
+        "kg-f19"
+      ],
+      "now_fact_ids": [
+        "kg-f58",
+        "kg-f59"
+      ],
+      "note": "Nomadic women shared herding work; Soviet women were half the workforce but lower paid; in 2021 only 44 percent of women were employed and labor migration exposed women to trafficking."
+    }
+  ],
+  "data_points": [
+    {
+      "indicator": "Women's share of seats in parliament",
+      "year": 2005,
+      "value": 0,
+      "unit": "percent",
+      "fact_id": "kg-f36"
+    },
+    {
+      "indicator": "Women's share of seats in parliament",
+      "year": 2007,
+      "value": 25.5,
+      "unit": "percent",
+      "fact_id": "kg-f36"
+    },
+    {
+      "indicator": "Women's share of seats in parliament (Zhogorku Kenesh)",
+      "year": 2021,
+      "value": 15,
+      "unit": "percent",
+      "fact_id": "kg-f39"
+    },
+    {
+      "indicator": "Estimated bride kidnappings per year (Women Support Centre)",
+      "year": 2013,
+      "value": 11800,
+      "unit": "cases per year (minimum estimate)",
+      "fact_id": "kg-f47"
+    },
+    {
+      "indicator": "Estimated bride kidnappings per year (CEDAW inquiry)",
+      "year": 2018,
+      "value": 12000,
+      "unit": "cases per year (estimate)",
+      "fact_id": "kg-f51"
+    },
+    {
+      "indicator": "Convictions for bride kidnapping under Article 155",
+      "year": 2015,
+      "value": 38,
+      "unit": "people convicted",
+      "fact_id": "kg-f50"
+    },
+    {
+      "indicator": "Convictions for bride kidnapping under Article 155",
+      "year": 2016,
+      "value": 27,
+      "unit": "people convicted",
+      "fact_id": "kg-f50"
+    },
+    {
+      "indicator": "Respondents opposed to bride kidnapping (national survey)",
+      "year": 2016,
+      "value": 80,
+      "unit": "percent (approx.)",
+      "fact_id": "kg-f52"
+    },
+    {
+      "indicator": "Women under 24 married through some form of coercion (UNDP estimate)",
+      "year": 2019,
+      "value": 14,
+      "unit": "percent (approx.)",
+      "fact_id": "kg-f66"
+    },
+    {
+      "indicator": "Women's employment rate",
+      "year": 2021,
+      "value": 44,
+      "unit": "percent",
+      "fact_id": "kg-f58"
+    },
+    {
+      "indicator": "People taken to court for kalym or forced marriage",
+      "year": 1926,
+      "value": 148,
+      "unit": "people",
+      "fact_id": "kg-f15"
+    }
+  ],
+  "disagreements": [
+    {
+      "note": "Date of the bride-kidnapping reform differs: UN Women says parliament passed it on 20 Dec 2012 and the president signed on 26 Jan 2013; the CEDAW inquiry says 2013; RFE/RL says 2012; Altybaeva herself says adopted in 2011 and signed in 2012.",
+      "fact_ids": [
+        "kg-f44",
+        "kg-f45",
+        "kg-f46",
+        "kg-f68",
+        "kg-f69"
+      ]
+    },
+    {
+      "note": "New penalty: UN Women and RFE/RL give a 10-year maximum without qualification; the CEDAW inquiry says 10 years applies to victims under 17 and 7 years to adult victims.",
+      "fact_ids": [
+        "kg-f46",
+        "kg-f69",
+        "kg-f70"
+      ]
+    },
+    {
+      "note": "Old penalty: UN Women, RFE/RL and Altybaeva give a maximum of three years (or a fine); HRW (2006, printed pp. 119-120) quotes Article 155 as a fine of 100 to 200 times the minimum monthly wage or up to five years in prison.",
+      "fact_ids": [
+        "kg-f31",
+        "kg-f69",
+        "kg-f70"
+      ]
+    },
+    {
+      "note": "Number of kidnappings is an estimate: at least 11,800 a year (Women Support Centre, 2013) versus about 12,000 a year (CEDAW inquiry, citing ADB and UN Women). Prevalence estimates also vary widely: 35-45% of married ethnic Kyrgyz women (2004 AUCA study), 30-80% of marriages (experts to HRW), about 14% of women under 24 coerced into marriage (UNDP 2019).",
+      "fact_ids": [
+        "kg-f47",
+        "kg-f51",
+        "kg-f32",
+        "kg-f33",
+        "kg-f66"
+      ]
+    },
+    {
+      "note": "Soviet-era law: the Sezim Crisis Centre director told CEDAW that bride kidnapping was not criminalized in the Soviet era, while Tugelbaeva et al. describe 1920s criminal codes punishing forced marriage, 148 prosecutions in 1926, and later criminal prosecution of bride kidnapping.",
+      "fact_ids": [
+        "kg-f22",
+        "kg-f15",
+        "kg-f21"
+      ]
+    },
+    {
+      "note": "Aizada Kanatbekova's age: HRW (2021, 2024) gives 27; The Diplomat (8 Apr 2021) gives 26. The Diplomat also spells her abductor's surname 'Tenizbayev'.",
+      "fact_ids": [
+        "kg-f63"
+      ]
+    },
+    {
+      "note": "Effect of the law: Altybaeva says kidnappings fell tenfold within a year, but the CEDAW Committee in 2021 found the practice still highly prevalent, and the 2018 inquiry found most perpetrators unpunished.",
+      "fact_ids": [
+        "kg-f68",
+        "kg-f56",
+        "kg-f50"
+      ]
+    }
+  ],
+  "dropped_leads": [
+    {
+      "lead": "Conviction and sentence of Burulai Turdaaly Kyzy's killer, and the punishment of police officers (RFE/RL follow-up)",
+      "why": "Seen only in search snippets; follow-up articles not fetched, so not verified."
+    },
+    {
+      "lead": "Exact number of women elected to parliament in the November 2021 election and later quota changes (e.g. reports of 34% quota, 2025)",
+      "why": "Only search-result summaries with conflicting figures; no saved source. CEDAW's 15% figure (2021) is used instead."
+    },
+    {
+      "lead": "Zhenotdel work among Kyrgyz women by name, and any 1927 hujum-style unveiling campaign in Kyrgyzstan",
+      "why": "The CEU thesis by Askar Azamat (2019) and Anne McShane's Glasgow thesis returned HTTP 403; the saved article only refers to party 'women's departments'."
+    },
+    {
+      "lead": "Levirate (amengerlik) described in detail",
+      "why": "Only mentioned in a list of adat customs (kg-f03); no fuller fetched source."
+    },
+    {
+      "lead": "ADB Country Gender Assessment for the Kyrgyz Republic",
+      "why": "Not fetched; kept the source count within the 14-source target."
+    },
+    {
+      "lead": "Late-Soviet literacy and women in higher education (Library of Congress country study, Education section)",
+      "why": "Fetched but dropped to stay within 14 sources; Soviet-era late period covered by kg-opcion-2018 instead."
+    },
+    {
+      "lead": "CEDAW 2015 concluding observations (CEDAW/C/KGZ/CO/4), which say only one bride kidnapper was convicted since 2008",
+      "why": "Fetched but dropped to stay within 14 sources; the 2018 inquiry gives fuller prosecution data."
+    },
+    {
+      "lead": "Details of the 2017 domestic violence law beyond its name and date, and labor migration statistics by sex",
+      "why": "No fetched source with specific provisions or numbers; only CEDAW 2021 general statements used."
+    },
+    {
+      "lead": "OSCE, UNFPA, Eurasianet and Azattyk sources",
+      "why": "Not fetched; equivalent coverage came from CEDAW, HRW, UN Women, RFE/RL and The Diplomat."
+    }
+  ]
+}

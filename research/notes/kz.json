@@ -1,0 +1,2002 @@
+{
+  "country": "Kazakhstan",
+  "sources": [
+    {
+      "id": "kz-cedaw-co-2026",
+      "kind": "pdf",
+      "title": "Concluding Observations on the Sixth Periodic Report of Kazakhstan",
+      "authors": [],
+      "org": "UN Committee on the Elimination of Discrimination against Women",
+      "container": "Official Document System of the United Nations",
+      "publisher": "United Nations",
+      "date": "2026-11-06",
+      "doc_symbol": "CEDAW/C/KAZ/CO/6",
+      "pages": "17",
+      "url": "https://documents.un.org/doc/undoc/gen/n26/290/16/pdf/n2629016.pdf",
+      "type": "UN treaty body",
+      "notes": "Most recent CEDAW review (dialogue held 6 October 2026): quotas, bride kidnapping, domestic violence definition, 2026 Constitution, women human rights defenders."
+    },
+    {
+      "id": "kz-cedaw-co-2019",
+      "kind": "pdf",
+      "title": "Concluding Observations on the Fifth Periodic Report of Kazakhstan",
+      "authors": [],
+      "org": "UN Committee on the Elimination of Discrimination against Women",
+      "container": "Official Document System of the United Nations",
+      "publisher": "United Nations",
+      "date": "2019-11-12",
+      "doc_symbol": "CEDAW/C/KAZ/CO/5",
+      "pages": "19",
+      "url": "https://documents.un.org/doc/undoc/gen/n19/363/18/pdf/n1936318.pdf",
+      "type": "UN treaty body",
+      "notes": "CEDAW review covering the 2017 decriminalization of battery and minor injury, bride kidnapping and article 125, polygamy and women in the Senate."
+    },
+    {
+      "id": "kz-cedaw-sp-2000",
+      "kind": "pdf",
+      "title": "Initial Report of States Parties: Kazakhstan",
+      "authors": [],
+      "org": "Government of Kazakhstan (submitted to the UN Committee on the Elimination of Discrimination against Women)",
+      "container": "Official Document System of the United Nations",
+      "publisher": "United Nations",
+      "date": "2000-10-12",
+      "doc_symbol": "CEDAW/C/KAZ/1",
+      "pages": "",
+      "url": "https://documents.un.org/doc/undoc/gen/n00/686/09/pdf/n0068609.pdf",
+      "type": "UN treaty body",
+      "notes": "Kazakhstan's first report to CEDAW; official statistics on 1990s employment, pre-school closures, the 1998 Criminal Code and the early women's movement. A government account, so read alongside independent sources."
+    },
+    {
+      "id": "kz-cedaw-cc-2001",
+      "kind": "html",
+      "title": "Concluding Observations/Comments: Kazakhstan",
+      "authors": [],
+      "org": "UN Committee on the Elimination of Discrimination against Women",
+      "container": "University of Minnesota Human Rights Library",
+      "publisher": "University of Minnesota",
+      "date": "2001",
+      "doc_symbol": "A/56/38",
+      "url": "https://hrlibrary.umn.edu/cedaw/kazakhstan2001.html",
+      "type": "UN treaty body",
+      "notes": "First CEDAW review of Kazakhstan (paras 69 onward of A/56/38), reproduced by the University of Minnesota Human Rights Library; women 11 per cent of Parliament, women two thirds of the unemployed."
+    },
+    {
+      "id": "kz-ungeneva-2026",
+      "kind": "html",
+      "title": "Experts of the Committee on the Elimination of Discrimination against Women Welcome Commendable Efforts in Kazakhstan, Ask about Women's Access to Justice and Legal Aid",
+      "authors": [],
+      "org": "United Nations Office at Geneva",
+      "container": "UN Geneva meeting summaries",
+      "publisher": "United Nations",
+      "date": "2026-10-06",
+      "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/10/experts-committee-elimination-discrimination-against-women",
+      "type": "UN treaty body",
+      "notes": "Official UN summary of the 6 October 2026 CEDAW dialogue, recording both Committee experts' questions and the Kazakh delegation's answers."
+    },
+    {
+      "id": "kz-hrw-2024-law",
+      "kind": "html",
+      "title": "Kazakhstan: New Law to Protect Women Improved, but Incomplete",
+      "authors": [],
+      "org": "Human Rights Watch",
+      "container": "hrw.org",
+      "publisher": "Human Rights Watch",
+      "date": "2024-04-23",
+      "url": "https://www.hrw.org/news/2024/04/23/kazakhstan-new-law-protect-women-improved-incomplete",
+      "type": "NGO report",
+      "notes": "HRW analysis of the law signed 15 April 2024: what it changed (battery recriminalized, police duties) and what it lacks (no stand-alone domestic violence offence)."
+    },
+    {
+      "id": "kz-hrw-2026",
+      "kind": "html",
+      "title": "Kazakhstan Women Need Action on Domestic Violence",
+      "authors": [],
+      "org": "Human Rights Watch",
+      "container": "hrw.org",
+      "publisher": "Human Rights Watch",
+      "date": "2026-10-14",
+      "url": "https://www.hrw.org/news/2026/10/14/kazakhstan-women-need-action-on-domestic-violence",
+      "type": "NGO report",
+      "notes": "HRW dispatch after the 2026 CEDAW review; reports repeal of the 2009 domestic violence law by the Law on Prevention of Offences."
+    },
+    {
+      "id": "kz-hrw-2021",
+      "kind": "html",
+      "title": "Kazakhstan: Protect Women's Rights",
+      "authors": [],
+      "org": "Human Rights Watch",
+      "container": "hrw.org",
+      "publisher": "Human Rights Watch",
+      "date": "2021-12-10",
+      "url": "https://www.hrw.org/news/2021/12/10/kazakhstan-protect-womens-rights",
+      "type": "NGO report",
+      "notes": "HRW on the Almaty refusal of a March 8, 2022 march permit, the first authorized march in 2021, and abolition of the list of jobs banned for women."
+    },
+    {
+      "id": "kz-hrw-2019-feminita",
+      "kind": "html",
+      "title": "Kazakhstan: Feminist Group Denied Registration",
+      "authors": [],
+      "org": "Human Rights Watch",
+      "container": "hrw.org",
+      "publisher": "Human Rights Watch",
+      "date": "2019-09-13",
+      "url": "https://www.hrw.org/news/2019/09/13/kazakhstan-feminist-group-denied-registration",
+      "type": "NGO report",
+      "notes": "HRW on court rulings upholding the refusal to register Feminita, with a quote from co-founder Zhanar Sekerbaeva."
+    },
+    {
+      "id": "kz-hrw-2026-activist",
+      "kind": "html",
+      "title": "Kazakhstan: Feminist Activist Facing Criminal Charges",
+      "authors": [],
+      "org": "Human Rights Watch",
+      "container": "hrw.org",
+      "publisher": "Human Rights Watch",
+      "date": "2026-04-06",
+      "url": "https://www.hrw.org/news/2026/04/06/kazakhstan-feminist-activist-facing-criminal-charges",
+      "type": "NGO report",
+      "notes": "HRW on the 2026 battery charges against Feminita co-founder Zhanar Sekerbayeva and the 'LGBT propaganda' law in force from March 2026."
+    },
+    {
+      "id": "kz-rferl-2024-verdict",
+      "kind": "html",
+      "title": "Former Kazakh Minister Gets 24 Years In Prison For Wife's Murder",
+      "authors": [],
+      "org": "RFE/RL's Kazakh Service",
+      "container": "Radio Free Europe/Radio Liberty",
+      "publisher": "RFE/RL",
+      "date": "2024-05-13",
+      "url": "https://www.rferl.org/a/kazakh-minister-prison--murder-wife-bishimbaev/32944393.html",
+      "type": "news",
+      "notes": "Same-day report of the Bishimbaev verdict, with quotes from the victim's father and Feminita activist Zhanar Sekerbaeva."
+    },
+    {
+      "id": "kz-unwomen-2025",
+      "kind": "html",
+      "title": "Ending Domestic Violence in Kazakhstan: Stories from Survivors and Allies",
+      "authors": [],
+      "org": "UN Women",
+      "container": "unwomen.org feature stories",
+      "publisher": "UN Women",
+      "date": "2025-07-31",
+      "url": "https://www.unwomen.org/en/news-stories/feature-story/2025/07/ending-domestic-violence-in-kazakhstan-stories-from-survivors-and-allies",
+      "type": "intergovernmental report",
+      "notes": "UN Women feature quoting survivors (names changed), shelter founder Anna Ryl and Astana police; covers the 2024 reforms and the July 2025 stalking and forced marriage law."
+    },
+    {
+      "id": "kz-diplomat-2023",
+      "kind": "html",
+      "title": "Joyful and Angry: A Feminist Demonstration in Kazakhstan",
+      "authors": [
+        "Sorbello, Paolo"
+      ],
+      "org": "",
+      "container": "The Diplomat",
+      "publisher": "Diplomat Media",
+      "date": "2023-03-16",
+      "url": "https://thediplomat.com/2023/03/joyful-and-angry-a-feminist-demonstration-in-kazakhstan/",
+      "type": "news",
+      "notes": "Eyewitness report on the March 8, 2023 rally in Almaty, the permit history since 2021 and official rhetoric on family values."
+    },
+    {
+      "id": "kz-diplomat-2025",
+      "kind": "html",
+      "title": "In the Face of Oppression, Feminist Resistance in Kazakhstan Persists",
+      "authors": [
+        "Golub, Xeniya",
+        "Jangitayeva, Alfiya"
+      ],
+      "org": "",
+      "container": "The Diplomat",
+      "publisher": "Diplomat Media",
+      "date": "2025-03-21",
+      "url": "https://thediplomat.com/2025/03/in-the-face-of-oppression-feminist-resistance-in-kazakhstan-persists/",
+      "type": "news",
+      "notes": "Analysis of feminist activism and its restriction: the first KazFem march (2017), unregistered groups, permit denials and the 2025 arrests."
+    },
+    {
+      "id": "kz-timesca-kidnapping",
+      "kind": "html",
+      "title": "Stealing Brides, Ignoring Justice: The Battle Against Forced Marriage in Central Asia",
+      "authors": [
+        "Haidar, Aliya"
+      ],
+      "org": "",
+      "container": "The Times of Central Asia",
+      "publisher": "The Times of Central Asia",
+      "date": "2025-05-23",
+      "url": "https://timesca.com/stealing-brides-ignoring-justice-the-battle-against-forced-marriage-in-central-asia/",
+      "type": "news",
+      "notes": "Regional reporting on bride kidnapping law in Kazakhstan before the 2025 amendments, quoting a Mazhilis deputy and the Human Rights Commissioner."
+    },
+    {
+      "id": "kz-law-dv-2009",
+      "kind": "html",
+      "title": "Law of the Republic of Kazakhstan \"Concerning Prevention of Domestic Violence\" No 214-IV (unofficial translation)",
+      "authors": [],
+      "org": "Republic of Kazakhstan",
+      "container": "Adilet legal information system",
+      "publisher": "Institute of Legislation and Legal Information of the Republic of Kazakhstan",
+      "date": "2009-12-04",
+      "url": "https://adilet.zan.kz/eng/docs/Z090000214_",
+      "type": "government/law",
+      "notes": "Official legal database text (unofficial English translation) of the 2009 domestic violence law, with later amendments; HRW reports it was repealed in 2026."
+    },
+    {
+      "id": "kz-law-equal-rights-2009",
+      "kind": "html",
+      "title": "Law of the Republic of Kazakhstan \"On State Guarantees of Equal Rights and Equal Opportunities of Men and Women\" No 223-IV (unofficial translation)",
+      "authors": [],
+      "org": "Republic of Kazakhstan",
+      "container": "Adilet legal information system",
+      "publisher": "Institute of Legislation and Legal Information of the Republic of Kazakhstan",
+      "date": "2009-12-08",
+      "url": "https://adilet.zan.kz/eng/docs/Z090000223_",
+      "type": "government/law",
+      "notes": "Official legal database text (unofficial English translation) of the 2009 gender equality law."
+    },
+    {
+      "id": "kz-springer-gender-edu",
+      "kind": "html",
+      "title": "Policy Context for Gender Equality Reforms in Education in Central Asia",
+      "authors": [
+        "Durrani, Naureen",
+        "Kataeva, Zumrad",
+        "Kuzhabekova, Aliya"
+      ],
+      "org": "",
+      "container": "Gender and Education in Central Asia, edited by Aliya Kuzhabekova, Naureen Durrani and Zumrad Kataeva, Palgrave Studies in Gender and Education",
+      "publisher": "Palgrave Macmillan",
+      "date": "2025",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-75301-5_2",
+      "type": "journal article",
+      "notes": "Open-access (CC BY 4.0) scholarly book chapter by Nazarbayev University researchers; synthesizes Soviet-era education and labor data (citing Michaels 1998) and post-independence change. Author first names as given in the book's editor line; the chapter citation lists initials only."
+    },
+    {
+      "id": "kz-kalshabayeva-2023",
+      "kind": "pdf",
+      "title": "The Place of Customs and Traditions in Women's Issues in Kazakh Society in 20-30 Years of XX Century",
+      "authors": [
+        "Kalshabayeva, B. K.",
+        "Shashayeva, M. A.",
+        "Yildirim, S."
+      ],
+      "org": "",
+      "container": "Bulletin of History (Journal of History), Al-Farabi Kazakh National University, no. 2 (109)",
+      "publisher": "Al-Farabi Kazakh National University",
+      "date": "2023",
+      "url": "https://bulletin-history.kaznu.kz/index.php/1-history/en/article/download/1655/944/4005",
+      "type": "journal article",
+      "notes": "Peer-reviewed Kazakh-language article with English abstract, built on 1920s Kazakh press and archives: kalym, levirate (amengerlik), Alash Orda resolutions of 1917, early Soviet decrees, Red Yurts. Kazakh passages are quoted in the original."
+    },
+    {
+      "id": "kz-novastan-redyurts",
+      "kind": "html",
+      "title": "Islands of Soviet Power on the Steppes",
+      "authors": [
+        "Beybarsov, Ilyas"
+      ],
+      "org": "",
+      "container": "Novastan (English edition), translated by Abigail Scripka and Graeme McGuire from Masa Media",
+      "publisher": "Novastan",
+      "date": "2023-05-16",
+      "url": "https://novastan.org/en/kazakhstan/islands-of-soviet-power-on-the-steppes/",
+      "type": "news",
+      "notes": "Popular history of the 'red yurt' campaigns among nomadic Kazakh women, fact-checked by a historian and drawing on Michaels and Ramsay."
+    },
+    {
+      "id": "kz-ehistory-women",
+      "kind": "pdf",
+      "title": "Akkagaz Doszhanova",
+      "authors": [
+        "Igsatova, Dina"
+      ],
+      "org": "",
+      "container": "e-history.kz (official history portal of Kazakhstan), English library",
+      "publisher": "e-history.kz",
+      "date": "",
+      "url": "https://e-history.kz/storage/upload/library_en_files/iblock/c44/c449bb3e422c799d3e2e724125e1c7eb.pdf",
+      "type": "book excerpt",
+      "notes": "Journalistic biography of the early Kazakh woman doctor Akkagaz Doszhanova, with background on pre-1917 Kazakh writing on women's emancipation; undated, written after a 2013 memorial meeting."
+    },
+    {
+      "id": "kz-wilson-famine",
+      "kind": "html",
+      "title": "The Kazakh Famine of 1930-33 and the Politics of History in the Post-Soviet Space",
+      "authors": [
+        "Volkava, Elena"
+      ],
+      "org": "Kennan Institute, Wilson Center",
+      "container": "wilsoncenter.org",
+      "publisher": "Woodrow Wilson International Center for Scholars",
+      "date": "2012-05-02",
+      "url": "https://www.wilsoncenter.org/publication/the-kazakh-famine-1930-33-and-the-politics-history-the-post-soviet-space",
+      "type": "intergovernmental report",
+      "notes": "Summary of historian Sarah Cameron's 26 March 2012 Kennan Institute lecture on collectivization, forced sedentarization and the famine."
+    },
+    {
+      "id": "kz-loc-women",
+      "kind": "html",
+      "title": "Kazakstan: The Role of Women",
+      "authors": [],
+      "org": "Library of Congress, Federal Research Division",
+      "container": "Kazakstan: A Country Study (Country Studies series), via countrystudies.us",
+      "publisher": "Library of Congress",
+      "date": "1996",
+      "url": "https://countrystudies.us/kazakstan/15.htm",
+      "type": "country study",
+      "notes": "Public-domain Library of Congress country study section on women in the early 1990s. The 1996 date is from the series catalog record found by search, not from the saved page."
+    }
+  ],
+  "quotes": [
+    {
+      "id": "kz-q01",
+      "text": "My husband abused me for years. When I finally went to the police, they told me to reconcile. It was ‘a personal matter,’ they said. I didn’t file a statement, so I didn't get any help.",
+      "speaker": "Raikhan (name changed), 45, survivor, quoted by UN Women",
+      "speaker_role": "Kazakh domestic violence survivor",
+      "source_id": "kz-unwomen-2025",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Kazakhstan’s domestic violence laws before the reforms",
+      "paragraph": "3",
+      "era": "today",
+      "topic": "domestic-violence",
+      "context": "Describing how police treated her before the 2024 reforms."
+    },
+    {
+      "id": "kz-q02",
+      "text": "I was sent to the crisis center, met with a lawyer and a psychologist",
+      "speaker": "Damira (name changed), 28, survivor, quoted by UN Women",
+      "speaker_role": "Kazakh domestic violence survivor",
+      "source_id": "kz-unwomen-2025",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Ending domestic violence in Kazakhstan: stories from survivors and allies",
+      "paragraph": "3",
+      "era": "today",
+      "topic": "domestic-violence",
+      "context": "Describing the help she received after calling police under the 2024 law."
+    },
+    {
+      "id": "kz-q03",
+      "text": "I found a three-room house on the outskirts of town, and we renovated it into a shelter. No funding. No team. Just the will to help.",
+      "speaker": "Anna Ryl",
+      "speaker_role": "Kazakh women's rights advocate who has run shelters for more than 16 years; member of UN Women's Civil Society Advisory Group",
+      "source_id": "kz-unwomen-2025",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Domestic violence in Kazakhstan: the data",
+      "paragraph": "4",
+      "era": "today",
+      "topic": "shelters",
+      "context": "Recalling how she opened her first shelter for survivors."
+    },
+    {
+      "id": "kz-q04",
+      "text": "They can’t pack a suitcase and leave. They endure their father’s violence and their mother’s pain,",
+      "speaker": "Anna Ryl",
+      "speaker_role": "Kazakh shelter founder and women's rights advocate",
+      "source_id": "kz-unwomen-2025",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Domestic violence in Kazakhstan: the data",
+      "paragraph": "5",
+      "era": "today",
+      "topic": "domestic-violence",
+      "context": "On what children experience in violent homes."
+    },
+    {
+      "id": "kz-q05",
+      "text": "The law gives us tools. But implementation is everything.",
+      "speaker": "Lt. Col. Gulmira Shrakhmetova",
+      "speaker_role": "Head of the Astana Police Department's Domestic Violence Unit",
+      "source_id": "kz-unwomen-2025",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Progress and hope in Kazakhstan today",
+      "paragraph": "3",
+      "era": "today",
+      "topic": "domestic-violence",
+      "context": "Commenting in 2025 on a drop in repeat offences after the 2024 law."
+    },
+    {
+      "id": "kz-q06",
+      "text": "He will use all of his means to get an early release. We call on everyone to protest the ruling,",
+      "speaker": "Zhanar Sekerbaeva",
+      "speaker_role": "Leading activist of the feminist group Feminita",
+      "source_id": "kz-rferl-2024-verdict",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "8",
+      "era": "today",
+      "topic": "femicide-trial",
+      "context": "Said in Almaty on 13 May 2024, after Kuandyk Bishimbaev received 24 years rather than life for killing Saltanat Nukenova."
+    },
+    {
+      "id": "kz-q07",
+      "text": "It feels like they are constantly searching for grounds to stop our work,",
+      "speaker": "Zhanar Sekerbaeva",
+      "speaker_role": "Co-founder of Feminita",
+      "source_id": "kz-hrw-2019-feminita",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "9",
+      "era": "today",
+      "topic": "activism-restrictions",
+      "context": "Told to Human Rights Watch in 2019 after courts upheld the refusal to register Feminita."
+    },
+    {
+      "id": "kz-q08",
+      "text": "The ‘other’ rally of the ‘men in black’ around us is surely more boring,",
+      "speaker": "Valeriya Ibrayeva",
+      "speaker_role": "Almaty art curator in her 60s, a regular at March 8 rallies",
+      "source_id": "kz-diplomat-2023",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "4",
+      "era": "today",
+      "topic": "march-8",
+      "context": "Joking about the plainclothes police surrounding the March 8, 2023 rally in Gandhi Park, Almaty."
+    },
+    {
+      "id": "kz-q09",
+      "text": "any ruling other than life in prison will be considered as unjust by us.",
+      "speaker": "Amangeldi Nukenov",
+      "speaker_role": "Father of Saltanat Nukenova",
+      "source_id": "kz-rferl-2024-verdict",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "4",
+      "era": "today",
+      "topic": "femicide-trial",
+      "context": "Told journalists hours before the 13 May 2024 verdict."
+    },
+    {
+      "id": "kz-q10",
+      "text": "The practice of kidnapping girls for the purpose of marriage is still widespread in our country, especially in the southern regions. In some cases, such actions result in sexual assault, humiliation, unlawful deprivation of liberty, and even suicide",
+      "speaker": "Artur Lastaev",
+      "speaker_role": "Human Rights Commissioner (ombudsman) of Kazakhstan",
+      "source_id": "kz-timesca-kidnapping",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "7",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "context": "February 2024 statement after a high-profile kidnapping case in Shymkent."
+    },
+    {
+      "id": "kz-q11",
+      "text": "Even though the girl proved that she had been kidnapped, that she had jumped out of the car, that force had been used against her, nothing could be done.",
+      "speaker": "Murat Abenov",
+      "speaker_role": "Deputy of the Mazhilis (lower house of parliament)",
+      "source_id": "kz-timesca-kidnapping",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "5",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "context": "Arguing in 2025 for explicit criminal liability for forced marriage."
+    },
+    {
+      "id": "kz-q12",
+      "text": "The council of the yurt is something between a women’s club board and an official commission.",
+      "speaker": "Borisova, Red Yurt activist (cited in Antonina Nukhrat's 1929 book)",
+      "speaker_role": "Soviet women's 'red yurt' worker in Kazakhstan, late 1920s",
+      "source_id": "kz-novastan-redyurts",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "The relationship between the red yurts and the authorities",
+      "paragraph": "3",
+      "era": "early-soviet",
+      "topic": "red-yurts",
+      "context": "Describing how a mobile 'red yurt' serving nomadic Kazakh women was run."
+    },
+    {
+      "id": "kz-q13",
+      "text": "the fact that such acts are currently considered to be mere administrative offences, which contradicts the spirit of the Convention and weakens the protection of women from gender-based violence",
+      "speaker": "UN Committee on the Elimination of Discrimination against Women",
+      "speaker_role": "CEDAW Committee",
+      "source_id": "kz-cedaw-co-2019",
+      "pdf_page": 7,
+      "printed_page": null,
+      "section": "Gender-based violence against women",
+      "paragraph": "25(a)",
+      "era": "today",
+      "topic": "domestic-violence",
+      "context": "2019 concern about the 2017 decriminalization of battery and minor injury."
+    },
+    {
+      "id": "kz-q14",
+      "text": "Specifically criminalize domestic violence and introduce a definition that characterizes violence in intimate and family relationships;",
+      "speaker": "UN Committee on the Elimination of Discrimination against Women",
+      "speaker_role": "CEDAW Committee",
+      "source_id": "kz-cedaw-co-2026",
+      "pdf_page": 8,
+      "printed_page": null,
+      "section": "Gender-based violence against women and girls",
+      "paragraph": "31(a)",
+      "era": "today",
+      "topic": "domestic-violence",
+      "context": "2026 recommendation, made because domestic violence is still not a stand-alone crime."
+    },
+    {
+      "id": "kz-q15",
+      "text": "Intensify efforts to prevent and eliminate bride kidnapping and child and forced marriage, investigate all cases thereof, prosecute and adequately punish perpetrators and provide effective remedies and support services to victims;",
+      "speaker": "UN Committee on the Elimination of Discrimination against Women",
+      "speaker_role": "CEDAW Committee",
+      "source_id": "kz-cedaw-co-2026",
+      "pdf_page": 7,
+      "printed_page": null,
+      "section": "Gender stereotypes",
+      "paragraph": "29(b)",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "context": "2026 recommendation on harmful practices that persist despite new laws."
+    },
+    {
+      "id": "kz-q16",
+      "text": "The 1930-33 famine in Kazakhstan claimed the lives of 1.5 million people, approximately 1.3 million of whom were ethnic Kazakhs, yet the causes of this disaster remain largely unexamined",
+      "speaker": "Sarah Cameron",
+      "speaker_role": "Historian of Soviet Kazakhstan, Kennan Institute research scholar",
+      "source_id": "kz-wilson-famine",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "The Kazakh Famine of 1930-33 and the Politics of History in the Post-Soviet Space",
+      "paragraph": "1",
+      "era": "early-soviet",
+      "topic": "collectivization",
+      "context": "Lecture at the Kennan Institute, 26 March 2012."
+    },
+    {
+      "id": "kz-q17",
+      "text": "Women in Kazakhstan are demanding gender equality and better protection and support, calls to be heeded, not hindered.",
+      "speaker": "Vika Kim",
+      "speaker_role": "Assistant Central Asia researcher, Human Rights Watch",
+      "source_id": "kz-hrw-2021",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "3",
+      "era": "today",
+      "topic": "march-8",
+      "context": "December 2021 statement after Almaty refused a permit for a March 8, 2022 march."
+    },
+    {
+      "id": "kz-q18",
+      "text": "The government will always strive to ensure gender equality, protect women’s rights, and strengthen family values.",
+      "speaker": "Kassym-Jomart Tokayev",
+      "speaker_role": "President of Kazakhstan",
+      "source_id": "kz-diplomat-2023",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "14",
+      "era": "today",
+      "topic": "official-rhetoric",
+      "context": "International Women's Day greeting, March 2023, as reported by The Diplomat."
+    },
+    {
+      "id": "kz-q19",
+      "text": "Women in Kazakhstan have been waiting for comprehensive legislation to help end domestic violence and violence against women, and to effectively prosecute their abusers for a long time,",
+      "speaker": "Hugh Williamson",
+      "speaker_role": "Europe and Central Asia director, Human Rights Watch",
+      "source_id": "kz-hrw-2024-law",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "15",
+      "era": "today",
+      "topic": "domestic-violence",
+      "context": "April 2024, responding to the new law signed on 15 April."
+    }
+  ],
+  "facts": [
+    {
+      "id": "kz-f01",
+      "era": "pre-soviet",
+      "topic": "nomadic-life",
+      "date": null,
+      "claim": "Scholars describe Kazakh nomadic women on the steppe as having considerable freedom and mobility and a large economic role, although men were nominal heads of the household.",
+      "source_id": "kz-springer-gender-edu",
+      "passage": "Historically, Kazakhstani nomadic women on the steppes enjoyed significant freedom and mobility, contributing substantially to the nomadic economy and household management despite men holding nominal household leadership roles",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Kazakhstan",
+      "paragraph": "1"
+    },
+    {
+      "id": "kz-f02",
+      "era": "pre-soviet",
+      "topic": "kalym",
+      "date": null,
+      "claim": "Before 1917, Kazakh women's inequality took the form of being given in marriage for kalym (bride price), polygamy, marriage of underage girls to older men as second or third wives, and levirate.",
+      "source_id": "kz-kalshabayeva-2023",
+      "passage": "The inequality of Kazakh women in selling for kalym, polygamy, the marriage of underage girls, for whom kalym was paid, with the elderly men and their status as second, third wives,",
+      "pdf_page": 1,
+      "printed_page": "119",
+      "section": "Abstract (English)",
+      "paragraph": "1"
+    },
+    {
+      "id": "kz-f03",
+      "era": "pre-soviet",
+      "topic": "alash",
+      "date": "1905",
+      "claim": "Between 1905 and 1917, Alash leaders Alikhan Bokeikhanov, Akhmet Baitursynov and Myrzhakyp Dulatov publicly backed the emancipation of Kazakh women.",
+      "source_id": "kz-ehistory-women",
+      "passage": "The idea of Kazakh and Kirghiz women’s emancipation received political and publicistic approval thanks to Alikhan Bukeykhanov, Akhmet Baytursynov, Myrzhakyp Dulatov and other people who shared their views in the period of 1905-1917.",
+      "pdf_page": 2,
+      "printed_page": null,
+      "section": "How it all started",
+      "paragraph": null
+    },
+    {
+      "id": "kz-f04",
+      "era": "pre-soviet",
+      "topic": "alash",
+      "date": "1917",
+      "claim": "Alash figures Akhmet Baitursynov, Myrzhakyp Dulatov, Smagul Sadvakasov and Alikhan Bokeikhanov raised the 'woman question', which came before the Alash Orda conference held in Orenburg in 1917 (Kazakh original).",
+      "source_id": "kz-kalshabayeva-2023",
+      "passage": "Алаш қайраткерлері Ахмет Байтұрсынов, Міржақып Дулатов, Смағұл Садуақасов, Әлихан Бөкейханов, т.б.әйел мәселесін көтеріп, 1917 жылы Орынборда өткен Алаш Орда",
+      "pdf_page": 2,
+      "printed_page": "120",
+      "section": "Кіріспе (Introduction)",
+      "paragraph": null
+    },
+    {
+      "id": "kz-f05",
+      "era": "pre-soviet",
+      "topic": "alash",
+      "date": "1917",
+      "claim": "According to Kalshabayeva and co-authors, the 1917 Alash Orda conference resolved that women and men should have equal political rights, women could choose their own spouse, the marriage age should be raised to 16, marriage required both parties' consent, and widows must not be forced to marry their husband's relatives (Kazakh original).",
+      "source_id": "kz-kalshabayeva-2023",
+      "passage": "- Әйелдер мен ерлердің саяси құқықтары тең болуы керек; - әйелдер өздеріне серігін таңдауға ерікті; - некеге тұру жасы 16-ға дейін ұзартылуы; - неке екі жақтың келісуімен қиылады; - жесір әйелдерді күйеуінің туысқандарына зорлап қосуға болмайды;",
+      "pdf_page": 2,
+      "printed_page": "120",
+      "section": "Кіріспе (Introduction)",
+      "paragraph": null
+    },
+    {
+      "id": "kz-f06",
+      "era": "pre-soviet",
+      "topic": "education",
+      "date": "1908",
+      "claim": "In 1908 a school for girls opened in Kopal, part of a wave of new-method schools in Turkestan.",
+      "source_id": "kz-ehistory-women",
+      "passage": "Innovatory influence in the sphere of female education manifested itself in Turkestan. In 1908 a school for girls was established in Kopal.",
+      "pdf_page": 2,
+      "printed_page": null,
+      "section": "How it all started",
+      "paragraph": null
+    },
+    {
+      "id": "kz-f07",
+      "era": "pre-soviet",
+      "topic": "education",
+      "date": null,
+      "claim": "The Kazakh educator Ybyrai Altynsarin worked to set up rural and boarding schools and a school for girls.",
+      "source_id": "kz-springer-gender-edu",
+      "passage": "In Kazakhstan, Ybyrai Altynsarin made early efforts to develop methodological books, set up rural and boarding schools for gifted children, and establish a girls’ school",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Soviet Education Policy",
+      "paragraph": "2"
+    },
+    {
+      "id": "kz-f08",
+      "era": "early-soviet",
+      "topic": "education",
+      "date": null,
+      "claim": "Gulsum Asfendiyarova and Akkagaz Doszhanova were the first Kazakh women to gain higher medical education and qualify as doctors.",
+      "source_id": "kz-ehistory-women",
+      "passage": "Gulsum Asfendiyarova (a sibling of Sanzhar Asfendiyarov who was an active politician of the Alash Orda) and Akkagaz Doszhanova. They were the first Kazakh women who obtained higher medical education and became certified doctors.",
+      "pdf_page": 2,
+      "printed_page": null,
+      "section": "She was among the first",
+      "paragraph": null
+    },
+    {
+      "id": "kz-f09",
+      "era": "early-soviet",
+      "topic": "people",
+      "date": "1932-01-21",
+      "claim": "Akkagaz Doszhanova died on 21 January 1932, aged 39.",
+      "source_id": "kz-ehistory-women",
+      "passage": "Later Akkagaz moved to Chimkent with her husband and son, but her health became worse and on January 21, 1932 she passed away. She lived only 39 years.",
+      "pdf_page": 3,
+      "printed_page": null,
+      "section": "She was among the first",
+      "paragraph": null
+    },
+    {
+      "id": "kz-f10",
+      "era": "early-soviet",
+      "topic": "kalym",
+      "date": "1920-12",
+      "claim": "Soviet Kazakh authorities issued a decree abolishing kalym in December 1920, then laws punishing forced marriage (1922), polygamy (1924), and marriage of underage girls, matchmaking and levirate marriage (1925) (Kazakh original).",
+      "source_id": "kz-kalshabayeva-2023",
+      "passage": "1920 жылы желтоқсанда ОАК және Қазақ АКСР Халық комиссарлар кеңесі (СНК) қалың малды жою туралы декретке, 1922 жылы зорлықпен күйеуге берудің заң жүзіндегі жауапқа тартылатындығы, 1924 жылы екі не одан да көп әйел алуды, 1925 жылы кәмелет жасына толмаған жас қызбен некелесу, құда түсу, әмеңгерлікпен үйлену жазалаланатындығы жөнінде заң қабылдайды",
+      "pdf_page": 5,
+      "printed_page": "123",
+      "section": "Нәтижелер мен талқылаулар (Results and discussion)",
+      "paragraph": null
+    },
+    {
+      "id": "kz-f11",
+      "era": "early-soviet",
+      "topic": "kalym",
+      "date": "1927",
+      "claim": "Cases of these 'everyday crimes' (kalym, polygamy and similar) rose from 367 in 1924-1925 to 1,296 in 1925-1926 and 1,907 in 1926-1927, but only 611 (33 per cent) were heard (Kazakh original).",
+      "source_id": "kz-kalshabayeva-2023",
+      "passage": "Мұндай тұрмыстық қылмыстардың көрсеткіші: «1924-1925 жж. -367, 1925-1926 жж. -1296, 1926-1927 жж. -1907 іс болғандығын, оның тек 611 немесе 33% қаралғандығын",
+      "pdf_page": 7,
+      "printed_page": "125",
+      "section": "Нәтижелер мен талқылаулар (Results and discussion)",
+      "paragraph": null
+    },
+    {
+      "id": "kz-f12",
+      "era": "early-soviet",
+      "topic": "red-yurts",
+      "date": "1925-07-30",
+      "claim": "On 30 July 1925 the Kazakh regional party committee launched the 'Kyzyl Otau' (Red Yurt) for cultural and educational work among women in Kazakh villages (Kazakh original).",
+      "source_id": "kz-kalshabayeva-2023",
+      "passage": "Қазақ ауылдарындағы әйелдер арасында үлкен мәдени-тәрбиелік жұмыс жүргізу үшін 1925 жылы 30 шілде де Қазақстан өлкелік комитеті ұйымдастыруымен «Қызыл-Отау» жұмыс істей бастады.",
+      "pdf_page": 8,
+      "printed_page": "126",
+      "section": "Нәтижелер мен талқылаулар (Results and discussion)",
+      "paragraph": null
+    },
+    {
+      "id": "kz-f13",
+      "era": "early-soviet",
+      "topic": "red-yurts",
+      "date": null,
+      "claim": "Red Yurt teams included health workers, literacy teachers and legal workers whose job was to explain to nomads, especially women, their new rights.",
+      "source_id": "kz-novastan-redyurts",
+      "passage": "The red yurt staff consisted of health workers and illiteracy eradication workers as well as legal workers, whose aim was to explain to nomads, especially women, their new rights.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "What is a ‘red yurt’?",
+      "paragraph": "2"
+    },
+    {
+      "id": "kz-f14",
+      "era": "early-soviet",
+      "topic": "red-yurts",
+      "date": "1929",
+      "claim": "According to historian Paula Michaels, about 130 red yurts operated in Kazakhstan by 1929, 100 of them exclusively for women.",
+      "source_id": "kz-novastan-redyurts",
+      "passage": "Michaels also notes that by 1929, of the some 130 ‘red yurts’ operating in Kazakhstan, 100 were exclusively female.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "How extensive was the initiative?",
+      "paragraph": "3"
+    },
+    {
+      "id": "kz-f15",
+      "era": "early-soviet",
+      "topic": "red-yurts",
+      "date": "1927",
+      "claim": "In 1926 the authorities planned two red yurts for each district, but a 1927 article reported only 13 yurts operating in all of Kazakhstan.",
+      "source_id": "kz-novastan-redyurts",
+      "passage": "In 1926, the authorities planned to establish two red yurts for each district. An article in 1927, however, states that only 13 yurts operated in all of Kazakhstan",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "How extensive was the initiative?",
+      "paragraph": "2"
+    },
+    {
+      "id": "kz-f16",
+      "era": "early-soviet",
+      "topic": "red-yurts",
+      "date": "1928",
+      "claim": "Kapira Sadvakasova found about 80 red yurts operating in 1928.",
+      "source_id": "kz-novastan-redyurts",
+      "passage": "Soviet researcher Kapira Sadvakasova found that in 1928 there were about 80 ‘red yurts’ operating",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "How extensive was the initiative?",
+      "paragraph": "3"
+    },
+    {
+      "id": "kz-f17",
+      "era": "early-soviet",
+      "topic": "red-yurts",
+      "date": "1939",
+      "claim": "Some red yurts kept working after collectivization until they were finally disbanded in 1939.",
+      "source_id": "kz-novastan-redyurts",
+      "passage": "Some of them continued to operate even after collectivisation, up until their complete disbandment in 1939.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "How extensive was the initiative?",
+      "paragraph": "1"
+    },
+    {
+      "id": "kz-f18",
+      "era": "early-soviet",
+      "topic": "nomadic-life",
+      "date": "1928",
+      "claim": "As late as 1928, 65 per cent of Kazakhs still practised seasonal nomadism.",
+      "source_id": "kz-novastan-redyurts",
+      "passage": "Although the 1920s saw an increase in sedentary agriculture, especially when compared to the beginning of the 20th century, nomads were still the majority. By1928, 65% of Kazakhs still practised seasonal nomadism",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "‘Red yurts’ and the Sovietisation of Kazakhstan",
+      "paragraph": "1"
+    },
+    {
+      "id": "kz-f19",
+      "era": "early-soviet",
+      "topic": "collectivization",
+      "date": "1930",
+      "claim": "Stalin's collectivization forced Kazakhs to settle on collective farms or in towns and was a principal cause of the 1930-33 famine.",
+      "source_id": "kz-wilson-famine",
+      "passage": "Stalin’s collectivization policies not only forced Kazakhs to settle in towns or collective farms and abandon their historical traditions, but were also a principal cause of the 1930-33 famine in the republic.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "The Kazakh Famine of 1930-33 and the Politics of History in the Post-Soviet Space",
+      "paragraph": "2"
+    },
+    {
+      "id": "kz-f20",
+      "era": "early-soviet",
+      "topic": "collectivization",
+      "date": "1933",
+      "claim": "The famine left Kazakhs a minority in their own republic until after independence in 1991.",
+      "source_id": "kz-wilson-famine",
+      "passage": "The famine rendered Kazakhs a minority within Kazakhstan, and only after the republic gained independence in 1991 did Kazakhs recover a slim demographic majority within their own country.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "The Kazakh Famine of 1930-33 and the Politics of History in the Post-Soviet Space",
+      "paragraph": "2"
+    },
+    {
+      "id": "kz-f21",
+      "era": "early-soviet",
+      "topic": "unveiling",
+      "date": null,
+      "claim": "Unlike the unveiling campaign in Uzbekistan, Soviet policy in Kazakhstan met resistance mainly over attacks on the traditional way of life and over collectivization, which brought famine and displacement.",
+      "source_id": "kz-springer-gender-edu",
+      "passage": "Instead, the Soviet attacks on traditional lifestyle and the collectivisation campaign, which resulted in famine and displacement among Kazakhs, caused resistance among nomadic groups",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "The “Liberation” of Muslim Women",
+      "paragraph": "4"
+    },
+    {
+      "id": "kz-f22",
+      "era": "late-soviet",
+      "topic": "education",
+      "date": "1970",
+      "claim": "In 1970, 45 per cent of Kazakh women took part in higher education, the highest share in Central Asia (Uzbek women 33 per cent, Tajik women 23 per cent).",
+      "source_id": "kz-springer-gender-edu",
+      "passage": "In 1970, Kazakh women (45%) boasted the highest participation in higher education in Central Asia, followed by Uzbeks (33%) and Tajiks (23%) (Michaels, 1998, p.196).",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Soviet Education Policy",
+      "paragraph": "3"
+    },
+    {
+      "id": "kz-f23",
+      "era": "late-soviet",
+      "topic": "labor",
+      "date": "1985",
+      "claim": "In the late 1980s, Kazakh women made up 49 per cent of blue- and white-collar workers, more than Uzbek (43 per cent) or Tajik (39 per cent) women.",
+      "source_id": "kz-springer-gender-edu",
+      "passage": "In the late 1980s, Kazakh women were the most economically productive among Central Asian women, with higher representation in both blue- and white-collar jobs (49% compared to 43% for Uzbek women and 39% for Tajik women)",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "The “Liberation” of Muslim Women",
+      "paragraph": "6"
+    },
+    {
+      "id": "kz-f24",
+      "era": "late-soviet",
+      "topic": "education",
+      "date": null,
+      "claim": "Scholars describe Kazakhs as the most Sovietized Muslim nation, with Kazakh women gaining especially from Soviet programmes in education, politics and the economy.",
+      "source_id": "kz-springer-gender-edu",
+      "passage": "During the Soviet period, the Kazakhs became the most Sovietised Muslim nation (Dave, 2007, p. 2), resulting in Kazakh women particularly benefiting from Soviet initiatives for women’s empowerment in education, politics, and the economy (Michaels, 1998).",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Kazakhstan",
+      "paragraph": "1"
+    },
+    {
+      "id": "kz-f25",
+      "era": "late-soviet",
+      "topic": "labor",
+      "date": "1991",
+      "claim": "In 1991, the last Soviet year, more women than men were employed: 85.8 per cent of working-age women against 84.4 per cent of men.",
+      "source_id": "kz-cedaw-sp-2000",
+      "passage": "Before the independence of Kazakhstan, more women than men were gainfully employed. According to the National Statistical Agency, in 1991 the employment rate (total number gainfully employed as a percentage of population of working age) was 84.4 per cent for men and 85.8 per cent for women.",
+      "pdf_page": 19,
+      "printed_page": null,
+      "section": "Economy: Labour resources",
+      "paragraph": "36"
+    },
+    {
+      "id": "kz-f26",
+      "era": "independence",
+      "topic": "labor",
+      "date": "1991",
+      "claim": "After 1991 the number of working women fell, and the gap with men kept widening.",
+      "source_id": "kz-cedaw-sp-2000",
+      "passage": "After 1991, the number of working women began to decrease and the gap is constantly widening.",
+      "pdf_page": 19,
+      "printed_page": null,
+      "section": "Economy: Labour resources",
+      "paragraph": "36"
+    },
+    {
+      "id": "kz-f27",
+      "era": "independence",
+      "topic": "labor",
+      "date": null,
+      "claim": "In the 1990s many more women than men worked in the informal sector, such as street trading and shuttle trade, which official data missed.",
+      "source_id": "kz-cedaw-sp-2000",
+      "passage": "It should be noted that official data do not reflect the real employment picture. The number of women involved in the informal sector (street trading, shuttle trade, catering, etc.) is considerably higher than that of men.",
+      "pdf_page": 19,
+      "printed_page": null,
+      "section": "Economy: Labour resources",
+      "paragraph": "36"
+    },
+    {
+      "id": "kz-f28",
+      "era": "independence",
+      "topic": "childcare",
+      "date": "1997",
+      "claim": "The number of pre-school establishments fell from 6,551 in 1994 to 1,533 in 1997.",
+      "source_id": "kz-cedaw-sp-2000",
+      "passage": "Pre-school establishments 1994 1995 1997 Total Of which Total Of which Total Of which Urban Rural Urban Rural Urban Rural Total number of establishments 6 551 2 737 3 814 5 058 2 292 2 766 1 533 1 147 386",
+      "pdf_page": 11,
+      "printed_page": null,
+      "section": "General information: Education (Table 10, Pre-school establishments)",
+      "paragraph": "18"
+    },
+    {
+      "id": "kz-f29",
+      "era": "independence",
+      "topic": "childcare",
+      "date": null,
+      "claim": "More than 100,000 day-care places were lost in the early 1990s, and public opinion favoured mothers taking back main responsibility for raising children.",
+      "source_id": "kz-loc-women",
+      "passage": "The early 1990s saw the loss of more than 100,000 day-care spaces, and public opinion strongly favors returning primary responsibility for the rearing and educating of children to mothers.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "1"
+    },
+    {
+      "id": "kz-f30",
+      "era": "independence",
+      "topic": "retraditionalization",
+      "date": "1995-04",
+      "claim": "In April 1995 President Nazarbayev said a goal of the republic should be an economy in which a mother can work at home raising her children.",
+      "source_id": "kz-loc-women",
+      "passage": "In April 1995, President Nazarbayev said that one of the republic's goals must be to create an economy in which a mother can work at home, raising her children.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "1"
+    },
+    {
+      "id": "kz-f31",
+      "era": "independence",
+      "topic": "parliament",
+      "date": null,
+      "claim": "In the mid-1990s almost no women held senior positions in government or business.",
+      "source_id": "kz-loc-women",
+      "passage": "This general opinion has been reflected in governmental appointments and private enterprise; almost no women occupy senior positions in the country, either in government or in business.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "1"
+    },
+    {
+      "id": "kz-f32",
+      "era": "independence",
+      "topic": "reproductive-rights",
+      "date": null,
+      "claim": "In the 1990s Kazakh nationalist parties tried to ban abortion and birth control for Kazakh women.",
+      "source_id": "kz-loc-women",
+      "passage": "With demographic statistics in mind, Kazak nationalist parties have attempted to ban abortions and birth control for Kazak women; they have also made efforts to reduce the number of Kazak women who have children outside marriage.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "1"
+    },
+    {
+      "id": "kz-f33",
+      "era": "independence",
+      "topic": "womens-ngos",
+      "date": "1998",
+      "claim": "In autumn 1998, 20 leading women's organizations formed the Women's Electoral Initiative Coalition, which in 1999 asked all parties to put at least 50 per cent women on their lists.",
+      "source_id": "kz-cedaw-sp-2000",
+      "passage": "In autumn 1998, the Women’s Electoral Initiative Coalition was formed, comprising 20 of the most prominent women’s organizations. In August 1999, the Coalition sent a memorandum to all registered parties demanding that they include at least 50 per cent women on their party lists",
+      "pdf_page": 41,
+      "printed_page": null,
+      "section": "Article 7",
+      "paragraph": "82"
+    },
+    {
+      "id": "kz-f34",
+      "era": "independence",
+      "topic": "polygamy",
+      "date": "1998-01-01",
+      "claim": "The Soviet-era offence of bigamy and polygamy (up to two years in prison) was left out of the new Criminal Code that took effect on 1 January 1998.",
+      "source_id": "kz-cedaw-sp-2000",
+      "passage": "The Criminal Code which was in force until 1 January 1998 stated that bigamy and polygamy were punishable by imprisonment for up to two years (article 107). Bigamy and polygamy were interpreted as cohabitation with two or more women in a joint household irrespective of whether the marriage was officially registered. This crime was not included in the new Criminal Code, which entered into force on 1 January 1998.",
+      "pdf_page": 69,
+      "printed_page": null,
+      "section": "Article 16",
+      "paragraph": "152"
+    },
+    {
+      "id": "kz-f35",
+      "era": "independence",
+      "topic": "bride-kidnapping",
+      "date": "1998-01-01",
+      "claim": "The old code punished abducting a woman against her will with up to three years in prison, but this offence was not carried into the 1998 Criminal Code.",
+      "source_id": "kz-cedaw-sp-2000",
+      "passage": "The same article stated that abducting a woman against her will was punishable by imprisonment for up to three years. These elements of the crime were not included in the new Criminal Code, which entered into force on 1 January 1998.",
+      "pdf_page": 69,
+      "printed_page": null,
+      "section": "Article 16",
+      "paragraph": "154"
+    },
+    {
+      "id": "kz-f36",
+      "era": "independence",
+      "topic": "labor",
+      "date": "2001",
+      "claim": "Kazakhstan's representative told CEDAW in 2001 that economic change had hurt women in the labour market and that women were two thirds of the unemployed.",
+      "source_id": "kz-cedaw-cc-2001",
+      "passage": "The changes currently taking place in the economy had negatively affected the situation of women in the labour market. Women represented two thirds of the unemployed",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "73"
+    },
+    {
+      "id": "kz-f37",
+      "era": "independence",
+      "topic": "parliament",
+      "date": "2001",
+      "claim": "In 2001 women held only 11 per cent of seats in Parliament.",
+      "source_id": "kz-cedaw-cc-2001",
+      "passage": "It also expresses its concern that stereotypical attitudes regarding the role of women and men in society are reflected in the low representation of women in decision-making bodies, and the fact that women hold only 11 per cent of the seats in Parliament.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "89"
+    },
+    {
+      "id": "kz-f38",
+      "era": "independence",
+      "topic": "labor",
+      "date": null,
+      "claim": "After independence, women's political involvement fell, female unemployment rose and social protections for working women were removed.",
+      "source_id": "kz-springer-gender-edu",
+      "passage": "Consequently, there was a reduction in women’s political involvement, a rise in female unemployment, and the elimination of social protections for working women",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Gender Policy Post-independence: Disjunctures and Continuities",
+      "paragraph": "1"
+    },
+    {
+      "id": "kz-f39",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2009-12-04",
+      "claim": "The 2009 Law on Prevention of Domestic Violence (No. 214-IV) defined domestic violence as any deliberate unlawful act or omission within family and domestic relations causing or threatening physical or mental harm.",
+      "source_id": "kz-law-dv-2009",
+      "passage": "domestic violence shall mean any deliberate unlawful act (action or omission) of one person in the sphere of family and domestic relations with respect to the other (others) causing or threatening to cause any physical and (or) mental hurt;",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Chapter 1. GENERAL PROVISIONS Article 1. Basic terms used in this Law",
+      "paragraph": "5"
+    },
+    {
+      "id": "kz-f40",
+      "era": "today",
+      "topic": "gender-equality-law",
+      "date": "2009-12-08",
+      "claim": "The 2009 law on State guarantees of equal rights and equal opportunities of men and women (No. 223-IV) set basic principles for gender equality in all spheres of state and social life.",
+      "source_id": "kz-law-equal-rights-2009",
+      "passage": "This Law shall regulate the social relations in the field of ensuring of the state guarantees of equal rights and equal opportunities of men and women and shall establish the basic principles and regulations, relating to the creation of conditions for gender equality in all spheres of the state and social life.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Law of the Republic of Kazakhstan \"On State Guarantees of Equal Rights and Equal Opportunities of Men and Women\" No 223-IV",
+      "paragraph": "3"
+    },
+    {
+      "id": "kz-f41",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2017",
+      "claim": "In 2017 Kazakhstan decriminalized intentional infliction of minor injury (art. 108) and battery (art. 109), the articles used to prosecute domestic violence, making them administrative offences.",
+      "source_id": "kz-cedaw-co-2019",
+      "passage": "The decriminalization, in 2017, of intentional infliction of minor injury (art. 108 of the Criminal Code) and of battery (art. 109), the criminalization of which had been used to prosecute cases of domestic violence",
+      "pdf_page": 7,
+      "printed_page": null,
+      "section": "Gender-based violence against women",
+      "paragraph": "25(a)"
+    },
+    {
+      "id": "kz-f42",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2019",
+      "claim": "In 2019 CEDAW noted that bride kidnapping was prevalent and that article 125 of the Criminal Code exempted abductors from liability if they voluntarily released the victim.",
+      "source_id": "kz-cedaw-co-2019",
+      "passage": "The prevalence of bride kidnapping, which leads to child and/or forced marriage, and the exemption from criminal liability under article 125 of the Criminal Code (on abduction) in cases of the voluntary release of the abductee;",
+      "pdf_page": 16,
+      "printed_page": null,
+      "section": "Marriage and family relations",
+      "paragraph": "45(c)"
+    },
+    {
+      "id": "kz-f43",
+      "era": "today",
+      "topic": "parliament",
+      "date": "2019",
+      "claim": "In 2019 women held 10.6 per cent of Senate seats, even though the Senate was chaired by a woman.",
+      "source_id": "kz-cedaw-co-2019",
+      "passage": "The low representation of women in the Senate (10.6 per cent), which is presided over by a woman, and at the head of local representative bodies (maslikhat);",
+      "pdf_page": 10,
+      "printed_page": null,
+      "section": "Participation in political and public life",
+      "paragraph": "29(c)"
+    },
+    {
+      "id": "kz-f44",
+      "era": "today",
+      "topic": "activism-restrictions",
+      "date": "2019-09-03",
+      "claim": "On 3 September 2019 an appeals court upheld the refusal to register the feminist initiative Feminita as an NGO.",
+      "source_id": "kz-hrw-2019-feminita",
+      "passage": "An appeals court in Kazakhstan on September 3 upheld a decision denying Feminita, a national feminist initiative, registration as a nongovernmental organization (NGO).",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "1"
+    },
+    {
+      "id": "kz-f45",
+      "era": "today",
+      "topic": "activism-restrictions",
+      "date": "2019-05",
+      "claim": "In May 2019 a judge ruled Feminita ineligible for registration because its goals did not provide for strengthening 'spiritual-moral values'.",
+      "source_id": "kz-hrw-2019-feminita",
+      "passage": "In May 2019, a judge ruled that Feminita was not eligible to register under the Law on Noncommercial Organizations or the Law on Charities, holding that its stated goals did not “provide for the strengthening of existing spiritual-moral values",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "7"
+    },
+    {
+      "id": "kz-f46",
+      "era": "today",
+      "topic": "march-8",
+      "date": "2017-03-08",
+      "claim": "The first feminist march in Kazakhstan was organized by KazFem on 8 March 2017, on domestic violence and bride kidnapping among other issues.",
+      "source_id": "kz-diplomat-2025",
+      "passage": "The first feminist march, organized by KazFem on March 8, 2017, sought to bring attention to issues such as domestic violence, bride kidnapping",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "2"
+    },
+    {
+      "id": "kz-f47",
+      "era": "today",
+      "topic": "march-8",
+      "date": "2021-03",
+      "claim": "In March 2021 Almaty held its first authorized International Women's Day march, calling among other things for domestic violence to be criminalized.",
+      "source_id": "kz-hrw-2021",
+      "passage": "In March, Almaty had its first authorized international women’s day march, with hundreds of peaceful protestors calling for better protection for women’s rights, for gender equality, and criminalization of domestic violence.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "9"
+    },
+    {
+      "id": "kz-f48",
+      "era": "today",
+      "topic": "march-8",
+      "date": "2021-11-26",
+      "claim": "On 26 November 2021 Almaty refused feminist groups a permit for a March 8, 2022 march, citing 'cultural and entertainment events' and repair works at the same place and time.",
+      "source_id": "kz-hrw-2021",
+      "passage": "The Almaty city administration, in written responses, denied the requests on November 26, citing a conflict with \"cultural and entertainment events\" and “repair and installation works” allegedly scheduled on that day at the exact same location and time.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "2"
+    },
+    {
+      "id": "kz-f49",
+      "era": "today",
+      "topic": "labor",
+      "date": "2021-10",
+      "claim": "In October 2021 Kazakhstan abolished its list of occupations prohibited for women.",
+      "source_id": "kz-hrw-2021",
+      "passage": "And while there have been some positive developments in recent months, such as the October abolition of the list of prohibited occupations for women, other longstanding, pressing women’s rights issues remain unaddressed.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "10"
+    },
+    {
+      "id": "kz-f50",
+      "era": "today",
+      "topic": "march-8",
+      "date": "2023-03-08",
+      "claim": "On 8 March 2023 the authorities confined the feminist rally to Gandhi Park with a 300-person limit, but more than 700 people came.",
+      "source_id": "kz-diplomat-2023",
+      "passage": "According to the authorities, the demonstration would have to be confined within the park and could not gather more than 300 people. While the organizers respected the former request, despite having lobbied until the last minute for holding a march across the city, they could not stop residents from joining, and more than 700 gathered for the two-hour event.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "2"
+    },
+    {
+      "id": "kz-f51",
+      "era": "today",
+      "topic": "march-8",
+      "date": "2024",
+      "claim": "In 2024 a ruling Amanat party member got a protest permit after one application, while the feminist group 8March failed in 20 attempts.",
+      "source_id": "kz-diplomat-2025",
+      "passage": "In 2024, Bibinur Sheralieva, head of the social house Rahym and a member of the ruling Amanat Party, was permitted to protest after a single application to the Akimat. In contrast, 8March made 20 unsuccessful attempts to secure a permit.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "5"
+    },
+    {
+      "id": "kz-f52",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2023",
+      "claim": "In 2023 police received 99,026 complaints about family violence, and courts gave administrative sanctions to 67,270 people.",
+      "source_id": "kz-hrw-2024-law",
+      "passage": "According to the Ministry of Internal Affairs, in 2023 police received 99,026 complaints related to family violence and courts sentenced 67,270 people with administrative sanctions.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "4"
+    },
+    {
+      "id": "kz-f53",
+      "era": "today",
+      "topic": "femicide-trial",
+      "date": "2024-05-13",
+      "claim": "Former economy minister Kuandyk Bishimbaev was sentenced to 24 years in prison for beating his wife Saltanat Nukenova to death in November 2023; her family and activists had wanted a life sentence.",
+      "source_id": "kz-rferl-2024-verdict",
+      "passage": "Former Kazakh Economy Minister Quandyq Bishimbaev has been sentenced to 24 years in prison for the \"violent beating\" to death of his wife, Saltanat Nukenova, in November 2023, disappointing activists and her family, who wanted the court to send a message for women's rights with a life sentence.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "1"
+    },
+    {
+      "id": "kz-f54",
+      "era": "today",
+      "topic": "femicide-trial",
+      "date": "2024-05-13",
+      "claim": "The jury found Bishimbaev guilty of torture, murder with extreme violence and repeatedly committing serious crimes.",
+      "source_id": "kz-rferl-2024-verdict",
+      "passage": "The jury found Bishimbaev guilty of torture, murder with extreme violence, and repeatedly committing serious crimes.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "5"
+    },
+    {
+      "id": "kz-f55",
+      "era": "today",
+      "topic": "femicide-trial",
+      "date": "2024",
+      "claim": "The trial was streamed live by the Supreme Court and followed by millions of Kazakhs.",
+      "source_id": "kz-rferl-2024-verdict",
+      "passage": "For millions of Kazakhs the courtroom proceedings streamed live by the Supreme Court and picked up by some of Kazakhstan's largest online media outlets has made for compulsive, if often harrowing, viewing.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "9"
+    },
+    {
+      "id": "kz-f56",
+      "era": "today",
+      "topic": "femicide-trial",
+      "date": "2024-05-13",
+      "claim": "Right after the verdict, Feminita held a march in central Almaty demanding a harsher sentence.",
+      "source_id": "kz-rferl-2024-verdict",
+      "passage": "Shortly after the judge pronounced the court's ruling, the Feminita women's rights group held a march in the center of Kazakhstan's largest city, Almaty, rejecting the court's decision and demanding a harsher sentence for Bishimbaev.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "7"
+    },
+    {
+      "id": "kz-f57",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": null,
+      "claim": "RFE/RL, citing UN Women, reported that around 400 women die from domestic violence in Kazakhstan every year.",
+      "source_id": "kz-rferl-2024-verdict",
+      "passage": "Around 400 women die from domestic violence every year in Kazakhstan, according to UN Women, the United Nations agency for gender equality and the empowerment of women.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "21"
+    },
+    {
+      "id": "kz-f58",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2024-04-15",
+      "claim": "President Tokayev signed a new law strengthening protection of women and children from violence on 15 April 2024; HRW said it fell short in key areas.",
+      "source_id": "kz-hrw-2024-law",
+      "passage": "Kazakhstan’s President Kasym-Jomart Tokayev signed a new law on April,15, 2024, to strengthen protections from violence for women and children, including domestic violence survivors, but it falls short in key areas, Human Rights Watch said today.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "1"
+    },
+    {
+      "id": "kz-f59",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2024-04-15",
+      "claim": "The 2024 law restored criminal penalties for battery and light bodily harm against a dependent or helpless person, the offences decriminalized in 2017.",
+      "source_id": "kz-hrw-2024-law",
+      "passage": "The law reimposes criminal penalties for “battery” and “intentional infliction of light bodily harm” committed against “an individual in helpless condition or financially or otherwise dependent on the perpetrator,” the articles most commonly used in domestic violence cases and introduces tougher penalties for convicted abusers. Both offenses had been decriminalized in 2017.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "5"
+    },
+    {
+      "id": "kz-f60",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2024-04-15",
+      "claim": "Under the 2024 law police must register and investigate all domestic violence cases, even without a complaint from the survivor.",
+      "source_id": "kz-hrw-2024-law",
+      "passage": "In addition, the law provides that police must register and investigate all cases of domestic violence, even in the absence of a survivor’s complaint, including in response to reports of domestic violence in the media or on social media.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "6"
+    },
+    {
+      "id": "kz-f61",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2024-04",
+      "claim": "UN Women describes the April 2024 law as reinstating criminal penalties for acts of domestic violence.",
+      "source_id": "kz-unwomen-2025",
+      "passage": "In April 2024, the country passed a law that reinstated criminal penalties for acts of domestic violence.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "How public outcry sparked legal reforms",
+      "paragraph": "4"
+    },
+    {
+      "id": "kz-f62",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2024-06",
+      "claim": "The 2024 law, 'On Amendments to Ensure the Rights of Women and the Safety of Children', took effect in June 2024 and is popularly called 'Saltanat's Law' after Saltanat Nukenova.",
+      "source_id": "kz-timesca-kidnapping",
+      "passage": "In June 2024, Kazakhstan implemented a sweeping new law entitled “On Amendments to Ensure the Rights of Women and the Safety of Children.” Though years in the making, the law is colloquially known as “Saltanat’s Law,” named after Saltanat Nukenova",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "9"
+    },
+    {
+      "id": "kz-f63",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2024-04",
+      "claim": "The Diplomat writes that domestic violence was reinstated as a crime in April 2024 after public outrage over Nukenova's murder.",
+      "source_id": "kz-diplomat-2025",
+      "passage": "domestic violence was decriminalized in 2017 and only reinstated as a crime in April 2024 after public outrage over Nukenova’s murder.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "8"
+    },
+    {
+      "id": "kz-f64",
+      "era": "today",
+      "topic": "forced-marriage",
+      "date": "2025-07",
+      "claim": "In July 2025 President Tokayev signed a law creating criminal liability for stalking and forced marriage.",
+      "source_id": "kz-unwomen-2025",
+      "passage": "In another major step taken just this month, President Kassym-Jomart Tokayev signed a new law introducing criminal liability for stalking and forced marriage.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Progress and hope in Kazakhstan today",
+      "paragraph": "2"
+    },
+    {
+      "id": "kz-f65",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2026",
+      "claim": "By 2026 Kazakhstan had criminalized forced marriage and removed the exemption from liability for abductors who voluntarily release the victim.",
+      "source_id": "kz-cedaw-co-2026",
+      "passage": "The Committee notes that the State Party has criminalized forced marriage and removed the provision exempting perpetrators from criminal liability for abduction in cases where the victim has been voluntarily released.",
+      "pdf_page": 7,
+      "printed_page": null,
+      "section": "Gender-based violence against women and girls",
+      "paragraph": "30"
+    },
+    {
+      "id": "kz-f66",
+      "era": "today",
+      "topic": "forced-marriage",
+      "date": "2025",
+      "claim": "A Mazhilis deputy said 214 complaints of forced marriage were filed over three years, and only ten reached court.",
+      "source_id": "kz-timesca-kidnapping",
+      "passage": "Over the past three years, 214 complaints have been filed in Kazakhstan from people who were forced into marriage. Only ten of them reached court.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "5"
+    },
+    {
+      "id": "kz-f67",
+      "era": "today",
+      "topic": "parliament",
+      "date": "2026",
+      "claim": "Women's share of seats in parliament rose to 33.8 per cent, and policies aim for 30 per cent women in leadership positions by 2030.",
+      "source_id": "kz-cedaw-co-2026",
+      "passage": "The Committee notes the increase to 33.8 per cent in women’s representation in parliament and the adoption of policies aimed at achieving 30 per cent representation of women in leadership positions by 2030",
+      "pdf_page": 9,
+      "printed_page": null,
+      "section": "Participation in political and public life",
+      "paragraph": "34"
+    },
+    {
+      "id": "kz-f68",
+      "era": "today",
+      "topic": "quotas",
+      "date": "2026",
+      "claim": "Electoral reforms introduced a 30 per cent quota shared by women, youth and persons with disabilities on party lists; CEDAW found this combined quota does not ensure enough women.",
+      "source_id": "kz-cedaw-co-2026",
+      "passage": "including through electoral reforms introducing a 30 per cent quota for the representation of women, youth and persons with disabilities on electoral lists of political parties. However, the Committee notes with concern that the cumulative nature of this quota fails to ensure an adequate level of representation of women.",
+      "pdf_page": 6,
+      "printed_page": null,
+      "section": "Temporary special measures",
+      "paragraph": "26"
+    },
+    {
+      "id": "kz-f69",
+      "era": "today",
+      "topic": "quotas",
+      "date": "2026-10-06",
+      "claim": "The Kazakh delegation described the quota to CEDAW as a mandatory 30 per cent quota for women and youth on party candidate lists for parliament and local councils.",
+      "source_id": "kz-ungeneva-2026",
+      "passage": "A key instrument was the legislative introduction of a mandatory 30 per cent quota for women and youth on candidate lists of political parties for elections to the Parliament and local representative bodies",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Experts of the Committee on the Elimination of Discrimination against Women Welcome Commendable Efforts in Kazakhstan, Ask about Women’s Access to Justice and Legal Aid",
+      "paragraph": "19"
+    },
+    {
+      "id": "kz-f70",
+      "era": "today",
+      "topic": "constitution",
+      "date": "2026-03",
+      "claim": "The Constitution adopted in March 2026 no longer expressly guarantees that ratified international treaties such as CEDAW take precedence over domestic law.",
+      "source_id": "kz-cedaw-co-2026",
+      "passage": "The Committee is concerned that the Constitution adopted in March 2026 no longer expressly guarantees the precedence of ratified international treaties over domestic legislation.",
+      "pdf_page": 3,
+      "printed_page": null,
+      "section": "Applicability of the Convention",
+      "paragraph": "11"
+    },
+    {
+      "id": "kz-f71",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2026-03",
+      "claim": "The 2009 domestic violence law was repealed by the Law on Prevention of Offences, which took effect in March 2026 and covers domestic violence within a broader prevention framework.",
+      "source_id": "kz-hrw-2026",
+      "passage": "The 2009 Law on Prevention of Domestic Violence was repealed by the Law on Prevention of Offences, which entered into force in March and addresses domestic violence within a broader prevention framework.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "5"
+    },
+    {
+      "id": "kz-f72",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2026-10-06",
+      "claim": "At its CEDAW review on 6 October 2026, Kazakhstan pledged new legislation to make domestic violence a stand-alone crime.",
+      "source_id": "kz-hrw-2026",
+      "passage": "During its October 6 review by the United Nations Committee on the Elimination of Discrimination against Women (CEDAW), Kazakhstan pledged new legislation to make domestic violence a standalone crime",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "1"
+    },
+    {
+      "id": "kz-f73",
+      "era": "today",
+      "topic": "womens-ngos",
+      "date": "2026-10-06",
+      "claim": "A CEDAW expert said Kazakhstan has over 3,000 NGOs, more than 500 of them working on women's issues, many hampered by restrictive laws.",
+      "source_id": "kz-ungeneva-2026",
+      "passage": "Kazakhstan had over 3,000 non-governmental organizations, with more than 500 working on women’s issues. However, many women’s rights organizations faced legislation that restrained their ability to operate, provide aid and secure funding.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Experts of the Committee on the Elimination of Discrimination against Women Welcome Commendable Efforts in Kazakhstan, Ask about Women’s Access to Justice and Legal Aid",
+      "paragraph": "41"
+    },
+    {
+      "id": "kz-f74",
+      "era": "today",
+      "topic": "womens-ngos",
+      "date": "2026-10-06",
+      "claim": "The Kazakh delegation put the number of active NGOs directly protecting women's rights at 200.",
+      "source_id": "kz-ungeneva-2026",
+      "passage": "Responding, the delegation said there were 200 active non-governmental organizations directly involved in protecting the rights of women and ensuring gender equality.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Experts of the Committee on the Elimination of Discrimination against Women Welcome Commendable Efforts in Kazakhstan, Ask about Women’s Access to Justice and Legal Aid",
+      "paragraph": "43"
+    },
+    {
+      "id": "kz-f75",
+      "era": "today",
+      "topic": "activism-restrictions",
+      "date": "2025-02-28",
+      "claim": "Feminita co-founder Zhanar Sekerbayeva was arrested on 28 February 2025 and activist Aktorgyn Akkenzhebalasy on 3 March, both over a 2024 protest demanding life imprisonment for Bishimbayev.",
+      "source_id": "kz-diplomat-2025",
+      "passage": "Zhanar Sekerbayeva, a co-founder of the Kazakhstan-based feminist organization Feminita, was arrested on February 28. Just a few days later, on March 3, another feminist activist, Aktorgyn Akkenzhebalasy was detained. Both were accused of participating in a peaceful protest in 2024 demanding life imprisonment for former Economy Minister Kuandyk Bishimbayev",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "1"
+    },
+    {
+      "id": "kz-f76",
+      "era": "today",
+      "topic": "activism-restrictions",
+      "date": "2026-03",
+      "claim": "A law banning 'propaganda of nontraditional sexual orientation' was adopted in December 2025 and took effect in March 2026, raising risks for LGBT and nondiscrimination advocates.",
+      "source_id": "kz-hrw-2026-activist",
+      "passage": "Legislation banning so-called propaganda of nontraditional sexual orientation was adopted in December 2025 and took effect in March 2026, putting LGBT rights advocates, and others working on nondiscrimination, at increased risk of harassment and prosecution.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "9"
+    },
+    {
+      "id": "kz-f77",
+      "era": "today",
+      "topic": "activism-restrictions",
+      "date": "2026-03-26",
+      "claim": "On 26 March 2026 prosecutors charged Zhanar Sekerbayeva with battery; HRW says the case appears to be retaliation for her LGBT rights activism.",
+      "source_id": "kz-hrw-2026-activist",
+      "passage": "The charges, brought on March 26, 2026, follow an investigation into Zhanar Sekerbayeva, which appears to have been in retaliation for her activism for lesbian, gay, bisexual, and transgender (LGBT) rights.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "(opening text, no heading)",
+      "paragraph": "2"
+    },
+    {
+      "id": "kz-f78",
+      "era": "today",
+      "topic": "bride-kidnapping",
+      "date": "2026-10-06",
+      "claim": "The Kazakh delegation told CEDAW that bride kidnapping was losing popularity and that fewer people viewed it positively.",
+      "source_id": "kz-ungeneva-2026",
+      "passage": "When young people decided to marry, it was often to save resources - bride kidnapping was losing popularity, and the number of those viewing it positively was decreasing.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Experts of the Committee on the Elimination of Discrimination against Women Welcome Commendable Efforts in Kazakhstan, Ask about Women’s Access to Justice and Legal Aid",
+      "paragraph": "57"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1908",
+      "event": "School for girls opens in Kopal",
+      "fact_ids": [
+        "kz-f06"
+      ]
+    },
+    {
+      "date": "1917",
+      "event": "Alash Orda conference in Orenburg backs equal political rights and free choice of spouse for women",
+      "fact_ids": [
+        "kz-f04",
+        "kz-f05"
+      ]
+    },
+    {
+      "date": "1920-12",
+      "event": "Decree abolishes kalym (bride price) in the Kazakh ASSR",
+      "fact_ids": [
+        "kz-f10"
+      ]
+    },
+    {
+      "date": "1925-07-30",
+      "event": "First 'Red Yurts' begin work among women in Kazakh villages",
+      "fact_ids": [
+        "kz-f12"
+      ]
+    },
+    {
+      "date": "1930",
+      "event": "Forced collectivization and settlement of nomads; famine of 1930-33",
+      "fact_ids": [
+        "kz-f19",
+        "kz-f20"
+      ]
+    },
+    {
+      "date": "1991",
+      "event": "Independence; women's employment begins to fall",
+      "fact_ids": [
+        "kz-f25",
+        "kz-f26"
+      ]
+    },
+    {
+      "date": "1998-01-01",
+      "event": "New Criminal Code drops offences of polygamy and abduction of a woman",
+      "fact_ids": [
+        "kz-f34",
+        "kz-f35"
+      ]
+    },
+    {
+      "date": "2009-12",
+      "event": "Laws on prevention of domestic violence and on equal rights of men and women",
+      "fact_ids": [
+        "kz-f39",
+        "kz-f40"
+      ]
+    },
+    {
+      "date": "2017",
+      "event": "Battery and minor injury decriminalized",
+      "fact_ids": [
+        "kz-f41"
+      ]
+    },
+    {
+      "date": "2017-03-08",
+      "event": "KazFem holds the first feminist march",
+      "fact_ids": [
+        "kz-f46"
+      ]
+    },
+    {
+      "date": "2019-09-03",
+      "event": "Appeals court upholds refusal to register Feminita",
+      "fact_ids": [
+        "kz-f44"
+      ]
+    },
+    {
+      "date": "2021-03",
+      "event": "First authorized March 8 march in Almaty",
+      "fact_ids": [
+        "kz-f47"
+      ]
+    },
+    {
+      "date": "2024-04-15",
+      "event": "Tokayev signs 'Saltanat's Law' on women's rights and children's safety",
+      "fact_ids": [
+        "kz-f58",
+        "kz-f62"
+      ]
+    },
+    {
+      "date": "2024-05-13",
+      "event": "Bishimbaev sentenced to 24 years for killing Saltanat Nukenova",
+      "fact_ids": [
+        "kz-f53"
+      ]
+    },
+    {
+      "date": "2025-07",
+      "event": "Forced marriage and stalking become crimes",
+      "fact_ids": [
+        "kz-f64",
+        "kz-f65"
+      ]
+    },
+    {
+      "date": "2026-03",
+      "event": "New Constitution; 2009 domestic violence law replaced; 'LGBT propaganda' ban takes effect",
+      "fact_ids": [
+        "kz-f70",
+        "kz-f71",
+        "kz-f76"
+      ]
+    },
+    {
+      "date": "2026-10-06",
+      "event": "CEDAW reviews Kazakhstan; government pledges to make domestic violence a stand-alone crime",
+      "fact_ids": [
+        "kz-f72",
+        "kz-f67"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Akkagaz Doszhanova",
+      "dates": "died 21 January 1932, aged 39",
+      "summary": "Born in Turgay region, she studied in Orenburg and Moscow and graduated in medicine in Tashkent. With Gulsum Asfendiyarova she was among the first Kazakh women to become certified doctors, and she worked as a pediatrician and educator in Tashkent boarding schools.",
+      "fact_ids": [
+        "kz-f08",
+        "kz-f09"
+      ]
+    },
+    {
+      "name": "Saltanat Nukenova",
+      "dates": "died November 2023, aged 31",
+      "summary": "Nukenova was killed by her husband, former economy minister Kuandyk Bishimbaev, who was sentenced to 24 years in May 2024. The televised trial and public outrage over her death helped drive the April 2024 law, popularly called 'Saltanat's Law'.",
+      "fact_ids": [
+        "kz-f53",
+        "kz-f62",
+        "kz-f63"
+      ]
+    },
+    {
+      "name": "Zhanar Sekerbayeva (also spelled Sekerbaeva)",
+      "dates": "co-founded Feminita, active informally since 2015",
+      "summary": "Co-founder of the feminist initiative Feminita, which the authorities have repeatedly refused to register. She led protests after the Bishimbaev verdict, was arrested in 2025 over a 2024 protest, and was charged with battery in 2026 in a case HRW says appears to be retaliation.",
+      "fact_ids": [
+        "kz-f44",
+        "kz-f56",
+        "kz-f75",
+        "kz-f77"
+      ]
+    }
+  ],
+  "then_and_now": [
+    {
+      "theme": "Women in parliament",
+      "then_fact_ids": [
+        "kz-f37"
+      ],
+      "now_fact_ids": [
+        "kz-f67",
+        "kz-f68"
+      ],
+      "note": "From 11 per cent of seats in 2001 to 33.8 per cent by the 2026 CEDAW review, helped by a party-list quota that women share with youth and people with disabilities."
+    },
+    {
+      "theme": "Bride kidnapping and forced marriage",
+      "then_fact_ids": [
+        "kz-f10",
+        "kz-f35",
+        "kz-f42"
+      ],
+      "now_fact_ids": [
+        "kz-f64",
+        "kz-f65"
+      ],
+      "note": "Soviet decrees of the 1920s punished forced and underage marriage. The 1998 code dropped abduction of a woman and coercion to marry as separate crimes, and a 'voluntary release' exemption was still in place in 2019. Forced marriage became a crime again in 2025."
+    },
+    {
+      "theme": "Domestic violence law",
+      "then_fact_ids": [
+        "kz-f39",
+        "kz-f41"
+      ],
+      "now_fact_ids": [
+        "kz-f59",
+        "kz-f71",
+        "kz-f72"
+      ],
+      "note": "A 2009 prevention law, decriminalization of battery in 2017, partial recriminalization in 2024, and in 2026 a pledge to make domestic violence a stand-alone crime."
+    },
+    {
+      "theme": "Women's work",
+      "then_fact_ids": [
+        "kz-f23",
+        "kz-f25"
+      ],
+      "now_fact_ids": [
+        "kz-f26",
+        "kz-f27",
+        "kz-f36"
+      ],
+      "note": "In the late Soviet years more Kazakh women than men were employed; after 1991 women's employment fell and many moved into informal trade."
+    }
+  ],
+  "data_points": [
+    {
+      "indicator": "Kazakh women's participation in higher education",
+      "year": 1970,
+      "value": 45,
+      "unit": "per cent",
+      "fact_id": "kz-f22"
+    },
+    {
+      "indicator": "Employment rate of working-age women",
+      "year": 1991,
+      "value": 85.8,
+      "unit": "per cent",
+      "fact_id": "kz-f25"
+    },
+    {
+      "indicator": "Employment rate of working-age men",
+      "year": 1991,
+      "value": 84.4,
+      "unit": "per cent",
+      "fact_id": "kz-f25"
+    },
+    {
+      "indicator": "Pre-school establishments",
+      "year": 1994,
+      "value": 6551,
+      "unit": "establishments",
+      "fact_id": "kz-f28"
+    },
+    {
+      "indicator": "Pre-school establishments",
+      "year": 1997,
+      "value": 1533,
+      "unit": "establishments",
+      "fact_id": "kz-f28"
+    },
+    {
+      "indicator": "Women's share of seats in Parliament",
+      "year": 2001,
+      "value": 11,
+      "unit": "per cent",
+      "fact_id": "kz-f37"
+    },
+    {
+      "indicator": "Women's share of Senate seats",
+      "year": 2019,
+      "value": 10.6,
+      "unit": "per cent",
+      "fact_id": "kz-f43"
+    },
+    {
+      "indicator": "Family violence complaints received by police",
+      "year": 2023,
+      "value": 99026,
+      "unit": "complaints",
+      "fact_id": "kz-f52"
+    },
+    {
+      "indicator": "Women's share of seats in parliament",
+      "year": 2026,
+      "value": 33.8,
+      "unit": "per cent",
+      "fact_id": "kz-f67"
+    }
+  ],
+  "disagreements": [
+    {
+      "note": "Did the 2024 law criminalize domestic violence? UN Women and The Diplomat say it reinstated criminal penalties or made domestic violence a crime again. HRW and the CEDAW Committee say it only recriminalized battery and light bodily harm and did not create a stand-alone domestic violence offence.",
+      "fact_ids": [
+        "kz-f61",
+        "kz-f63",
+        "kz-f59",
+        "kz-f71",
+        "kz-f72"
+      ]
+    },
+    {
+      "note": "Deaths from domestic violence are uncertain. RFE/RL, citing UN Women, gives about 400 women a year. UN Women's own 2025 page gives 80 as the average number of women killed by partners each year, a narrower measure. Analysts quoted by RFE/RL say the real numbers are likely higher.",
+      "fact_ids": [
+        "kz-f57"
+      ]
+    },
+    {
+      "note": "Red Yurt counts vary. A 1927 article counts only 13 in all of Kazakhstan, Sadvakasova about 80 in 1928 (Paula Michaels gives 69 for 1928), and Michaels about 130 by 1929. Start dates differ too: Kalshabayeva et al. date the first 'Kyzyl Otau' to 30 July 1925, while Novastan says the Red Yurts proper were launched in 1928, with earlier 'yurts' up to four years before.",
+      "fact_ids": [
+        "kz-f15",
+        "kz-f16",
+        "kz-f14",
+        "kz-f12"
+      ]
+    },
+    {
+      "note": "Quota wording differs. CEDAW (2026) describes a 30 per cent quota shared by women, youth and persons with disabilities. The Kazakh delegation called it a quota 'for women and youth'.",
+      "fact_ids": [
+        "kz-f68",
+        "kz-f69"
+      ]
+    },
+    {
+      "note": "Number of women's NGOs: a CEDAW expert cited more than 500 working on women's issues, but the delegation said 200 are directly involved in protecting women's rights.",
+      "fact_ids": [
+        "kz-f73",
+        "kz-f74"
+      ]
+    },
+    {
+      "note": "Dates and wording for the 2024 law differ. HRW gives the signing date as 15 April 2024, while the Times of Central Asia says Kazakhstan 'implemented' it in June 2024. The Times of Central Asia also calls Bishimbayev Nukenova's 'common-law husband', while RFE/RL and HRW call her his wife.",
+      "fact_ids": [
+        "kz-f58",
+        "kz-f62",
+        "kz-f53"
+      ]
+    },
+    {
+      "note": "The famine toll is an estimate: Cameron gives 1.5 million dead, about 1.3 million of them ethnic Kazakhs. Only this one estimate was checked here.",
+      "fact_ids": [
+        "kz-f19",
+        "kz-f20"
+      ]
+    },
+    {
+      "note": "The 1990s employment and NGO data in Kazakhstan's 2000 CEDAW report are official government figures; the report itself says official data miss informal work.",
+      "fact_ids": [
+        "kz-f25",
+        "kz-f27",
+        "kz-f33"
+      ]
+    }
+  ],
+  "dropped_leads": [
+    {
+      "lead": "ADB Kazakhstan Country Gender Assessment (December 2018)",
+      "why": "The PDF blocks plain and browser fetches (403 or forced download). A workaround that saved a local copy was blocked by the session's permission system, so the report was not used."
+    },
+    {
+      "lead": "Library of Congress country study pages on Kazakh history (nomadic society, Soviet period)",
+      "why": "countrystudies.us began refusing or timing out requests after the 'Role of Women' page was saved; the marines.mil PDF of the full 1996 study returned 403."
+    },
+    {
+      "lead": "Kundakbayeva and Teleuova (2015) on Kazakh women's status before 1917 (kalym, levirate, adat)",
+      "why": "The saved PDF is Russian text broken by hyphenation, and the English abstract lines are hyphen-split, so no clean verbatim passage could be confirmed; dropped."
+    },
+    {
+      "lead": "Levirate (amengerlik) and women's role in the aul described in detail",
+      "why": "Only covered in summary form (Kalshabayeva abstract and Soviet decrees); no fetchable English source with a usable passage on how amengerlik worked."
+    },
+    {
+      "lead": "Kobayashi (CEU thesis, 2025) on late-Soviet Kazakh women's labor",
+      "why": "PDF returned 403 and redirected to a login portal."
+    },
+    {
+      "lead": "Palgrave chapter PDF via Nazarbayev University repository",
+      "why": "Repository requires login; the same chapter was saved instead from the Springer open-access page."
+    },
+    {
+      "lead": "Bishimbayev case details (8-hour beating, CCTV), Zhazira Adauova killing (2026)",
+      "why": "Available in saved sources but left out on purpose, to avoid graphic detail."
+    },
+    {
+      "lead": "Bride kidnapping penalty ranges in the 2025 amendments (2 to 10 years reported)",
+      "why": "Only seen in search snippets from secondary outlets with conflicting numbers; not saved or verified."
+    },
+    {
+      "lead": "Khassanova, Demokratizatsiya article on 1990s women's NGOs and the 1997 first Report on the Status of Women",
+      "why": "The archive URL returned 404."
+    },
+    {
+      "lead": "Amnesty International, OSCE and UNDP material on Kazakh women",
+      "why": "Not reached in the time available; other NGO and UN sources cover the same ground."
+    }
+  ]
+}

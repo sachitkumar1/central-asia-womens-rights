@@ -1,0 +1,2417 @@
+[
+ {
+  "path": "/",
+  "title": "Home",
+  "description": "A sourced, illustrated history of women's rights in Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan.",
+  "sections": [
+   {
+    "id": "opening",
+    "kind": "intro",
+    "title": "Women's rights in Central Asia",
+    "blocks": [
+     {
+      "type": "plain",
+      "text": "How laws, customs and the women who pushed against them changed life in Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan."
+     },
+     {
+      "type": "quote",
+      "quote": "uz-q04",
+      "size": "large"
+     }
+    ]
+   },
+   {
+    "id": "five-countries",
+    "kind": "map",
+    "title": "Five countries, five stories",
+    "blocks": [
+     {
+      "type": "plain",
+      "text": "Choose a country on the map or in the list to read its chapter. Each one moves through five eras, from customary law to the present."
+     },
+     {
+      "type": "country",
+      "country": "kz",
+      "verdict": null,
+      "claim": "home.five-countries.1"
+     },
+     {
+      "type": "country",
+      "country": "kg",
+      "verdict": null,
+      "claim": "home.five-countries.2"
+     },
+     {
+      "type": "country",
+      "country": "tj",
+      "verdict": null,
+      "claim": "home.five-countries.3"
+     },
+     {
+      "type": "country",
+      "country": "tm",
+      "verdict": null,
+      "claim": "home.five-countries.4"
+     },
+     {
+      "type": "country",
+      "country": "uz",
+      "verdict": null,
+      "claim": "home.five-countries.5"
+     }
+    ]
+   },
+   {
+    "id": "archive",
+    "kind": "figure",
+    "title": "From the archive",
+    "blocks": [
+     {
+      "type": "image",
+      "image": "prokudin-gorskii-woman-at-yurt",
+      "layout": "full"
+     }
+    ]
+   },
+   {
+    "id": "how-to-read",
+    "kind": "text",
+    "title": "Every line has a source",
+    "blocks": [
+     {
+      "type": "plain",
+      "text": "Each paragraph ends with a small source button in MLA style. Press it to see the full citation, the exact page and paragraph, the words the source uses, and a link that opens the source at that spot."
+     },
+     {
+      "type": "plain",
+      "text": "Where sources disagree, or a number is only an estimate, the text says so."
+     }
+    ]
+   }
+  ],
+  "id": "home"
+ },
+ {
+  "path": "/kazakhstan",
+  "title": "Kazakhstan",
+  "country": "kz",
+  "description": "From nomadic women of the steppe and the red yurts of the 1920s to Saltanat's Law in 2024: the history of women's rights in Kazakhstan, fully sourced.",
+  "sections": [
+   {
+    "id": "hero",
+    "kind": "hero",
+    "title": "Kazakhstan",
+    "content_note": "This chapter describes domestic violence, a killing and a famine.",
+    "blocks": [
+     {
+      "type": "lede",
+      "claim": "kz.hero.1"
+     }
+    ]
+   },
+   {
+    "id": "before-1917",
+    "kind": "era",
+    "era": "pre-soviet",
+    "dateline": "Before 1917",
+    "title": "Women of the steppe",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "kz.before-1917.1"
+     },
+     {
+      "type": "p",
+      "claim": "kz.before-1917.2"
+     },
+     {
+      "type": "image",
+      "image": "kazakh-bride-saukele-c1870",
+      "layout": "inset"
+     },
+     {
+      "type": "p",
+      "claim": "kz.before-1917.3"
+     },
+     {
+      "type": "p",
+      "claim": "kz.before-1917.4"
+     }
+    ]
+   },
+   {
+    "id": "early-soviet",
+    "kind": "era",
+    "era": "early-soviet",
+    "dateline": "1917-1930s",
+    "title": "Red yurts and a famine",
+    "content_note": "This section mentions the famine of 1930 to 1933.",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "kz.early-soviet.1"
+     },
+     {
+      "type": "p",
+      "claim": "kz.early-soviet.2"
+     },
+     {
+      "type": "p",
+      "claim": "kz.early-soviet.3"
+     },
+     {
+      "type": "quote",
+      "quote": "kz-q12",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "kz.early-soviet.4"
+     },
+     {
+      "type": "quote",
+      "quote": "kz-q16",
+      "size": "large"
+     },
+     {
+      "type": "p",
+      "claim": "kz.early-soviet.5"
+     }
+    ]
+   },
+   {
+    "id": "late-soviet",
+    "kind": "era",
+    "era": "late-soviet",
+    "dateline": "1940s-1991",
+    "title": "Classrooms and offices",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "kz.late-soviet.1"
+     },
+     {
+      "type": "p",
+      "claim": "kz.late-soviet.2"
+     }
+    ]
+   },
+   {
+    "id": "independence",
+    "kind": "era",
+    "era": "independence",
+    "dateline": "The 1990s",
+    "title": "Pushed back home",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "kz.independence.1"
+     },
+     {
+      "type": "p",
+      "claim": "kz.independence.2"
+     },
+     {
+      "type": "p",
+      "claim": "kz.independence.3"
+     },
+     {
+      "type": "p",
+      "claim": "kz.independence.4"
+     }
+    ]
+   },
+   {
+    "id": "then-now",
+    "kind": "then-now",
+    "dateline": "Then and now",
+    "title": "Laws that came and went",
+    "blocks": [
+     {
+      "type": "then-now",
+      "theme": "Kidnapping a bride",
+      "thenLabel": "1990s",
+      "nowLabel": "2026",
+      "then": "kz.then-now.1",
+      "now": "kz.then-now.2"
+     },
+     {
+      "type": "then-now",
+      "theme": "Violence at home",
+      "thenLabel": "2017",
+      "nowLabel": "2024",
+      "then": "kz.then-now.3",
+      "now": "kz.then-now.4"
+     }
+    ]
+   },
+   {
+    "id": "today",
+    "kind": "era",
+    "era": "today",
+    "dateline": "2000-now",
+    "title": "Saltanat's Law",
+    "content_note": "This section describes domestic violence and a killing.",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "kz.today.1"
+     },
+     {
+      "type": "quote",
+      "quote": "kz-q13",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "kz.today.2"
+     },
+     {
+      "type": "quote",
+      "quote": "kz-q01",
+      "size": "large"
+     },
+     {
+      "type": "p",
+      "claim": "kz.today.3"
+     },
+     {
+      "type": "quote",
+      "quote": "kz-q09",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "kz.today.4"
+     },
+     {
+      "type": "p",
+      "claim": "kz.today.5"
+     },
+     {
+      "type": "quote",
+      "quote": "kz-q05",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "kz.today.6"
+     },
+     {
+      "type": "quote",
+      "quote": "kz-q10",
+      "size": "large"
+     },
+     {
+      "type": "p",
+      "claim": "kz.today.7"
+     },
+     {
+      "type": "image",
+      "image": "aiman-umarova-2018",
+      "layout": "inset"
+     },
+     {
+      "type": "p",
+      "claim": "kz.today.8"
+     },
+     {
+      "type": "quote",
+      "quote": "kz-q07",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "kz.today.9"
+     }
+    ]
+   },
+   {
+    "id": "in-numbers",
+    "kind": "data",
+    "dateline": "In numbers",
+    "title": "Seats and work",
+    "blocks": [
+     {
+      "type": "chart",
+      "chart": "parliament",
+      "focus": "kz",
+      "sources": [
+       "wb-parliament"
+      ],
+      "note": "kz.in-numbers.1"
+     },
+     {
+      "type": "chart",
+      "chart": "labor",
+      "focus": "kz",
+      "sources": [
+       "wb-lfp-f",
+       "wb-lfp-m"
+      ],
+      "note": "kz.in-numbers.2"
+     }
+    ]
+   },
+   {
+    "id": "timeline",
+    "kind": "timeline",
+    "dateline": "Key moments",
+    "title": "Kazakhstan on one thread",
+    "blocks": [
+     {
+      "type": "event",
+      "date": "1908",
+      "claim": "kz.timeline.1"
+     },
+     {
+      "type": "event",
+      "date": "1917",
+      "claim": "kz.timeline.2"
+     },
+     {
+      "type": "event",
+      "date": "1920",
+      "claim": "kz.timeline.3"
+     },
+     {
+      "type": "event",
+      "date": "1925",
+      "claim": "kz.timeline.4"
+     },
+     {
+      "type": "event",
+      "date": "1930",
+      "claim": "kz.timeline.5"
+     },
+     {
+      "type": "event",
+      "date": "1970",
+      "claim": "kz.timeline.6"
+     },
+     {
+      "type": "event",
+      "date": "1998",
+      "claim": "kz.timeline.7"
+     },
+     {
+      "type": "event",
+      "date": "2009",
+      "claim": "kz.timeline.8"
+     },
+     {
+      "type": "event",
+      "date": "2017",
+      "claim": "kz.timeline.9"
+     },
+     {
+      "type": "event",
+      "date": "2021",
+      "claim": "kz.timeline.10"
+     },
+     {
+      "type": "event",
+      "date": "2024",
+      "claim": "kz.timeline.11"
+     },
+     {
+      "type": "event",
+      "date": "2025",
+      "claim": "kz.timeline.12"
+     },
+     {
+      "type": "event",
+      "date": "2026",
+      "claim": "kz.timeline.13"
+     }
+    ]
+   },
+   {
+    "id": "people",
+    "kind": "profiles",
+    "dateline": "People",
+    "title": "Women who shaped the story",
+    "blocks": [
+     {
+      "type": "profile",
+      "name": "Akkagaz Doszhanova",
+      "dates": "Died 1932",
+      "role": "Doctor",
+      "claim": "kz.people.1"
+     },
+     {
+      "type": "profile",
+      "name": "Saltanat Nukenova",
+      "dates": "Killed 2023",
+      "role": null,
+      "claim": "kz.people.2"
+     },
+     {
+      "type": "profile",
+      "name": "Zhanar Sekerbayeva",
+      "dates": null,
+      "role": "Co-founder of Feminita",
+      "claim": "kz.people.3"
+     }
+    ]
+   }
+  ],
+  "id": "kz"
+ },
+ {
+  "path": "/kyrgyzstan",
+  "title": "Kyrgyzstan",
+  "country": "kg",
+  "description": "How Kyrgyz women went from herding as near equals under customary law to fighting bride kidnapping in court and in the streets, with every fact sourced.",
+  "sections": [
+   {
+    "id": "hero",
+    "kind": "hero",
+    "title": "Kyrgyzstan",
+    "content_note": "This chapter describes bride kidnapping, rape and the killing of women.",
+    "blocks": [
+     {
+      "type": "lede",
+      "claim": "kg.hero.1"
+     }
+    ]
+   },
+   {
+    "id": "before-1917",
+    "kind": "era",
+    "era": "pre-soviet",
+    "dateline": "Before 1917",
+    "title": "Herders, kin and custom",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "kg.before-1917.1"
+     },
+     {
+      "type": "p",
+      "claim": "kg.before-1917.2"
+     },
+     {
+      "type": "p",
+      "claim": "kg.before-1917.3"
+     },
+     {
+      "type": "p",
+      "claim": "kg.before-1917.4"
+     },
+     {
+      "type": "p",
+      "claim": "kg.before-1917.5"
+     },
+     {
+      "type": "quote",
+      "quote": "kg-q16",
+      "size": "large"
+     }
+    ]
+   },
+   {
+    "id": "early-soviet",
+    "kind": "era",
+    "era": "early-soviet",
+    "dateline": "1917-1930s",
+    "title": "Decrees from a new state",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "kg.early-soviet.1"
+     },
+     {
+      "type": "p",
+      "claim": "kg.early-soviet.2"
+     },
+     {
+      "type": "p",
+      "claim": "kg.early-soviet.3"
+     },
+     {
+      "type": "image",
+      "image": "pishpek-1925-womens-day-demonstration",
+      "layout": "wide"
+     },
+     {
+      "type": "p",
+      "claim": "kg.early-soviet.4"
+     }
+    ]
+   },
+   {
+    "id": "late-soviet",
+    "kind": "era",
+    "era": "late-soviet",
+    "dateline": "1940s-1991",
+    "title": "Work, school and a glass ceiling",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "kg.late-soviet.1"
+     },
+     {
+      "type": "p",
+      "claim": "kg.late-soviet.2"
+     },
+     {
+      "type": "p",
+      "claim": "kg.late-soviet.3"
+     }
+    ]
+   },
+   {
+    "id": "independence",
+    "kind": "era",
+    "era": "independence",
+    "dateline": "The 1990s",
+    "title": "Independence and old customs, revived",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "kg.independence.1"
+     },
+     {
+      "type": "p",
+      "claim": "kg.independence.2"
+     },
+     {
+      "type": "p",
+      "claim": "kg.independence.3"
+     },
+     {
+      "type": "quote",
+      "quote": "kg-q04",
+      "size": "large"
+     },
+     {
+      "type": "p",
+      "claim": "kg.independence.4"
+     },
+     {
+      "type": "quote",
+      "quote": "kg-q08",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "kg.independence.5"
+     },
+     {
+      "type": "quote",
+      "quote": "kg-q06",
+      "size": "medium"
+     }
+    ]
+   },
+   {
+    "id": "then-now",
+    "kind": "then-now",
+    "dateline": "Then and now",
+    "title": "The same fights, a century apart",
+    "blocks": [
+     {
+      "type": "then-now",
+      "theme": "Taking forced marriage to court",
+      "thenLabel": "1926",
+      "nowLabel": "2015",
+      "then": "kg.then-now.1",
+      "now": "kg.then-now.2"
+     },
+     {
+      "type": "then-now",
+      "theme": "A woman at the top",
+      "thenLabel": "1800s",
+      "nowLabel": "2010",
+      "then": "kg.then-now.3",
+      "now": "kg.then-now.4"
+     }
+    ]
+   },
+   {
+    "id": "today",
+    "kind": "era",
+    "era": "today",
+    "dateline": "2000-now",
+    "title": "Strong laws, weak enforcement",
+    "content_note": "This section describes the killing of two young women after they were abducted.",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "kg.today.1"
+     },
+     {
+      "type": "p",
+      "claim": "kg.today.2"
+     },
+     {
+      "type": "p",
+      "claim": "kg.today.3"
+     },
+     {
+      "type": "p",
+      "claim": "kg.today.4"
+     },
+     {
+      "type": "quote",
+      "quote": "kg-q15",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "kg.today.5"
+     },
+     {
+      "type": "quote",
+      "quote": "kg-q03",
+      "size": "large"
+     },
+     {
+      "type": "p",
+      "claim": "kg.today.6"
+     },
+     {
+      "type": "quote",
+      "quote": "kg-q18",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "kg.today.7"
+     },
+     {
+      "type": "p",
+      "claim": "kg.today.8"
+     },
+     {
+      "type": "image",
+      "image": "bishkek-2026-womens-day-march",
+      "layout": "wide"
+     },
+     {
+      "type": "quote",
+      "quote": "kg-q12",
+      "size": "large"
+     },
+     {
+      "type": "p",
+      "claim": "kg.today.9"
+     }
+    ]
+   },
+   {
+    "id": "in-numbers",
+    "kind": "data",
+    "dateline": "In numbers",
+    "title": "Seats and work",
+    "blocks": [
+     {
+      "type": "chart",
+      "chart": "parliament",
+      "focus": "kg",
+      "sources": [
+       "wb-parliament"
+      ],
+      "note": "kg.in-numbers.1"
+     },
+     {
+      "type": "chart",
+      "chart": "labor",
+      "focus": "kg",
+      "sources": [
+       "wb-lfp-f",
+       "wb-lfp-m"
+      ],
+      "note": "kg.in-numbers.2"
+     }
+    ]
+   },
+   {
+    "id": "timeline",
+    "kind": "timeline",
+    "dateline": "Key moments",
+    "title": "Kyrgyzstan on one thread",
+    "blocks": [
+     {
+      "type": "event",
+      "date": "1832",
+      "claim": "kg.timeline.1"
+     },
+     {
+      "type": "event",
+      "date": "1921",
+      "claim": "kg.timeline.2"
+     },
+     {
+      "type": "event",
+      "date": "1926",
+      "claim": "kg.timeline.3"
+     },
+     {
+      "type": "event",
+      "date": "1930s",
+      "claim": "kg.timeline.4"
+     },
+     {
+      "type": "event",
+      "date": "1991",
+      "claim": "kg.timeline.5"
+     },
+     {
+      "type": "event",
+      "date": "1998",
+      "claim": "kg.timeline.6"
+     },
+     {
+      "type": "event",
+      "date": "2003",
+      "claim": "kg.timeline.7"
+     },
+     {
+      "type": "event",
+      "date": "2007",
+      "claim": "kg.timeline.8"
+     },
+     {
+      "type": "event",
+      "date": "2010",
+      "claim": "kg.timeline.9"
+     },
+     {
+      "type": "event",
+      "date": "2013",
+      "claim": "kg.timeline.10"
+     },
+     {
+      "type": "event",
+      "date": "2017",
+      "claim": "kg.timeline.11"
+     },
+     {
+      "type": "event",
+      "date": "2018",
+      "claim": "kg.timeline.12"
+     },
+     {
+      "type": "event",
+      "date": "2021",
+      "claim": "kg.timeline.13"
+     },
+     {
+      "type": "event",
+      "date": "2024",
+      "claim": "kg.timeline.14"
+     }
+    ]
+   },
+   {
+    "id": "people",
+    "kind": "profiles",
+    "dateline": "People",
+    "title": "Women who shaped the story",
+    "blocks": [
+     {
+      "type": "profile",
+      "name": "Kurmanjan Datka",
+      "dates": "1800s",
+      "role": "Leader in the Alai Mountains",
+      "claim": "kg.people.1"
+     },
+     {
+      "type": "profile",
+      "name": "Roza Otunbaeva",
+      "dates": "2010-2011",
+      "role": "President",
+      "claim": "kg.people.2"
+     },
+     {
+      "type": "profile",
+      "name": "Ainuru Altybaeva",
+      "dates": null,
+      "role": "Member of parliament",
+      "claim": "kg.people.3"
+     }
+    ]
+   }
+  ],
+  "id": "kg"
+ },
+ {
+  "path": "/tajikistan",
+  "title": "Tajikistan",
+  "country": "tj",
+  "description": "Literacy campaigns, a civil war, men leaving for work abroad and a 2024 law on what women may wear: the history of women's rights in Tajikistan, fully sourced.",
+  "sections": [
+   {
+    "id": "hero",
+    "kind": "hero",
+    "title": "Tajikistan",
+    "content_note": "This chapter describes domestic violence, violence in war and the suicide of a young bride.",
+    "blocks": [
+     {
+      "type": "lede",
+      "claim": "tj.hero.1"
+     }
+    ]
+   },
+   {
+    "id": "before-1917",
+    "kind": "era",
+    "era": "pre-soviet",
+    "dateline": "Before 1917",
+    "title": "Settled lives, closed doors",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "tj.before-1917.1"
+     },
+     {
+      "type": "image",
+      "image": "turkestan-album-bibi-seshambe",
+      "layout": "wide"
+     },
+     {
+      "type": "p",
+      "claim": "tj.before-1917.2"
+     },
+     {
+      "type": "quote",
+      "quote": "tj-q24",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "tj.before-1917.3"
+     },
+     {
+      "type": "image",
+      "image": "cma-suzani-ura-tube",
+      "layout": "inset"
+     },
+     {
+      "type": "quote",
+      "quote": "tj-q23",
+      "size": "medium"
+     }
+    ]
+   },
+   {
+    "id": "early-soviet",
+    "kind": "era",
+    "era": "early-soviet",
+    "dateline": "1917-1930s",
+    "title": "The veil comes off, and goes back on",
+    "content_note": "This section describes the killing of women who unveiled.",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "tj.early-soviet.1"
+     },
+     {
+      "type": "p",
+      "claim": "tj.early-soviet.2"
+     },
+     {
+      "type": "quote",
+      "quote": "tj-q21",
+      "size": "large"
+     },
+     {
+      "type": "p",
+      "claim": "tj.early-soviet.3"
+     },
+     {
+      "type": "p",
+      "claim": "tj.early-soviet.4"
+     }
+    ]
+   },
+   {
+    "id": "late-soviet",
+    "kind": "era",
+    "era": "late-soviet",
+    "dateline": "1940s-1991",
+    "title": "Cotton fields and kitchens",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "tj.late-soviet.1"
+     },
+     {
+      "type": "p",
+      "claim": "tj.late-soviet.2"
+     },
+     {
+      "type": "p",
+      "claim": "tj.late-soviet.3"
+     },
+     {
+      "type": "quote",
+      "quote": "tj-q26",
+      "size": "medium"
+     }
+    ]
+   },
+   {
+    "id": "independence",
+    "kind": "era",
+    "era": "independence",
+    "dateline": "The 1990s",
+    "title": "War, widows and empty classrooms",
+    "content_note": "This section mentions rape and other violence during the civil war.",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "tj.independence.1"
+     },
+     {
+      "type": "quote",
+      "quote": "tj-q10",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "tj.independence.2"
+     },
+     {
+      "type": "quote",
+      "quote": "tj-q09",
+      "size": "large"
+     },
+     {
+      "type": "p",
+      "claim": "tj.independence.3"
+     },
+     {
+      "type": "quote",
+      "quote": "tj-q13",
+      "size": "medium"
+     }
+    ]
+   },
+   {
+    "id": "then-now",
+    "kind": "then-now",
+    "dateline": "Then and now",
+    "title": "The state at the wardrobe door",
+    "blocks": [
+     {
+      "type": "then-now",
+      "theme": "What the state wants women to wear",
+      "thenLabel": "1927",
+      "nowLabel": "2024",
+      "then": "tj.then-now.1",
+      "now": "tj.then-now.2"
+     },
+     {
+      "type": "then-now",
+      "theme": "More than one wife",
+      "thenLabel": "Soviet era",
+      "nowLabel": "2024",
+      "then": "tj.then-now.3",
+      "now": "tj.then-now.4"
+     },
+     {
+      "type": "then-now",
+      "theme": "Women in power",
+      "thenLabel": "1980s",
+      "nowLabel": "2024",
+      "then": "tj.then-now.5",
+      "now": "tj.then-now.6"
+     }
+    ]
+   },
+   {
+    "id": "today",
+    "kind": "era",
+    "era": "today",
+    "dateline": "2000-now",
+    "title": "Waiting for a crime to be named",
+    "content_note": "This section describes domestic violence and the suicide of a young bride.",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "tj.today.1"
+     },
+     {
+      "type": "quote",
+      "quote": "tj-q20",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "tj.today.2"
+     },
+     {
+      "type": "quote",
+      "quote": "tj-q02",
+      "size": "large"
+     },
+     {
+      "type": "p",
+      "claim": "tj.today.3"
+     },
+     {
+      "type": "p",
+      "claim": "tj.today.4"
+     },
+     {
+      "type": "quote",
+      "quote": "tj-q01",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "tj.today.5"
+     },
+     {
+      "type": "p",
+      "claim": "tj.today.6"
+     },
+     {
+      "type": "p",
+      "claim": "tj.today.7"
+     },
+     {
+      "type": "quote",
+      "quote": "tj-q15",
+      "size": "large"
+     },
+     {
+      "type": "quote",
+      "quote": "tj-q14",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "tj.today.8"
+     }
+    ]
+   },
+   {
+    "id": "in-numbers",
+    "kind": "data",
+    "dateline": "In numbers",
+    "title": "Who works, who leaves",
+    "blocks": [
+     {
+      "type": "chart",
+      "chart": "labor",
+      "focus": "tj",
+      "sources": [
+       "wb-lfp-f",
+       "wb-lfp-m"
+      ],
+      "note": "tj.in-numbers.1"
+     },
+     {
+      "type": "chart",
+      "chart": "parliament",
+      "focus": "tj",
+      "sources": [
+       "wb-parliament"
+      ],
+      "note": "tj.in-numbers.2"
+     }
+    ]
+   },
+   {
+    "id": "timeline",
+    "kind": "timeline",
+    "dateline": "Key moments",
+    "title": "Tajikistan on one thread",
+    "blocks": [
+     {
+      "type": "event",
+      "date": "1912",
+      "claim": "tj.timeline.1"
+     },
+     {
+      "type": "event",
+      "date": "1926",
+      "claim": "tj.timeline.2"
+     },
+     {
+      "type": "event",
+      "date": "1927",
+      "claim": "tj.timeline.3"
+     },
+     {
+      "type": "event",
+      "date": "1930s",
+      "claim": "tj.timeline.4"
+     },
+     {
+      "type": "event",
+      "date": "1950s",
+      "claim": "tj.timeline.5"
+     },
+     {
+      "type": "event",
+      "date": "1992",
+      "claim": "tj.timeline.6"
+     },
+     {
+      "type": "event",
+      "date": "1994",
+      "claim": "tj.timeline.7"
+     },
+     {
+      "type": "event",
+      "date": "2005",
+      "claim": "tj.timeline.8"
+     },
+     {
+      "type": "event",
+      "date": "2007",
+      "claim": "tj.timeline.9"
+     },
+     {
+      "type": "event",
+      "date": "2011",
+      "claim": "tj.timeline.10"
+     },
+     {
+      "type": "event",
+      "date": "2013",
+      "claim": "tj.timeline.11"
+     },
+     {
+      "type": "event",
+      "date": "2015",
+      "claim": "tj.timeline.12"
+     },
+     {
+      "type": "event",
+      "date": "2017",
+      "claim": "tj.timeline.13"
+     },
+     {
+      "type": "event",
+      "date": "2024",
+      "claim": "tj.timeline.14"
+     }
+    ]
+   },
+   {
+    "id": "people",
+    "kind": "profiles",
+    "dateline": "People",
+    "title": "Women who shaped the story",
+    "blocks": [
+     {
+      "type": "profile",
+      "name": "Sayohat Tashbekova",
+      "dates": null,
+      "role": "Trainer and self-help group founder",
+      "claim": "tj.people.1"
+     },
+     {
+      "type": "profile",
+      "name": "Ulfatkhonim Mamadshoeva",
+      "dates": null,
+      "role": "Journalist",
+      "claim": "tj.people.2"
+     }
+    ]
+   }
+  ],
+  "id": "tj"
+ },
+ {
+  "path": "/turkmenistan",
+  "title": "Turkmenistan",
+  "country": "tm",
+  "description": "No veil, a bride price that went underground, and unwritten rules on how women drive and dress: the history of women's rights in Turkmenistan, fully sourced.",
+  "sections": [
+   {
+    "id": "hero",
+    "kind": "hero",
+    "title": "Turkmenistan",
+    "content_note": "This chapter mentions domestic violence and forced medical examinations.",
+    "blocks": [
+     {
+      "type": "lede",
+      "claim": "tm.hero.1"
+     }
+    ]
+   },
+   {
+    "id": "before-1917",
+    "kind": "era",
+    "era": "pre-soviet",
+    "dateline": "Before 1917",
+    "title": "No veil, no inheritance",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "tm.before-1917.1"
+     },
+     {
+      "type": "image",
+      "image": "met-turkmen-chyrpy",
+      "layout": "inset"
+     },
+     {
+      "type": "quote",
+      "quote": "tm-q01",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "tm.before-1917.2"
+     },
+     {
+      "type": "p",
+      "claim": "tm.before-1917.3"
+     },
+     {
+      "type": "p",
+      "claim": "tm.before-1917.4"
+     }
+    ]
+   },
+   {
+    "id": "early-soviet",
+    "kind": "era",
+    "era": "early-soviet",
+    "dateline": "1917-1930s",
+    "title": "Reform by law, not by unveiling",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "tm.early-soviet.1"
+     },
+     {
+      "type": "quote",
+      "quote": "tm-q03",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "tm.early-soviet.2"
+     },
+     {
+      "type": "p",
+      "claim": "tm.early-soviet.3"
+     },
+     {
+      "type": "quote",
+      "quote": "tm-q05",
+      "size": "large"
+     },
+     {
+      "type": "p",
+      "claim": "tm.early-soviet.4"
+     },
+     {
+      "type": "p",
+      "claim": "tm.early-soviet.5"
+     }
+    ]
+   },
+   {
+    "id": "late-soviet",
+    "kind": "era",
+    "era": "late-soviet",
+    "dateline": "1940s-1991",
+    "title": "Schools, jobs and a hidden price",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "tm.late-soviet.1"
+     },
+     {
+      "type": "p",
+      "claim": "tm.late-soviet.2"
+     }
+    ]
+   },
+   {
+    "id": "independence",
+    "kind": "era",
+    "era": "independence",
+    "dateline": "The 1990s",
+    "title": "Motherhood as state policy",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "tm.independence.1"
+     },
+     {
+      "type": "quote",
+      "quote": "tm-q07",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "tm.independence.2"
+     },
+     {
+      "type": "p",
+      "claim": "tm.independence.3"
+     },
+     {
+      "type": "quote",
+      "quote": "tm-q08",
+      "size": "large"
+     }
+    ]
+   },
+   {
+    "id": "then-now",
+    "kind": "then-now",
+    "dateline": "Then and now",
+    "title": "Written rules, unwritten rules",
+    "blocks": [
+     {
+      "type": "then-now",
+      "theme": "How the state shapes women's lives",
+      "thenLabel": "1920s",
+      "nowLabel": "2020s",
+      "then": "tm.then-now.1",
+      "now": "tm.then-now.2"
+     },
+     {
+      "type": "then-now",
+      "theme": "Women in parliament",
+      "thenLabel": "2012",
+      "nowLabel": "2024",
+      "then": "tm.then-now.3",
+      "now": "tm.then-now.4"
+     }
+    ]
+   },
+   {
+    "id": "today",
+    "kind": "era",
+    "era": "today",
+    "dateline": "2000-now",
+    "title": "Rules no one writes down",
+    "content_note": "This section mentions domestic violence and forced virginity examinations.",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "tm.today.1"
+     },
+     {
+      "type": "p",
+      "claim": "tm.today.2"
+     },
+     {
+      "type": "quote",
+      "quote": "tm-q09",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "tm.today.3"
+     },
+     {
+      "type": "p",
+      "claim": "tm.today.4"
+     },
+     {
+      "type": "quote",
+      "quote": "tm-q19",
+      "size": "large"
+     },
+     {
+      "type": "p",
+      "claim": "tm.today.5"
+     },
+     {
+      "type": "quote",
+      "quote": "tm-q10",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "tm.today.6"
+     },
+     {
+      "type": "p",
+      "claim": "tm.today.7"
+     },
+     {
+      "type": "quote",
+      "quote": "tm-q22",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "tm.today.8"
+     },
+     {
+      "type": "p",
+      "claim": "tm.today.9"
+     },
+     {
+      "type": "image",
+      "image": "tolkuchka-bazaar-turkmenistan-2011",
+      "layout": "inset"
+     },
+     {
+      "type": "quote",
+      "quote": "tm-q15",
+      "size": "medium"
+     }
+    ]
+   },
+   {
+    "id": "in-numbers",
+    "kind": "data",
+    "dateline": "In numbers",
+    "title": "Seats and classrooms",
+    "blocks": [
+     {
+      "type": "chart",
+      "chart": "parliament",
+      "focus": "tm",
+      "sources": [
+       "wb-parliament"
+      ],
+      "note": "tm.in-numbers.1"
+     },
+     {
+      "type": "chart",
+      "chart": "tertiary",
+      "focus": "tm",
+      "sources": [
+       "wb-ter-f",
+       "wb-ter-m"
+      ],
+      "note": "tm.in-numbers.2"
+     }
+    ]
+   },
+   {
+    "id": "timeline",
+    "kind": "timeline",
+    "dateline": "Key moments",
+    "title": "Turkmenistan on one thread",
+    "blocks": [
+     {
+      "type": "event",
+      "date": "1923",
+      "claim": "tm.timeline.1"
+     },
+     {
+      "type": "event",
+      "date": "1926",
+      "claim": "tm.timeline.2"
+     },
+     {
+      "type": "event",
+      "date": "1927",
+      "claim": "tm.timeline.3"
+     },
+     {
+      "type": "event",
+      "date": "1928",
+      "claim": "tm.timeline.4"
+     },
+     {
+      "type": "event",
+      "date": "1989",
+      "claim": "tm.timeline.5"
+     },
+     {
+      "type": "event",
+      "date": "1996",
+      "claim": "tm.timeline.6"
+     },
+     {
+      "type": "event",
+      "date": "1997",
+      "claim": "tm.timeline.7"
+     },
+     {
+      "type": "event",
+      "date": "2003",
+      "claim": "tm.timeline.8"
+     },
+     {
+      "type": "event",
+      "date": "2012",
+      "claim": "tm.timeline.9"
+     },
+     {
+      "type": "event",
+      "date": "2015",
+      "claim": "tm.timeline.10"
+     },
+     {
+      "type": "event",
+      "date": "2017",
+      "claim": "tm.timeline.11"
+     },
+     {
+      "type": "event",
+      "date": "2020",
+      "claim": "tm.timeline.12"
+     },
+     {
+      "type": "event",
+      "date": "2022",
+      "claim": "tm.timeline.13"
+     },
+     {
+      "type": "event",
+      "date": "2023",
+      "claim": "tm.timeline.14"
+     },
+     {
+      "type": "event",
+      "date": "2025",
+      "claim": "tm.timeline.15"
+     }
+    ]
+   },
+   {
+    "id": "people",
+    "kind": "profiles",
+    "dateline": "People",
+    "title": "Women in the story",
+    "intro": "Independent reporting from Turkmenistan is rare, and many women quoted in the press speak without giving their names.",
+    "blocks": [
+     {
+      "type": "profile",
+      "name": "Dunyagozel Gulmanova",
+      "dates": "Born 1989",
+      "role": "Speaker of parliament",
+      "claim": "tm.people.1"
+     },
+     {
+      "type": "profile",
+      "name": "Tatiana Shikhmuradova",
+      "dates": null,
+      "role": "Wife of a disappeared prisoner",
+      "claim": "tm.people.2"
+     },
+     {
+      "type": "profile",
+      "name": "Aynabat Yaylymova",
+      "dates": null,
+      "role": "Founder of the Saglyk health website",
+      "claim": "tm.people.3"
+     },
+     {
+      "type": "profile",
+      "name": "Dursoltan Tagaeva",
+      "dates": null,
+      "role": "Activist in exile",
+      "claim": "tm.people.4"
+     }
+    ]
+   }
+  ],
+  "id": "tm"
+ },
+ {
+  "path": "/uzbekistan",
+  "title": "Uzbekistan",
+  "country": "uz",
+  "description": "From the paranji and the 1927 unveiling campaign to the 2023 law that made domestic violence a crime: the history of women's rights in Uzbekistan, fully sourced.",
+  "sections": [
+   {
+    "id": "hero",
+    "kind": "hero",
+    "title": "Uzbekistan",
+    "content_note": "This chapter describes violence against women, including murder, and reports of forced sterilization.",
+    "blocks": [
+     {
+      "type": "lede",
+      "claim": "uz.hero.1"
+     }
+    ]
+   },
+   {
+    "id": "before-1917",
+    "kind": "era",
+    "era": "pre-soviet",
+    "dateline": "Before 1917",
+    "title": "Behind the paranji",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "uz.before-1917.1"
+     },
+     {
+      "type": "image",
+      "image": "prokudin-gorskii-samarkand-paranja",
+      "layout": "wide"
+     },
+     {
+      "type": "p",
+      "claim": "uz.before-1917.2"
+     },
+     {
+      "type": "quote",
+      "quote": "uz-q01",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "uz.before-1917.3"
+     },
+     {
+      "type": "image",
+      "image": "met-ikat-robe-uzbekistan",
+      "layout": "inset"
+     },
+     {
+      "type": "p",
+      "claim": "uz.before-1917.4"
+     }
+    ]
+   },
+   {
+    "id": "early-soviet",
+    "kind": "era",
+    "era": "early-soviet",
+    "dateline": "1917-1930s",
+    "title": "The hujum",
+    "content_note": "This section describes attacks on women who unveiled, including murder.",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "uz.early-soviet.1"
+     },
+     {
+      "type": "p",
+      "claim": "uz.early-soviet.2"
+     },
+     {
+      "type": "p",
+      "claim": "uz.early-soviet.3"
+     },
+     {
+      "type": "quote",
+      "quote": "uz-q04",
+      "size": "large"
+     },
+     {
+      "type": "p",
+      "claim": "uz.early-soviet.4"
+     },
+     {
+      "type": "p",
+      "claim": "uz.early-soviet.5"
+     },
+     {
+      "type": "p",
+      "claim": "uz.early-soviet.6"
+     },
+     {
+      "type": "p",
+      "claim": "uz.early-soviet.7"
+     },
+     {
+      "type": "quote",
+      "quote": "uz-q07",
+      "size": "medium"
+     },
+     {
+      "type": "quote",
+      "quote": "uz-q05",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "uz.early-soviet.8"
+     },
+     {
+      "type": "p",
+      "claim": "uz.early-soviet.9"
+     }
+    ]
+   },
+   {
+    "id": "late-soviet",
+    "kind": "era",
+    "era": "late-soviet",
+    "dateline": "1940s-1991",
+    "title": "Unveiled, not unburdened",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "uz.late-soviet.1"
+     },
+     {
+      "type": "image",
+      "image": "tereshkova-akhunova-abdullayeva-1968",
+      "layout": "wide"
+     },
+     {
+      "type": "p",
+      "claim": "uz.late-soviet.2"
+     },
+     {
+      "type": "quote",
+      "quote": "uz-q08",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "uz.late-soviet.3"
+     },
+     {
+      "type": "p",
+      "claim": "uz.late-soviet.4"
+     }
+    ]
+   },
+   {
+    "id": "independence",
+    "kind": "era",
+    "era": "independence",
+    "dateline": "The 1990s",
+    "title": "A new national story",
+    "content_note": "This section mentions domestic violence and forced sterilization.",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "uz.independence.1"
+     },
+     {
+      "type": "p",
+      "claim": "uz.independence.2"
+     },
+     {
+      "type": "p",
+      "claim": "uz.independence.3"
+     },
+     {
+      "type": "p",
+      "claim": "uz.independence.4"
+     },
+     {
+      "type": "quote",
+      "quote": "uz-q09",
+      "size": "large"
+     },
+     {
+      "type": "p",
+      "claim": "uz.independence.5"
+     },
+     {
+      "type": "quote",
+      "quote": "uz-q11",
+      "size": "medium"
+     }
+    ]
+   },
+   {
+    "id": "then-now",
+    "kind": "then-now",
+    "dateline": "Then and now",
+    "title": "One law, two eras",
+    "blocks": [
+     {
+      "type": "then-now",
+      "theme": "The age of marriage",
+      "thenLabel": "1990s",
+      "nowLabel": "2019",
+      "then": "uz.then-now.1",
+      "now": "uz.then-now.2"
+     },
+     {
+      "type": "then-now",
+      "theme": "The state and women's dress",
+      "thenLabel": "1927",
+      "nowLabel": "1998",
+      "then": "uz.then-now.3",
+      "now": "uz.then-now.4"
+     },
+     {
+      "type": "then-now",
+      "theme": "Women in the legislature",
+      "thenLabel": "Soviet era",
+      "nowLabel": "2024",
+      "then": "uz.then-now.5",
+      "now": "uz.then-now.6"
+     }
+    ]
+   },
+   {
+    "id": "today",
+    "kind": "era",
+    "era": "today",
+    "dateline": "2000-now",
+    "title": "New laws, old pressures",
+    "content_note": "This section describes domestic violence and forced labor.",
+    "blocks": [
+     {
+      "type": "p",
+      "claim": "uz.today.1"
+     },
+     {
+      "type": "quote",
+      "quote": "uz-q12",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "uz.today.2"
+     },
+     {
+      "type": "p",
+      "claim": "uz.today.3"
+     },
+     {
+      "type": "p",
+      "claim": "uz.today.4"
+     },
+     {
+      "type": "quote",
+      "quote": "uz-q13",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "uz.today.5"
+     },
+     {
+      "type": "quote",
+      "quote": "uz-q16",
+      "size": "large"
+     },
+     {
+      "type": "p",
+      "claim": "uz.today.6"
+     },
+     {
+      "type": "quote",
+      "quote": "uz-q14",
+      "size": "medium"
+     },
+     {
+      "type": "p",
+      "claim": "uz.today.7"
+     },
+     {
+      "type": "quote",
+      "quote": "uz-q19",
+      "size": "large"
+     },
+     {
+      "type": "quote",
+      "quote": "uz-q20",
+      "size": "medium"
+     }
+    ]
+   },
+   {
+    "id": "in-numbers",
+    "kind": "data",
+    "dateline": "In numbers",
+    "title": "Seats and classrooms",
+    "blocks": [
+     {
+      "type": "chart",
+      "chart": "parliament",
+      "focus": "uz",
+      "sources": [
+       "wb-parliament"
+      ],
+      "note": "uz.in-numbers.1"
+     },
+     {
+      "type": "chart",
+      "chart": "tertiary",
+      "focus": "uz",
+      "sources": [
+       "wb-ter-f",
+       "wb-ter-m"
+      ],
+      "note": "uz.in-numbers.2"
+     }
+    ]
+   },
+   {
+    "id": "timeline",
+    "kind": "timeline",
+    "dateline": "Key moments",
+    "title": "Uzbekistan on one thread",
+    "blocks": [
+     {
+      "type": "event",
+      "date": "1905",
+      "claim": "uz.timeline.1"
+     },
+     {
+      "type": "event",
+      "date": "1919",
+      "claim": "uz.timeline.2"
+     },
+     {
+      "type": "event",
+      "date": "1924",
+      "claim": "uz.timeline.3"
+     },
+     {
+      "type": "event",
+      "date": "1927",
+      "claim": "uz.timeline.4"
+     },
+     {
+      "type": "event",
+      "date": "1928",
+      "claim": "uz.timeline.5"
+     },
+     {
+      "type": "event",
+      "date": "1945",
+      "claim": "uz.timeline.6"
+     },
+     {
+      "type": "event",
+      "date": "1989",
+      "claim": "uz.timeline.7"
+     },
+     {
+      "type": "event",
+      "date": "1995",
+      "claim": "uz.timeline.8"
+     },
+     {
+      "type": "event",
+      "date": "1998",
+      "claim": "uz.timeline.9"
+     },
+     {
+      "type": "event",
+      "date": "2015",
+      "claim": "uz.timeline.10"
+     },
+     {
+      "type": "event",
+      "date": "2019",
+      "claim": "uz.timeline.11"
+     },
+     {
+      "type": "event",
+      "date": "2023",
+      "claim": "uz.timeline.12"
+     },
+     {
+      "type": "event",
+      "date": "2024",
+      "claim": "uz.timeline.13"
+     },
+     {
+      "type": "event",
+      "date": "2026",
+      "claim": "uz.timeline.14"
+     }
+    ]
+   },
+   {
+    "id": "people",
+    "kind": "profiles",
+    "dateline": "People",
+    "title": "Women who shaped the story",
+    "blocks": [
+     {
+      "type": "profile",
+      "name": "Tursunoy Saidazimova",
+      "dates": "1911-1928",
+      "role": "Stage actress",
+      "claim": "uz.people.1"
+     },
+     {
+      "type": "profile",
+      "name": "Saodat Shamsieva",
+      "dates": null,
+      "role": "Witness to the hujum",
+      "claim": "uz.people.2"
+     },
+     {
+      "type": "profile",
+      "name": "Bashorat Jalilova",
+      "dates": null,
+      "role": "Activist",
+      "claim": "uz.people.3"
+     },
+     {
+      "type": "profile",
+      "name": "Elena Urlaeva",
+      "dates": null,
+      "role": "Human rights defender",
+      "claim": "uz.people.4"
+     }
+    ]
+   }
+  ],
+  "id": "uz"
+ },
+ {
+  "path": "/compare",
+  "title": "Compare",
+  "description": "Domestic violence laws, bride kidnapping, marriage age, women in parliament, education, dress and work: all five Central Asian countries side by side, with sources.",
+  "sections": [
+   {
+    "id": "domestic-violence",
+    "kind": "compare-issue",
+    "title": "Domestic violence laws",
+    "blocks": [
+     {
+      "type": "country",
+      "country": "kz",
+      "verdict": "Penalties restored in 2024",
+      "claim": "compare.domestic-violence.1"
+     },
+     {
+      "type": "country",
+      "country": "kg",
+      "verdict": "Laws in 2003 and 2017",
+      "claim": "compare.domestic-violence.2"
+     },
+     {
+      "type": "country",
+      "country": "tj",
+      "verdict": "A law, but not a crime",
+      "claim": "compare.domestic-violence.3"
+     },
+     {
+      "type": "country",
+      "country": "tm",
+      "verdict": "No law",
+      "claim": "compare.domestic-violence.4"
+     },
+     {
+      "type": "country",
+      "country": "uz",
+      "verdict": "A crime since 2023",
+      "claim": "compare.domestic-violence.5"
+     }
+    ]
+   },
+   {
+    "id": "bride-kidnapping",
+    "kind": "compare-issue",
+    "title": "Bride kidnapping",
+    "blocks": [
+     {
+      "type": "country",
+      "country": "kz",
+      "verdict": "Dropped, then restored",
+      "claim": "compare.bride-kidnapping.1"
+     },
+     {
+      "type": "country",
+      "country": "kg",
+      "verdict": "Up to 10 years in prison",
+      "claim": "compare.bride-kidnapping.2"
+     },
+     {
+      "type": "country",
+      "country": "tj",
+      "verdict": null,
+      "claim": "compare.bride-kidnapping.3"
+     },
+     {
+      "type": "country",
+      "country": "tm",
+      "verdict": null,
+      "claim": "compare.bride-kidnapping.4"
+     },
+     {
+      "type": "country",
+      "country": "uz",
+      "verdict": null,
+      "claim": "compare.bride-kidnapping.5"
+     }
+    ]
+   },
+   {
+    "id": "marriage-age",
+    "kind": "compare-issue",
+    "title": "Marriage age",
+    "blocks": [
+     {
+      "type": "country",
+      "country": "kz",
+      "verdict": null,
+      "claim": "compare.marriage-age.1"
+     },
+     {
+      "type": "country",
+      "country": "kg",
+      "verdict": null,
+      "claim": "compare.marriage-age.2"
+     },
+     {
+      "type": "country",
+      "country": "tj",
+      "verdict": "18 since 2011",
+      "claim": "compare.marriage-age.3"
+     },
+     {
+      "type": "country",
+      "country": "tm",
+      "verdict": "18 since 2012",
+      "claim": "compare.marriage-age.4"
+     },
+     {
+      "type": "country",
+      "country": "uz",
+      "verdict": "18 since 2019",
+      "claim": "compare.marriage-age.5"
+     }
+    ]
+   },
+   {
+    "id": "parliament",
+    "kind": "compare-issue",
+    "title": "Women in parliament",
+    "blocks": [
+     {
+      "type": "chart",
+      "chart": "parliament",
+      "focus": null,
+      "sources": [
+       "wb-parliament"
+      ],
+      "note": null
+     },
+     {
+      "type": "country",
+      "country": "kz",
+      "verdict": "33.8% in 2026",
+      "claim": "compare.parliament.1"
+     },
+     {
+      "type": "country",
+      "country": "kg",
+      "verdict": "15% in 2021, by UN count",
+      "claim": "compare.parliament.2"
+     },
+     {
+      "type": "country",
+      "country": "tj",
+      "verdict": "24% in 2024",
+      "claim": "compare.parliament.3"
+     },
+     {
+      "type": "country",
+      "country": "tm",
+      "verdict": "24.8% in 2024",
+      "claim": "compare.parliament.4"
+     },
+     {
+      "type": "country",
+      "country": "uz",
+      "verdict": "57 of 150 seats in 2024",
+      "claim": "compare.parliament.5"
+     }
+    ]
+   },
+   {
+    "id": "education",
+    "kind": "compare-issue",
+    "title": "Education",
+    "blocks": [
+     {
+      "type": "chart",
+      "chart": "tertiary-all",
+      "focus": null,
+      "sources": [
+       "wb-ter-f"
+      ],
+      "note": null
+     },
+     {
+      "type": "country",
+      "country": "kz",
+      "verdict": null,
+      "claim": "compare.education.1"
+     },
+     {
+      "type": "country",
+      "country": "kg",
+      "verdict": null,
+      "claim": "compare.education.2"
+     },
+     {
+      "type": "country",
+      "country": "tj",
+      "verdict": null,
+      "claim": "compare.education.3"
+     },
+     {
+      "type": "country",
+      "country": "tm",
+      "verdict": null,
+      "claim": "compare.education.4"
+     },
+     {
+      "type": "country",
+      "country": "uz",
+      "verdict": null,
+      "claim": "compare.education.5"
+     }
+    ]
+   },
+   {
+    "id": "dress",
+    "kind": "compare-issue",
+    "title": "Rules on dress",
+    "blocks": [
+     {
+      "type": "country",
+      "country": "kz",
+      "verdict": null,
+      "claim": "compare.dress.1"
+     },
+     {
+      "type": "country",
+      "country": "kg",
+      "verdict": null,
+      "claim": "compare.dress.2"
+     },
+     {
+      "type": "country",
+      "country": "tj",
+      "verdict": "Ban on foreign clothing",
+      "claim": "compare.dress.3"
+     },
+     {
+      "type": "country",
+      "country": "tm",
+      "verdict": "Unwritten rules",
+      "claim": "compare.dress.4"
+     },
+     {
+      "type": "country",
+      "country": "uz",
+      "verdict": "Religious dress banned",
+      "claim": "compare.dress.5"
+     }
+    ]
+   },
+   {
+    "id": "work",
+    "kind": "compare-issue",
+    "title": "Work",
+    "blocks": [
+     {
+      "type": "chart",
+      "chart": "labor-all",
+      "focus": null,
+      "sources": [
+       "wb-lfp-f"
+      ],
+      "note": null
+     },
+     {
+      "type": "country",
+      "country": "kz",
+      "verdict": null,
+      "claim": "compare.work.1"
+     },
+     {
+      "type": "country",
+      "country": "kg",
+      "verdict": null,
+      "claim": "compare.work.2"
+     },
+     {
+      "type": "country",
+      "country": "tj",
+      "verdict": null,
+      "claim": "compare.work.3"
+     },
+     {
+      "type": "country",
+      "country": "tm",
+      "verdict": null,
+      "claim": "compare.work.4"
+     },
+     {
+      "type": "country",
+      "country": "uz",
+      "verdict": null,
+      "claim": "compare.work.5"
+     }
+    ]
+   }
+  ],
+  "id": "compare"
+ },
+ {
+  "path": "/about",
+  "title": "About",
+  "description": "How this history was researched, how every quote was checked against its source, and how to read the citations.",
+  "sections": [
+   {
+    "id": "method",
+    "kind": "text",
+    "title": "How we did the research",
+    "blocks": [
+     {
+      "type": "plain",
+      "text": "We started with sources we could open and read in full. They include reports by the UN Committee on the Elimination of Discrimination against Women, Human Rights Watch, Amnesty International, UN agencies and the OSCE. We also used the Library of Congress country studies, open-access research, national laws, and regional news outlets such as RFE/RL, Eurasianet and The Diplomat."
+     },
+     {
+      "type": "plain",
+      "text": "We saved a plain-text copy of every source. Each fact on this site rests on a passage copied word for word from one of those copies, with its page, section and paragraph recorded. Academic books we could not open, such as Douglas Northrop's Veiled Empire and Marianne Kamp's The New Woman in Uzbekistan, appear only through scholars and reports that discuss them."
+     },
+     {
+      "type": "plain",
+      "text": "A small program checks every quote and every supporting passage against the saved copy of its source before the site is built. If a single word does not match, the build fails. It ignores only spacing and the difference between curly and straight quotation marks."
+     },
+     {
+      "type": "plain",
+      "text": "Where sources disagree, we say so in the text and show both. Where a number is an estimate, we say whose estimate it is. When we could not confirm something, we left it out."
+     }
+    ]
+   },
+   {
+    "id": "citations",
+    "kind": "text",
+    "title": "How to read the citations",
+    "blocks": [
+     {
+      "type": "plain",
+      "text": "Citations follow MLA style, ninth edition. The small button after a paragraph shows the in-text citation, usually the author's last name and a page number. Press it to open a card with the full Works Cited entry."
+     },
+     {
+      "type": "plain",
+      "text": "The card also shows exactly where the fact comes from. A note such as \"p. 14 (PDF p. 16), section 'Violence against women', paragraph 3\" means page 14 as printed in the document, which is page 16 of the PDF file. The card quotes the source's own words, and its link opens the source at that spot: PDFs open at the right page, and web pages jump to the highlighted passage in browsers that support text links."
+     },
+     {
+      "type": "plain",
+      "text": "UN committee documents are cited by their official symbol, such as CEDAW/C/KGZ/CO/5, with the committee's numbered paragraph. \"UN CEDAW Committee\" is short for the United Nations Committee on the Elimination of Discrimination against Women."
+     },
+     {
+      "type": "plain",
+      "text": "A few supporting passages from a Kazakh-language journal article are in Kazakh. The English text on the site gives their meaning."
+     },
+     {
+      "type": "plain",
+      "text": "Charts use World Bank data, which draws on the Inter-Parliamentary Union, the International Labour Organization and UNESCO. Labor figures are modeled estimates. Each chart lists its source and the date the data were last updated, and every chart has a table of the numbers."
+     }
+    ]
+   },
+   {
+    "id": "care",
+    "kind": "text",
+    "title": "A note on care",
+    "blocks": [
+     {
+      "type": "plain",
+      "text": "This history includes violence against women: killings, abduction, rape, domestic abuse and forced sterilization. Chapters carry short content notes where these appear. We tried to let Central Asian women speak in their own words, and to describe customs without treating any culture as backward."
+     },
+     {
+      "type": "plain",
+      "text": "Information about Turkmenistan is especially scarce. The country is closed to independent scrutiny, so its chapter relies more on international reports. It also relies on women who spoke to journalists without giving their names."
+     }
+    ]
+   }
+  ],
+  "id": "about"
+ }
+]

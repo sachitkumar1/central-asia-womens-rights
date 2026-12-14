@@ -1,0 +1,581 @@
+{
+  "path": "/kyrgyzstan",
+  "title": "Kyrgyzstan",
+  "country": "kg",
+  "description": "How Kyrgyz women went from herding as near equals under customary law to fighting bride kidnapping in court and in the streets, with every fact sourced.",
+  "sections": [
+    {
+      "id": "hero",
+      "kind": "hero",
+      "title": "Kyrgyzstan",
+      "content_note": "This chapter describes bride kidnapping, rape and the killing of women.",
+      "blocks": [
+        {
+          "type": "lede",
+          "text": "In Kyrgyz herding life, women worked as near equals with men. Kyrgyzstan also gave Central Asia its first woman president. Yet bride kidnapping, though against the law, is still common.",
+          "facts": [
+            "kg-f01",
+            "kg-f40",
+            "kg-f56"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "before-1917",
+      "kind": "era",
+      "era": "pre-soviet",
+      "dateline": "Before 1917",
+      "title": "Herders, kin and custom",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Most Kyrgyz lived as nomadic herders until the 1930s. Women milked the animals, raised the children and prepared and stored the food. A Library of Congress study says the demands of that life made women \"virtual equals\" with men at work. Only the religious elite kept women secluded, as some other Muslim societies did.",
+          "facts": [
+            "kg-f17",
+            "kg-f01"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Working side by side did not mean equal rights. Under adat, the customary law, property always belonged to a man, and a woman lived in the custody of her husband, father or brothers. One adat rule set the fine for killing a woman at half the fine for killing a man. Adat also included kalym, a price paid for a bride.",
+          "facts": [
+            "kg-f06",
+            "kg-f04",
+            "kg-f03",
+            "kz-f02"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Most marriages were arranged between families. Researchers who spoke to Human Rights Watch argue that taking a bride by force was rare in the past. A 2018 study from Bishkek agrees, because a real abduction could start a feud between two families.",
+          "facts": [
+            "kg-f07",
+            "kg-f08"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Kyrgyz oral literature tells of Janyl-myrza, a young woman who led her tribe to freedom when no man could. Real women made their mark too. In the 1800s Kurmanjan was married off to a man she did not want, and she fled back to her family. In 1832 she married Alymbek Datka, a man she loved.",
+          "facts": [
+            "kg-f02",
+            "kg-f09",
+            "kg-f10"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "After her husband was assassinated, Kurmanjan took his title of datka. Both the khan of Kokand and the emir of Bukhara approved. Russian officials later called her the queen of the Alai, but a Kyrgyz historian notes that they also used her to keep the region at peace under Russian rule.",
+          "facts": [
+            "kg-f11",
+            "kg-f12"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "kg-q16"
+        }
+      ]
+    },
+    {
+      "id": "early-soviet",
+      "kind": "era",
+      "era": "early-soviet",
+      "dateline": "1917-1930s",
+      "title": "Decrees from a new state",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After the 1917 revolution, the Soviet state set out to change women's lives, sometimes by persuasion and sometimes by force. Organizers urged women to stop wearing veils. Classes opened to teach women to read.",
+          "facts": [
+            "kg-f16"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In 1921 a decree banned kalym and polygamy, calling them harmful leftovers of the old clan way of life. Soviet law also made it a crime to resist women's freedom, for example by marrying off girls who were still minors or by taking kalym.",
+          "facts": [
+            "kg-f13",
+            "kg-f14"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Women's departments set up by the Communist Party heard cases about marriage and family life. In 1926 alone, 148 Kyrgyz were taken to court for accepting kalym or forcing a woman into marriage.",
+          "facts": [
+            "kg-f15"
+          ]
+        },
+        {
+          "type": "image",
+          "image": "pishpek-1925-womens-day-demonstration",
+          "layout": "wide"
+        },
+        {
+          "type": "p",
+          "text": "The deepest change came in the 1930s. Forced collectivization pushed most Kyrgyz, who were still nomads, into settlements, then into towns and onto state and collective farms.",
+          "facts": [
+            "kg-f17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "late-soviet",
+      "kind": "era",
+      "era": "late-soviet",
+      "dateline": "1940s-1991",
+      "title": "Work, school and a glass ceiling",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "By the start of the 1990s, almost half of all Soviet workers were women. Most worked in lower paying fields, and women earned 30 to 35 percent less than men.",
+          "facts": [
+            "kg-f18",
+            "kg-f19"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Women in top jobs were rare. A woman minister, factory director or member of the party's Central Committee was, in the words of one study, \"a quite rare thing to see.\"",
+          "facts": [
+            "kg-f20"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The sources disagree about bride kidnapping in Soviet times. One study says the state punished it, so real cases fell and many couples staged a mock kidnapping instead. But the director of the Sezim Crisis Centre in Bishkek told UN investigators that the Soviet state never made it a crime, so people came to see it as harmless.",
+          "facts": [
+            "kg-f21",
+            "kg-f22"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "independence",
+      "kind": "era",
+      "era": "independence",
+      "dateline": "The 1990s",
+      "title": "Independence and old customs, revived",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Independence in 1991 opened doors for some women. In the early years, women served as the country's top prosecutor, as minister of education, as minister of foreign affairs and as ambassador to the United States and Canada.",
+          "facts": [
+            "kg-f24"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "It also brought hard times. Human Rights Watch found that poverty kept many women from leaving violent or forced marriages. Polygyny, where one man has several wives, grew after independence. Up to 40 percent of women who came to crisis centers had problems tied to unregistered polygynous marriages.",
+          "facts": [
+            "kg-f28",
+            "kg-f26",
+            "kg-f27"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Bride kidnapping spread. A member of parliament told UN investigators that a \"lost generation\" of men turned to it to prove their masculinity. In one survey, 63 percent of married women aged 16 to 25 had been kidnapped without their consent, compared with 27 percent of married women aged 76 or older.",
+          "facts": [
+            "kg-f25",
+            "kg-f23"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "kg-q04"
+        },
+        {
+          "type": "p",
+          "text": "Kidnapping a bride was already a crime under Article 155 of the Criminal Code. Estimates of how common it was varied widely: some put it at about 30 percent of all marriages, and others said up to 80 percent in some areas.",
+          "facts": [
+            "kg-f31",
+            "kg-f32"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "kg-q08",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "Women organized. By 2006 more than a dozen women's rights groups across the country were working on domestic violence. The Sezim Crisis Centre in Bishkek, founded in 1998, had helped more than 4,000 victims by the time of a UN visit.",
+          "facts": [
+            "kg-f29",
+            "kg-f30"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "kg-q06",
+          "size": "medium"
+        }
+      ]
+    },
+    {
+      "id": "then-now",
+      "kind": "then-now",
+      "dateline": "Then and now",
+      "title": "The same fights, a century apart",
+      "blocks": [
+        {
+          "type": "then-now",
+          "theme": "Taking forced marriage to court",
+          "then": {
+            "label": "1926",
+            "text": "Party women's departments brought 148 Kyrgyz to court in a single year for accepting kalym or forcing a woman into marriage.",
+            "facts": [
+              "kg-f15"
+            ]
+          },
+          "now": {
+            "label": "2015",
+            "text": "Courts convicted 38 people for kidnapping a bride, and 27 the next year. Kidnappings are estimated at about 12,000 a year.",
+            "facts": [
+              "kg-f50",
+              "kg-f51"
+            ]
+          }
+        },
+        {
+          "type": "then-now",
+          "theme": "A woman at the top",
+          "then": {
+            "label": "1800s",
+            "text": "After her husband was killed, Kurmanjan took his title of datka, with the approval of the khan of Kokand and the emir of Bukhara.",
+            "facts": [
+              "kg-f11"
+            ]
+          },
+          "now": {
+            "label": "2010",
+            "text": "Roza Otunbaeva became president, the first woman to lead a post-Soviet country in Central Asia.",
+            "facts": [
+              "kg-f40"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "today",
+      "kind": "era",
+      "era": "today",
+      "dateline": "2000-now",
+      "title": "Strong laws, weak enforcement",
+      "content_note": "This section describes the killing of two young women after they were abducted.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Women's groups lobbied for years for a law on domestic violence, and in 2003 they got one. They helped write it. A stronger Act on Protection and Defence against Domestic Violence followed in April 2017.",
+          "facts": [
+            "kg-f34",
+            "kg-f54"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In 2006 a presidential decree set a goal of at least 30 percent women in government. Quotas on party candidate lists followed. In 2005 no women sat in parliament. By 2007 women held 25.5 percent of the seats.",
+          "facts": [
+            "kg-f35",
+            "kg-f37",
+            "kg-f36"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Parties soon found ways around the quota, pushing women off their lists after registration and again after the vote. A UN committee reported in 2021 that women held 15 percent of seats and that a new voting system would cut the quota for women candidates from 30 to 18 percent.",
+          "facts": [
+            "kg-f38",
+            "kg-f39"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In 2010 a national vote confirmed Roza Otunbaeva as president, the first woman to lead a post-Soviet country in Central Asia. She had served as foreign minister and as ambassador in Washington and London. She chose not to run again.",
+          "facts": [
+            "kg-f40",
+            "kg-f41",
+            "kg-f42"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "kg-q15",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "On 20 December 2012, parliament voted to toughen the punishment for bride kidnapping, and the president signed it on 26 January 2013. The maximum sentence rose from three years to 10. A UN inquiry later noted that the 10-year maximum applies when the victim is under 17, and seven years when she is older.",
+          "facts": [
+            "kg-f44",
+            "kg-f45",
+            "kg-f70",
+            "kg-f46"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "kg-q03"
+        },
+        {
+          "type": "p",
+          "text": "Few cases reach a courtroom. Of 197 criminal cases opened from 2011 to 2016, 112 went to court. Courts convicted 38 people in 2015 and 27 in 2016. Experts put the number of kidnappings at about 12,000 a year, an estimate that other groups place at 11,800 or more.",
+          "facts": [
+            "kg-f50",
+            "kg-f51",
+            "kg-f47"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "kg-q18",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "In May 2018 Burulai Turdaaly kyzy, a medical school graduate who planned to marry another man that summer, was abducted. At the police station, officers left her alone in a room with her kidnapper, who had taken her twice. He killed her there.",
+          "facts": [
+            "kg-f62",
+            "kg-f61",
+            "kg-f60"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In April 2021 several men seized Aizada Kanatbekova in broad daylight in Bishkek. Two days later she was found strangled in a car outside the city. People protested outside police headquarters in Bishkek and Osh. In 2024 a court upheld the acquittal of the city's then police chief on charges of negligence.",
+          "facts": [
+            "kg-f63",
+            "kg-f64",
+            "kg-f65"
+          ]
+        },
+        {
+          "type": "image",
+          "image": "bishkek-2026-womens-day-march",
+          "layout": "wide"
+        },
+        {
+          "type": "quote",
+          "quote": "kg-q12"
+        },
+        {
+          "type": "p",
+          "text": "In 2021 the UN committee found bride kidnapping, child marriage and forced marriage still common, especially in villages. Women who marry only in a religious ceremony, called nikah, get no protection under family law when the marriage ends.",
+          "facts": [
+            "kg-f56",
+            "kg-f57"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-numbers",
+      "kind": "data",
+      "dateline": "In numbers",
+      "title": "Seats and work",
+      "blocks": [
+        {
+          "type": "chart",
+          "chart": "parliament",
+          "focus": "kg",
+          "sources": [
+            "wb-parliament"
+          ],
+          "note": {
+            "text": "Quotas lifted women from no seats in 2005 to about a quarter of parliament by 2007. The sources do not agree on 2021: the UN committee gives 15 percent, while the World Bank series shows 20.5 percent for that year.",
+            "facts": [
+              "kg-f36",
+              "kg-f39",
+              "wb-parliament-def"
+            ]
+          }
+        },
+        {
+          "type": "chart",
+          "chart": "labor",
+          "focus": "kg",
+          "sources": [
+            "wb-lfp-f",
+            "wb-lfp-m"
+          ],
+          "note": {
+            "text": "In 2021 the UN committee put women's employment rate at 44 percent and pointed to a lasting gap in pay between women and men.",
+            "facts": [
+              "kg-f58"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "kind": "timeline",
+      "dateline": "Key moments",
+      "title": "Kyrgyzstan on one thread",
+      "blocks": [
+        {
+          "type": "event",
+          "date": "1832",
+          "text": "Kurmanjan marries Alymbek Datka, a man she chose.",
+          "facts": [
+            "kg-f10"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1921",
+          "text": "A decree bans kalym and polygamy.",
+          "facts": [
+            "kg-f13"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1926",
+          "text": "148 people go to court for kalym or forced marriage.",
+          "facts": [
+            "kg-f15"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1930s",
+          "text": "Forced collectivization settles most nomadic Kyrgyz.",
+          "facts": [
+            "kg-f17"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1991",
+          "text": "Independence. Women soon hold posts such as foreign minister.",
+          "facts": [
+            "kg-f24"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1998",
+          "text": "The Sezim Crisis Centre opens in Bishkek.",
+          "facts": [
+            "kg-f30"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2003",
+          "text": "The first law on domestic violence, drafted with women's groups.",
+          "facts": [
+            "kg-f34"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2007",
+          "text": "After quotas, women hold 25.5 percent of seats in parliament.",
+          "facts": [
+            "kg-f36"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2010",
+          "text": "Roza Otunbaeva becomes president.",
+          "facts": [
+            "kg-f40"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2013",
+          "text": "Tougher sentences for bride kidnapping become law.",
+          "facts": [
+            "kg-f45",
+            "kg-f46"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2017",
+          "text": "A new act on protection from domestic violence.",
+          "facts": [
+            "kg-f54"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2018",
+          "text": "Burulai Turdaaly kyzy is killed inside a police station.",
+          "facts": [
+            "kg-f60"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2021",
+          "text": "Aizada Kanatbekova is abducted and killed. Protests follow.",
+          "facts": [
+            "kg-f63",
+            "kg-f64"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2024",
+          "text": "A court upholds the acquittal of Bishkek's former police chief.",
+          "facts": [
+            "kg-f65"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "kind": "profiles",
+      "dateline": "People",
+      "title": "Women who shaped the story",
+      "blocks": [
+        {
+          "type": "profile",
+          "name": "Kurmanjan Datka",
+          "role": "Leader in the Alai Mountains",
+          "dates": "1800s",
+          "text": "Kurmanjan refused a marriage she did not want and later married a man she loved. When her husband was killed, she took his title of datka with the blessing of both Kokand and Bukhara. In 2011 Kyrgyzstan marked the 200th anniversary of her birth.",
+          "facts": [
+            "kg-f09",
+            "kg-f10",
+            "kg-f11",
+            "kg-f43"
+          ]
+        },
+        {
+          "type": "profile",
+          "name": "Roza Otunbaeva",
+          "role": "President",
+          "dates": "2010-2011",
+          "text": "A former foreign minister and ambassador, Otunbaeva was chosen to lead an interim government and was confirmed as president by a national vote in 2010. She left office of her own choice.",
+          "facts": [
+            "kg-f41",
+            "kg-f40",
+            "kg-f42"
+          ]
+        },
+        {
+          "type": "profile",
+          "name": "Ainuru Altybaeva",
+          "role": "Member of parliament",
+          "dates": null,
+          "text": "Altybaeva argued that bride kidnapping is a crime, not a tradition. She says the change in the law also let a witness or relative report a kidnapping, where before only the victim could.",
+          "facts": [
+            "kg-f71",
+            "kg-f68"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2557 @@
+{
+  "country": "Turkmenistan",
+  "sources": [
+    {
+      "id": "tm-cedaw-co-2012",
+      "kind": "pdf",
+      "title": "Concluding Observations on the Third to Fourth Periodic Report of Turkmenistan",
+      "authors": [],
+      "org": "UN Committee on the Elimination of Discrimination against Women",
+      "container": "United Nations Official Document System",
+      "publisher": "United Nations",
+      "date": "2012-10",
+      "doc_symbol": "CEDAW/C/TKM/CO/3-4",
+      "pages": "12",
+      "url": "https://documents.un.org/doc/undoc/gen/g12/474/36/pdf/g1247436.pdf",
+      "type": "UN treaty body",
+      "notes": "CEDAW Committee review adopted at its 53rd session (1-19 October 2012); covers violence, polygamy, parliament, education."
+    },
+    {
+      "id": "tm-cedaw-co-2018",
+      "kind": "pdf",
+      "title": "Concluding Observations on the Fifth Periodic Report of Turkmenistan",
+      "authors": [],
+      "org": "UN Committee on the Elimination of Discrimination against Women",
+      "container": "United Nations Official Document System",
+      "publisher": "United Nations",
+      "date": "2018-07-25",
+      "doc_symbol": "CEDAW/C/TKM/CO/5",
+      "pages": "17",
+      "url": "https://documents.un.org/doc/undoc/gen/n18/237/94/pdf/n1823794.pdf",
+      "type": "UN treaty body",
+      "notes": "CEDAW Committee review; documents reported informal dress and travel restrictions, virginity examinations, child marriage, polygamy."
+    },
+    {
+      "id": "tm-cedaw-co-2024",
+      "kind": "pdf",
+      "title": "Concluding Observations on the Sixth Periodic Report of Turkmenistan",
+      "authors": [],
+      "org": "UN Committee on the Elimination of Discrimination against Women",
+      "container": "United Nations Official Document System",
+      "publisher": "United Nations",
+      "date": "2024-02-20",
+      "doc_symbol": "CEDAW/C/TKM/CO/6",
+      "pages": "19",
+      "url": "https://documents.un.org/doc/undoc/gen/n24/045/46/pdf/n2404546.pdf",
+      "type": "UN treaty body",
+      "notes": "Most recent CEDAW review (dialogue 2 February 2024); 2015 equality act, no domestic violence law, driving and travel restrictions, parliament figures."
+    },
+    {
+      "id": "tm-cedaw-replies-2006",
+      "kind": "pdf",
+      "title": "Responses to the List of Issues and Questions for Consideration of the Combined Initial and Second Periodic Reports: Turkmenistan",
+      "authors": [],
+      "org": "Government of Turkmenistan",
+      "container": "United Nations, CEDAW pre-session working group, thirty-fifth session",
+      "publisher": "United Nations",
+      "date": "2006-05-11",
+      "doc_symbol": "CEDAW/C/TKM/Q/5/Add.1",
+      "pages": "17",
+      "url": "https://www.un.org/womenwatch/daw/cedaw/cedaw35/pdf/TKM0634525E.pdf",
+      "type": "government/law",
+      "notes": "Official government text from the Niyazov era; useful as a statement of the state's own view of women (quotes the Ruhnama). Symbol as printed on the document."
+    },
+    {
+      "id": "tm-edgar-2003",
+      "kind": "pdf",
+      "title": "Emancipation of the Unveiled: Turkmen Women under Soviet Rule, 1924-29",
+      "authors": [
+        "Edgar, Adrienne Lynn"
+      ],
+      "org": null,
+      "container": "The Russian Review, vol. 62, no. 1, pp. 132-149",
+      "publisher": "Wiley / The Russian Review",
+      "date": "2003-01",
+      "pages": "19",
+      "url": "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf",
+      "type": "journal article",
+      "notes": "Peer-reviewed archival history of Soviet policy on Turkmen women; text fetched from a JSTOR copy posted on a College of Wooster course site."
+    },
+    {
+      "id": "tm-loc-cs-11",
+      "kind": "html",
+      "title": "Turkmenistan: Social Structure",
+      "authors": [],
+      "org": "Library of Congress, Federal Research Division",
+      "container": "Kazakstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan: Country Studies (text on countrystudies.us, via Internet Archive)",
+      "publisher": "Library of Congress",
+      "date": "1996",
+      "url": "http://web.archive.org/web/20241105163253id_/https://countrystudies.us/turkmenistan/11.htm",
+      "type": "country study",
+      "notes": "Public-domain LOC country study (research completed 1996): kinship, family, brideprice, role of women. Fetched via Wayback because countrystudies.us timed out."
+    },
+    {
+      "id": "tm-loc-cs-16",
+      "kind": "html",
+      "title": "Turkmenistan: Education",
+      "authors": [],
+      "org": "Library of Congress, Federal Research Division",
+      "container": "Kazakstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan: Country Studies (text on countrystudies.us, via Internet Archive)",
+      "publisher": "Library of Congress",
+      "date": "1996",
+      "url": "http://web.archive.org/web/20250227171831id_/https://countrystudies.us/turkmenistan/16.htm",
+      "type": "country study",
+      "notes": "Late-Soviet literacy and education statistics (1979, 1989, 1991)."
+    },
+    {
+      "id": "tm-loc-cs-23",
+      "kind": "html",
+      "title": "Turkmenistan: Labor (Economy chapter)",
+      "authors": [],
+      "org": "Library of Congress, Federal Research Division",
+      "container": "Kazakstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan: Country Studies (text on countrystudies.us, via Internet Archive)",
+      "publisher": "Library of Congress",
+      "date": "1996",
+      "url": "http://web.archive.org/web/20241105151645id_/https://countrystudies.us/turkmenistan/23.htm",
+      "type": "country study",
+      "notes": "Soviet statistics on women's share of the workforce, 1970 and 1989."
+    },
+    {
+      "id": "tm-iwraw-2006",
+      "kind": "html",
+      "title": "Turkmenistan (shadow report to the CEDAW Committee, 35th session)",
+      "authors": [],
+      "org": "International Women's Rights Action Watch",
+      "container": "University of Minnesota Human Rights Library",
+      "publisher": "University of Minnesota",
+      "date": "2006",
+      "url": "https://hrlibrary.umn.edu/iwraw/publications/countries/turkmenistan.htm",
+      "type": "NGO report",
+      "notes": "NGO shadow report compiled from anonymous Turkmen sources for the 2006 CEDAW review; covers Niyazov era, Ruhnama, education, politics."
+    },
+    {
+      "id": "tm-amnesty-2018",
+      "kind": "pdf",
+      "title": "Turkmenistan: Submission to the United Nations Committee on the Elimination of Discrimination against Women, 70th Session",
+      "authors": [],
+      "org": "Amnesty International",
+      "container": "Amnesty International",
+      "publisher": "Amnesty International",
+      "date": "2018-05",
+      "pages": "3",
+      "url": "https://www.amnesty.org/fr/wp-content/uploads/2021/05/EUR6184742018ENGLISH.pdf",
+      "type": "NGO report",
+      "notes": "Index EUR 61/8474/2018; domestic violence law gap, disappeared prisoners' wives, dress code, driving and travel restrictions."
+    },
+    {
+      "id": "tm-hrw-wr2025",
+      "kind": "html",
+      "title": "World Report 2025: Turkmenistan",
+      "authors": [],
+      "org": "Human Rights Watch",
+      "container": "World Report 2025",
+      "publisher": "Human Rights Watch",
+      "date": "2025-01-16",
+      "url": "https://www.hrw.org/world-report/2025/country-chapters/turkmenistan",
+      "type": "NGO report",
+      "notes": "Annual HRW country chapter covering 2024 events; section on women's and girls' rights."
+    },
+    {
+      "id": "tm-hrw-wr2026",
+      "kind": "html",
+      "title": "World Report 2026: Turkmenistan",
+      "authors": [],
+      "org": "Human Rights Watch",
+      "container": "World Report 2026",
+      "publisher": "Human Rights Watch",
+      "date": "2026-01-09",
+      "url": "https://www.hrw.org/world-report/2026/country-chapters/turkmenistan",
+      "type": "NGO report",
+      "notes": "Annual HRW country chapter covering 2025 events; no domestic violence law, yellow dress code."
+    },
+    {
+      "id": "tm-rferl-beauty-ban-2022",
+      "kind": "html",
+      "title": "Beauty Ban: Turkmenistan Puts Severe Restrictions On Women's Appearance, Ability To Travel",
+      "authors": [
+        "Najibullah, Farangis"
+      ],
+      "org": "Radio Free Europe/Radio Liberty",
+      "container": "RFE/RL",
+      "publisher": "RFE/RL",
+      "date": "2022-05-04",
+      "url": "https://www.rferl.org/a/turkmenistan-restrictions-women-appearance-travel/31834476.html",
+      "type": "news",
+      "notes": "On-the-ground reporting by RFE/RL's Turkmen Service (Azatlyk) correspondents and named and anonymous women."
+    },
+    {
+      "id": "tm-rferl-salons-2022",
+      "kind": "html",
+      "title": "Beauty salons in Turkmenistan go underground to defy beauty ban",
+      "authors": [],
+      "org": "RFE/RL's Turkmen Service",
+      "container": "RFE/RL",
+      "publisher": "RFE/RL",
+      "date": "2022-05-25",
+      "url": "https://www.rferl.org/a/turkmenistan-beauty-ban-salons-underground/31868295.html",
+      "type": "news",
+      "notes": "RFE/RL Turkmen Service report on how the 2022 restrictions were enforced and evaded."
+    },
+    {
+      "id": "tm-rferl-flight-2022",
+      "kind": "html",
+      "title": "Turkmen Women Refused Boarding On Dubai Flight Over Cosmetic Changes",
+      "authors": [],
+      "org": "RFE/RL's Turkmen Service",
+      "container": "RFE/RL",
+      "publisher": "RFE/RL",
+      "date": "2022-11-23",
+      "url": "https://www.rferl.org/a/turkmenistan-women-stopped-flight/32145453.html",
+      "type": "news",
+      "notes": "Women in Balkan Province describe being kept off flights abroad."
+    },
+    {
+      "id": "tm-rferl-womensday-2023",
+      "kind": "html",
+      "title": "Not Much For Turkmen Women To Celebrate On International Women's Day",
+      "authors": [],
+      "org": "RFE/RL's Turkmen Service",
+      "container": "RFE/RL",
+      "publisher": "RFE/RL",
+      "date": "2023-03-07",
+      "url": "https://www.rferl.org/a/turkmenistan-women-no-celebration/32307424.html",
+      "type": "news",
+      "notes": "Review of a year of restrictions under Serdar Berdymukhammedov; voices of exiled activists, government replies to OHCHR, the 2022 survey."
+    },
+    {
+      "id": "tm-rferl-curbs-removed-2020",
+      "kind": "html",
+      "title": "Turkmenistan quietly removes curbs on women's driver's licenses",
+      "authors": [],
+      "org": "Radio Free Europe/Radio Liberty",
+      "container": "RFE/RL",
+      "publisher": "RFE/RL",
+      "date": "2020-12-04",
+      "url": "https://www.rferl.org/a/turkmenistan-quietly-removes-curbs-women-driver-s-licenses/30983967.html",
+      "type": "news",
+      "notes": "Reports end of the 2019-2020 campaign against women drivers in Ashgabat, lawsuits and a Lebap rally."
+    },
+    {
+      "id": "tm-rferl-dresscode-2025",
+      "kind": "html",
+      "title": "Dress Codes Tighten For Women In Turkmenistan, Where The State Tells You What To Wear",
+      "authors": [],
+      "org": "Radio Free Europe/Radio Liberty",
+      "container": "RFE/RL",
+      "publisher": "RFE/RL",
+      "date": "2025-03-16",
+      "url": "https://www.rferl.org/a/turkmenistan-color-clothing-women-rules-repression/33349460.html",
+      "type": "news",
+      "notes": "The March 2025 yellow headscarf and dress order for women state employees."
+    },
+    {
+      "id": "tm-turkmennews-driving-2020",
+      "kind": "html",
+      "title": "Ashgabat women exasperated at tacit ban on driving",
+      "authors": [],
+      "org": "Turkmen.news",
+      "container": "Turkmen.news",
+      "publisher": "Turkmen.news",
+      "date": "2020-09-21",
+      "url": "https://en.turkmen.news/2020/09/21/human-rights/ashgabat-women-exasperated-at-tacit-ban-on-driving/",
+      "type": "news",
+      "notes": "Exile-run independent outlet; women's protest at the Ashgabat traffic police. Date from the article URL."
+    },
+    {
+      "id": "tm-diplomat-2022",
+      "kind": "html",
+      "title": "Turkmenistan Takes Policing Women's Bodies to the Next Level",
+      "authors": [
+        "Kepderi, Akja"
+      ],
+      "org": null,
+      "container": "The Diplomat",
+      "publisher": "The Diplomat",
+      "date": "2022-05-03",
+      "url": "https://thediplomat.com/2022/05/turkmenistan-takes-policing-womens-bodies-to-the-next-level/",
+      "type": "news",
+      "notes": "Analysis piece by a Turkmen writer (pen name) on the 2022 beauty ban, Turkmen identity and the 2015 equality law."
+    },
+    {
+      "id": "tm-eurasianet-2022",
+      "kind": "html",
+      "title": "Turkmenistan: Stand by your man",
+      "authors": [],
+      "org": "Eurasianet (Akhal-Teke: A Turkmenistan Bulletin)",
+      "container": "Eurasianet",
+      "publisher": "Eurasianet",
+      "date": "2022-05-17",
+      "url": "https://eurasianet.org/turkmenistan-stand-by-your-man",
+      "type": "news",
+      "notes": "Weekly Turkmenistan briefing: 2022 women's conference, 2015 abortion limit, critique of 2019 survey data."
+    },
+    {
+      "id": "tm-afp-driving-2025",
+      "kind": "html",
+      "title": "Driving ban puts brakes on young women in Turkmenistan",
+      "authors": [],
+      "org": "Agence France-Presse",
+      "container": "Arab News",
+      "publisher": "Arab News",
+      "date": "2025-03-14",
+      "url": "https://www.arabnews.com/world/driving-ban-puts-brakes-on-young-women-in-turkmenistan-2593568",
+      "type": "news",
+      "notes": "AFP report with interviews of young women and a driving instructor in Ashgabat."
+    },
+    {
+      "id": "tm-unfpa-survey-2022",
+      "kind": "pdf",
+      "title": "Health and Status of a Woman in the Family in Turkmenistan: Snapshot of the Report on the Results of the National Sample Survey",
+      "authors": [],
+      "org": "UNFPA Turkmenistan",
+      "container": "UNFPA Turkmenistan",
+      "publisher": "UNFPA",
+      "date": "2022-08-25",
+      "pages": "6",
+      "url": "https://turkmenistan.unfpa.org/sites/default/files/pub-pdf/snapshot_eng_22.08.2022_0.pdf",
+      "type": "intergovernmental report",
+      "notes": "Six-page summary of the first national survey on violence against women (fieldwork 2020, WHO methodology)."
+    },
+    {
+      "id": "tm-ipu-mejlis",
+      "kind": "html",
+      "title": "Turkmenistan: Mejlis (Assembly)",
+      "authors": [],
+      "org": "Inter-Parliamentary Union",
+      "container": "IPU Parline database",
+      "publisher": "Inter-Parliamentary Union",
+      "date": "2026",
+      "url": "https://data.ipu.org/parliament/TM/TM-LC01/",
+      "type": "data",
+      "notes": "Current IPU data on the Mejlis: speaker, number and share of women, quotas (accessed December 2026)."
+    }
+  ],
+  "quotes": [
+    {
+      "id": "tm-q01",
+      "text": "Nor does she resemble the European woman. She has equal rights. The Teke does not regard his wife as a slave or solely as a source of household labor, but sees in her a friend, a person equal to himself.",
+      "speaker": "A Russian traveler writing of the Teke Turkmen in the 1880s",
+      "speaker_role": "Tsarist-era observer, quoted by historian Adrienne Edgar",
+      "source_id": "tm-edgar-2003",
+      "pdf_page": 5,
+      "printed_page": "135",
+      "section": "The Veil and \"Nomadic Exceptionalism\"",
+      "paragraph": null,
+      "era": "pre-soviet",
+      "topic": "nomadic-exceptionalism",
+      "context": "Written shortly after the Russian conquest of Transcaspia; Edgar uses it to show the belief that unveiled nomadic women enjoyed high status, a view she calls overdrawn."
+    },
+    {
+      "id": "tm-q02",
+      "text": "The Turkmen woman is not the concubine of her husband or a decoration for his house, but rather his best friend.",
+      "speaker": "O. Tumanovich",
+      "speaker_role": "Author of an influential 1926 Soviet guide, Turkmenistan i Turkmeny, quoted by Adrienne Edgar",
+      "source_id": "tm-edgar-2003",
+      "pdf_page": 5,
+      "printed_page": "135",
+      "section": "The Veil and \"Nomadic Exceptionalism\"",
+      "paragraph": null,
+      "era": "early-soviet",
+      "topic": "nomadic-exceptionalism",
+      "context": "Shows how early Soviet writers carried over the tsarist idea that Turkmen women were freer than other Muslim women."
+    },
+    {
+      "id": "tm-q03",
+      "text": "Overall, the woman question in Turkmenia is not as prominent as in, say, Uzbekistan, Persia and other countries. The reason for this is the relative freedom of the Turkmen woman, which is linked to the retention of remnants of tribal life.",
+      "speaker": "Soviet report on the status of women (1925)",
+      "speaker_role": "Party archival report quoted by Adrienne Edgar",
+      "source_id": "tm-edgar-2003",
+      "pdf_page": 6,
+      "printed_page": "136",
+      "section": "The Veil and \"Nomadic Exceptionalism\"",
+      "paragraph": null,
+      "era": "early-soviet",
+      "topic": "zhenotdel",
+      "context": "A 1925 report explaining why the Women's Department first thought its work in Turkmenistan would be easy."
+    },
+    {
+      "id": "tm-q04",
+      "text": "the crudest sort of assault on the person and freedom of a woman",
+      "speaker": "Gaigysyz Atabaev",
+      "speaker_role": "Chair of the Turkmen Council of People's Commissars (Sovnarkom), quoted by Adrienne Edgar",
+      "source_id": "tm-edgar-2003",
+      "pdf_page": 11,
+      "printed_page": "141",
+      "section": "The Assault on Custom",
+      "paragraph": null,
+      "era": "early-soviet",
+      "topic": "kalym",
+      "context": "Said of bridewealth at a Turkmen Central Executive Committee meeting on 4 October 1926, while arguing that an outright ban would not work."
+    },
+    {
+      "id": "tm-q05",
+      "text": "Galing will be banned as such, but it will continue to exist as a secret transaction between two parties in dark corners. You won't find a single peasant who will marry his son without paying.",
+      "speaker": "Baishim Perengliev",
+      "speaker_role": "Turkmen commissar of education, quoted by Adrienne Edgar",
+      "source_id": "tm-edgar-2003",
+      "pdf_page": 12,
+      "printed_page": "142",
+      "section": "The Assault on Custom",
+      "paragraph": null,
+      "era": "early-soviet",
+      "topic": "kalym",
+      "context": "Predicting in 1926 that a ban on bridewealth (galing) would simply drive it underground."
+    },
+    {
+      "id": "tm-q06",
+      "text": "The Turkmen woman is not yet a mature individual; her understanding is extremely limited and she is still ignorant and benighted.",
+      "speaker": "Gaigysyz Atabaev",
+      "speaker_role": "Chair of the Turkmen Council of People's Commissars, quoted by Adrienne Edgar",
+      "source_id": "tm-edgar-2003",
+      "pdf_page": 16,
+      "printed_page": "146",
+      "section": "The Assault on Custom",
+      "paragraph": null,
+      "era": "early-soviet",
+      "topic": "divorce",
+      "context": "Atabaev's 1926 argument for restricting women's right to divorce, which Edgar presents as a gendered and disputed claim."
+    },
+    {
+      "id": "tm-q07",
+      "text": "All of this demonstrates the supreme importance that the Great Saparmurat Turkmenbashi attaches to mothers. In Turkmenistan, motherhood is regarded as the paramount social value identified with the homeland.",
+      "speaker": "Government of Turkmenistan",
+      "speaker_role": "Official written replies to the CEDAW Committee (2006)",
+      "source_id": "tm-cedaw-replies-2006",
+      "pdf_page": 2,
+      "printed_page": null,
+      "section": "1. Information regarding the questions about education",
+      "paragraph": null,
+      "era": "independence",
+      "topic": "ruhnama-motherhood",
+      "context": "The Niyazov government's description of women's status, followed in the text by citations to the Ruhnama."
+    },
+    {
+      "id": "tm-q08",
+      "text": "I have learned, when possible, not to react to rumours that my husband is alive, or long gone. Otherwise, I would have gone mad.",
+      "speaker": "Tatiana Shikhmuradova",
+      "speaker_role": "Wife of disappeared former official Boris Shikhmuradov, in her application to the UN Human Rights Committee, quoted by Amnesty International",
+      "source_id": "tm-amnesty-2018",
+      "pdf_page": 2,
+      "printed_page": null,
+      "section": "Torture and other ill-treatment of the relatives of those subjected to enforced disappearances",
+      "paragraph": null,
+      "era": "independence",
+      "topic": "enforced-disappearance",
+      "context": "Her husband was sentenced in a closed trial in December 2002 and has not been heard from since."
+    },
+    {
+      "id": "tm-q09",
+      "text": "The Committee is deeply concerned that violence against women appears to be socially legitimized and accompanied by a culture of silence and impunity",
+      "speaker": "CEDAW Committee",
+      "speaker_role": "UN Committee on the Elimination of Discrimination against Women",
+      "source_id": "tm-cedaw-co-2012",
+      "pdf_page": 5,
+      "printed_page": null,
+      "section": "Violence against women",
+      "paragraph": "22",
+      "era": "today",
+      "topic": "domestic-violence",
+      "context": "From the 2012 review, noting that Turkmenistan had no specific law on violence against women."
+    },
+    {
+      "id": "tm-q10",
+      "text": "Every morning, officials in government agencies check female employees' clothes and appearance. If they find any shortcomings, they don't allow women to enter the office and they send them home to correct the wrongdoing,",
+      "speaker": "Anonymous woman in Ashgabat",
+      "speaker_role": "Public-sector employee quoted by RFE/RL",
+      "source_id": "tm-rferl-beauty-ban-2022",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "28",
+      "era": "today",
+      "topic": "dress",
+      "context": "Describing enforcement of the unannounced spring 2022 rules on women's dress and appearance."
+    },
+    {
+      "id": "tm-q11",
+      "text": "There is no gender equality in Turkmenistan at all anymore.",
+      "speaker": "Anonymous woman in Balkan Province",
+      "speaker_role": "Resident quoted by RFE/RL",
+      "source_id": "tm-rferl-beauty-ban-2022",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "37",
+      "era": "today",
+      "topic": "restrictions",
+      "context": "Reacting in May 2022 to the new bans on beauty procedures, clothing and riding in cars with unrelated men."
+    },
+    {
+      "id": "tm-q12",
+      "text": "As soon as you leave your home and enter schools, universities, or state-funded entities, your clothing and appearance are being assessed by strangers.",
+      "speaker": "Anonymous source from Mary region",
+      "speaker_role": "Turkmen woman quoted in The Diplomat",
+      "source_id": "tm-diplomat-2022",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "16",
+      "era": "today",
+      "topic": "dress",
+      "context": "On the 2022 'morality' checks in schools, universities and state bodies."
+    },
+    {
+      "id": "tm-q13",
+      "text": "First of all, it is a huge financial blow, secondly, it is psychological pressure. Our freedom of movement and gender rights are being fully violated here,",
+      "speaker": "Mahri, from Balkan Province",
+      "speaker_role": "Turkmen woman quoted by RFE/RL",
+      "source_id": "tm-rferl-flight-2022",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "5",
+      "era": "today",
+      "topic": "travel",
+      "context": "After migration officers kept women with cosmetic procedures off a flight to Dubai in November 2022."
+    },
+    {
+      "id": "tm-q14",
+      "text": "With the emergence of the younger Berdymukhammedov, sexist repression against women and girls has taken on a particular cruelty.",
+      "speaker": "Leila Nazgul Seitbek",
+      "speaker_role": "Chairwoman of the Europe-based Freedom for Eurasia group, quoted by RFE/RL",
+      "source_id": "tm-rferl-womensday-2023",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "11",
+      "era": "today",
+      "topic": "restrictions",
+      "context": "Comment on the first year of Serdar Berdymukhammedov's presidency, ahead of 8 March 2023."
+    },
+    {
+      "id": "tm-q15",
+      "text": "We have a new generation, now in their 20s and 30s, who have grown up with no alternative narrative about women and girls' roles in society.",
+      "speaker": "Aynabat Yaylymova",
+      "speaker_role": "Founder of the Saglyk public-health website, born in Turkmenistan and living in the United States, quoted by RFE/RL",
+      "source_id": "tm-rferl-womensday-2023",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "34",
+      "era": "today",
+      "topic": "stereotypes",
+      "context": "Criticizing the lack of public follow-up to the national survey on violence against women."
+    },
+    {
+      "id": "tm-q16",
+      "text": "The women participants knew that this was all meaningless, but were obligated to follow the procedure,",
+      "speaker": "Anonymous participant at a Lebap ceremony",
+      "speaker_role": "Woman at an educational institution, quoted by RFE/RL",
+      "source_id": "tm-rferl-womensday-2023",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "6",
+      "era": "today",
+      "topic": "state-ceremony",
+      "context": "On state Women's Day ceremonies in 2023 where cash-gift envelopes handed out on camera were empty."
+    },
+    {
+      "id": "tm-q17",
+      "text": "information received from road police suggested there had been an increased presence of female drivers without permits.",
+      "speaker": "Turkmenistan's delegation to the UN human rights office",
+      "speaker_role": "Government of Turkmenistan, as reported by RFE/RL",
+      "source_id": "tm-rferl-womensday-2023",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "26",
+      "era": "today",
+      "topic": "driving",
+      "context": "The government's justification for restrictions on women driving, given in exchanges published by OHCHR in 2023."
+    },
+    {
+      "id": "tm-q18",
+      "text": "I know the rules of the road. I drive calmly, don't overtake anyone and know how to park,",
+      "speaker": "Mekhri, 19",
+      "speaker_role": "Young woman in Ashgabat who drives without a licence, quoted by AFP",
+      "source_id": "tm-afp-driving-2025",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "5",
+      "era": "today",
+      "topic": "driving",
+      "context": "Explaining why she drives despite the unwritten rule keeping young women from getting licences (2025)."
+    },
+    {
+      "id": "tm-q19",
+      "text": "I've just turned 19 and I can't get a license but the boys can and I don't understand why,",
+      "speaker": "Goulia, 19",
+      "speaker_role": "University student quoted by AFP",
+      "source_id": "tm-afp-driving-2025",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "19",
+      "era": "today",
+      "topic": "driving",
+      "context": "On the informal ban on young women obtaining driving licences (2025)."
+    },
+    {
+      "id": "tm-q20",
+      "text": "Where there are few cars, police officers and cameras, I let my daughter take the wheel and I teach her,",
+      "speaker": "Guzel, 57",
+      "speaker_role": "Mother of Mekhri, quoted by AFP",
+      "source_id": "tm-afp-driving-2025",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "11",
+      "era": "today",
+      "topic": "driving",
+      "context": "Describing how she teaches her daughter to drive outside Ashgabat (2025)."
+    },
+    {
+      "id": "tm-q21",
+      "text": "When will this end? When will the humiliation of women's dignity end?",
+      "speaker": "Anonymous Turkmen woman",
+      "speaker_role": "Speaking to RFE/RL's Turkmen Service",
+      "source_id": "tm-rferl-dresscode-2025",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "9",
+      "era": "today",
+      "topic": "dress",
+      "context": "Reaction to the March 2025 order that unmarried women wear yellow headscarves and married women yellow dresses at work."
+    },
+    {
+      "id": "tm-q22",
+      "text": "Repeal restrictions on women's freedom to travel alone and to drive a car, and conduct awareness-raising campaigns to eliminate gender stereotypes and religious and cultural misconceptions",
+      "speaker": "CEDAW Committee",
+      "speaker_role": "UN Committee on the Elimination of Discrimination against Women",
+      "source_id": "tm-cedaw-co-2024",
+      "pdf_page": 7,
+      "printed_page": null,
+      "section": "Stereotypes",
+      "paragraph": "26(a)",
+      "era": "today",
+      "topic": "restrictions",
+      "context": "Recommendation in the February 2024 review of Turkmenistan."
+    },
+    {
+      "id": "tm-q23",
+      "text": "gender equality is important in ensuring stability and harmony in society.",
+      "speaker": "Serdar Berdymukhamedov",
+      "speaker_role": "President of Turkmenistan, as reported by Eurasianet",
+      "source_id": "tm-eurasianet-2022",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Misogyny as government policy, neighborly outreach, and Russia tries hard to make Turkmenistan feel appreciated. Our weekly briefing.",
+      "paragraph": "2",
+      "era": "today",
+      "topic": "official-rhetoric",
+      "context": "Opening a conference on women in public life on 12 May 2022, weeks after the unannounced restrictions began."
+    }
+  ],
+  "facts": [
+    {
+      "id": "tm-f01",
+      "era": "pre-soviet",
+      "topic": "dress",
+      "date": null,
+      "claim": "Turkmen women traditionally never wore the veil or lived in strict seclusion, though they were rarely visible in politics outside the home.",
+      "source_id": "tm-loc-cs-11",
+      "passage": "Although a division of labor has existed and women usually were not visible actors in political affairs outside the home, Turkmen women never wore the veil or practiced strict seclusion.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "1"
+    },
+    {
+      "id": "tm-f02",
+      "era": "pre-soviet",
+      "topic": "labor",
+      "date": null,
+      "claim": "Turkmen women held many specialized household skills and crafts.",
+      "source_id": "tm-loc-cs-11",
+      "passage": "They generally possessed a host of highly specialized skills and crafts, especially those connected with the household and its maintenance.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "1"
+    },
+    {
+      "id": "tm-f03",
+      "era": "pre-soviet",
+      "topic": "leadership",
+      "date": null,
+      "claim": "Women rarely held political power, but there were influential female leaders among the Turkmen in the nineteenth century.",
+      "source_id": "tm-loc-cs-11",
+      "passage": "Although women rarely assumed prominent political rank and power, there were instances of influential female leaders in the nineteenth century.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "1"
+    },
+    {
+      "id": "tm-f04",
+      "era": "pre-soviet",
+      "topic": "adat",
+      "date": null,
+      "claim": "Turkmen communities were governed mainly by unwritten customary law (adat); Islamic law came second.",
+      "source_id": "tm-edgar-2003",
+      "passage": "Turkmen groups regulated their communal life primarily by means of a complex unwritten code of law known as adat, while Islamic law was of secondary importance",
+      "pdf_page": 5,
+      "printed_page": "135",
+      "section": "Footnote 12",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f05",
+      "era": "pre-soviet",
+      "topic": "honor",
+      "date": null,
+      "claim": "Turkmen women carried the burden of family honor; sex outside marriage brought shame on the whole family.",
+      "source_id": "tm-edgar-2003",
+      "passage": "Like other Central Asian women, Turkmen women carried the burden of preserving their family's honor, since shame would taint the entire family of a woman who engaged in sexual activity outside marriage.",
+      "pdf_page": 5,
+      "printed_page": "135",
+      "section": "The Veil and \"Nomadic Exceptionalism\"",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f06",
+      "era": "pre-soviet",
+      "topic": "inheritance",
+      "date": null,
+      "claim": "Under Turkmen custom women were generally excluded from inheriting, unlike Islamic law, which gives daughters a smaller share.",
+      "source_id": "tm-edgar-2003",
+      "passage": "Islamic inheritance law stipulates that daughters inherit a share of family property, although this share is smaller than that of their brothers. Among the Turkmen, as among many other tribal groups, women were generally excluded from inheriting.",
+      "pdf_page": 5,
+      "printed_page": "135",
+      "section": "Footnote 13",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f07",
+      "era": "pre-soviet",
+      "topic": "family",
+      "date": null,
+      "claim": "In the patrilineal system a daughter was 'lost' to her family at marriage, because her children belonged to her husband's lineage.",
+      "source_id": "tm-edgar-2003",
+      "passage": "A daughter, by contrast, was lost to the family when she married, since her future offspring belonged to her husband's lineage.",
+      "pdf_page": 5,
+      "printed_page": "135",
+      "section": "The Veil and \"Nomadic Exceptionalism\"",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f08",
+      "era": "pre-soviet",
+      "topic": "yashmak",
+      "date": null,
+      "claim": "Under the custom of yashmak, a new bride avoided her husband's older relatives and covered her mouth with her headscarf, neither speaking nor eating in front of them.",
+      "source_id": "tm-edgar-2003",
+      "passage": "A new bride was required to avoid all direct contact with in-laws, both male and female, who were older than her husband. In their presence, she covered her mouth with the end of a headscarf and did not speak or eat.",
+      "pdf_page": 7,
+      "printed_page": "137",
+      "section": "The Veil and \"Nomadic Exceptionalism\"",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f09",
+      "era": "pre-soviet",
+      "topic": "yashmak",
+      "date": null,
+      "claim": "Avoidance rules could last a lifetime: a woman might never speak directly to her father-in-law.",
+      "source_id": "tm-edgar-2003",
+      "passage": "With time, and especially after she had children, some of the strictures were relaxed, but with more senior individuals (especially older males) the rules of avoidance remained inflexible. Thus, a woman might experience a lifetime of marriage without ever speaking directly to her father-in-law.",
+      "pdf_page": 7,
+      "printed_page": "137",
+      "section": "The Veil and \"Nomadic Exceptionalism\"",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f10",
+      "era": "pre-soviet",
+      "topic": "kalym",
+      "date": null,
+      "claim": "Bridewealth, called galing in Turkmen (kalym in Russian), was a payment from the groom's family to the bride's relatives when a marriage was agreed.",
+      "source_id": "tm-edgar-2003",
+      "passage": "Galing, or bridewealth, was the central target of the Soviet assault on \"crimes of custom\" in Turkmenistan. This was the payment given by the groom's family to the bride's relatives when a marriage agreement was concluded.",
+      "pdf_page": 9,
+      "printed_page": "139",
+      "section": "The Assault on Custom",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f11",
+      "era": "pre-soviet",
+      "topic": "kalym",
+      "date": null,
+      "claim": "Polygamy was rare and child marriage common but not required; bridewealth, by contrast, was universal and a marriage was not valid without it.",
+      "source_id": "tm-edgar-2003",
+      "passage": "Among the Turkmen, polygamy was relatively rare and underage marriage, while common, was not required by custom or religion. Bridewealth, by contrast, was a universal and mandatory part of the marriage and kinship system; marriages were not valid without it.",
+      "pdf_page": 10,
+      "printed_page": "140",
+      "section": "The Assault on Custom",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f12",
+      "era": "pre-soviet",
+      "topic": "divorce",
+      "date": null,
+      "claim": "Traditionally Turkmen frowned on divorce, and it was unheard of for a woman to start one.",
+      "source_id": "tm-edgar-2003",
+      "passage": "In practice, the Turkmen frowned upon divorce except in cases of impotence, a husband's refusal to support his wife, or incurable disease in one of the partners. It was unheard of for a woman to initiate a divorce.",
+      "pdf_page": 14,
+      "printed_page": "144",
+      "section": "The Assault on Custom",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f13",
+      "era": "pre-soviet",
+      "topic": "nomadic-exceptionalism",
+      "date": null,
+      "claim": "Edgar argues the image of free nomadic women was overstated: being unveiled did not give Turkmen women men's privileges.",
+      "source_id": "tm-edgar-2003",
+      "passage": "The mere absence of the veil did not mean that women had all the privileges of men in Turkmen society; veiling was only the most visible aspect of a social system in which women faced a variety of economic and social disadvantages.",
+      "pdf_page": 5,
+      "printed_page": "135",
+      "section": "The Veil and \"Nomadic Exceptionalism\"",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f14",
+      "era": "early-soviet",
+      "topic": "zhenotdel",
+      "date": null,
+      "claim": "With no veil to campaign against, the Communist Party's Women's Department (Zhenotdel) in Turkmenistan focused on legal reform of family life.",
+      "source_id": "tm-edgar-2003",
+      "passage": "In the absence of the veil, officials of the Communist party Women's Department (Zhenotdel) in Turkmenistan concentrated on legal reform to change women's status within the family.",
+      "pdf_page": 3,
+      "printed_page": "133",
+      "section": "Introduction",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f15",
+      "era": "early-soviet",
+      "topic": "unveiling",
+      "date": "1927",
+      "claim": "Unlike Uzbekistan, where the 1927 hujum attacked the veil head-on, Turkmenistan never had a hujum; reform stayed focused on laws.",
+      "source_id": "tm-edgar-2003",
+      "passage": "Yet such legislation played a more central role in Turkmenistan than in neighboring Uzbekistan, where the campaign to change women's status through law gave way in 1927 to the dramatic, head-on assault on women's seclusion. In Turkmenistan, this shift from legislation to direct action never took place; in short, there was no Turkmen hujum.",
+      "pdf_page": 3,
+      "printed_page": "133",
+      "section": "Introduction",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f16",
+      "era": "early-soviet",
+      "topic": "unveiling",
+      "date": "1927",
+      "claim": "In 1927 the Central Asian Bureau ordered the Turkmen Zhenotdel to launch a hujum against women's subordination.",
+      "source_id": "tm-edgar-2003",
+      "passage": "In 1927 the Turkmen republican Zhenotdel was directed by the Central Asian Bureau to launch a hujum-a direct assault on the foundations of women's subordination.",
+      "pdf_page": 7,
+      "printed_page": "137",
+      "section": "The Veil and \"Nomadic Exceptionalism\"",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f17",
+      "era": "early-soviet",
+      "topic": "yashmak",
+      "date": null,
+      "claim": "Attempts to make yashmak the Turkmen equivalent of the veil failed: there were no mass headscarf burnings.",
+      "source_id": "tm-edgar-2003",
+      "passage": "A few desultory articles appeared in the press, and there were periodic proposals to make it a crime to force a woman to practice yashmak, but little more. There were no mass burnings of headscarves and no public conversions to a yashmak-free life.",
+      "pdf_page": 8,
+      "printed_page": "138",
+      "section": "The Veil and \"Nomadic Exceptionalism\"",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f18",
+      "era": "early-soviet",
+      "topic": "kalym",
+      "date": "1923-01",
+      "claim": "A January 1923 decree of the Turkestan republic banned bridewealth, before the national delimitation of 1924-25.",
+      "source_id": "tm-edgar-2003",
+      "passage": "Legislation against bridewealth and other \"crimes of custom\" began in the Turkestani republic, part of the Russian Federation, before the national delimitation of Central Asia in 1924-25. A January 1923 decree of the Turkestani government banned bridewealth throughout Turkestan.",
+      "pdf_page": 10,
+      "printed_page": "140",
+      "section": "The Assault on Custom",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f19",
+      "era": "early-soviet",
+      "topic": "kalym",
+      "date": "1926-08",
+      "claim": "At August 1926 district conferences, delegates in Farap refused to accept a ban on bridewealth because their ancestors had paid it.",
+      "source_id": "tm-edgar-2003",
+      "passage": "In Farap, the delegates simply declared they all would continue to give and receive bridewealth because their ancestors had done so.",
+      "pdf_page": 11,
+      "printed_page": "141",
+      "section": "The Assault on Custom",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f20",
+      "era": "early-soviet",
+      "topic": "marriage-age",
+      "date": "1926-10",
+      "claim": "Turkmen legislation of October 1926 banned polygamy and set the marriage age at 16 for girls and 18 for boys, but did not outlaw bridewealth outright.",
+      "source_id": "tm-edgar-2003",
+      "passage": "The legislation adopted by the Turkmen TsIK in October 1926 banned polygamy and set the marriage age at 16 for girls and 18 for boys, but took a more equivocal position on bridewealth.",
+      "pdf_page": 12,
+      "printed_page": "142",
+      "section": "The Assault on Custom",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f21",
+      "era": "early-soviet",
+      "topic": "kalym",
+      "date": "1926-07",
+      "claim": "Uzbekistan had fully outlawed bridewealth in July 1926, a sharper stance than Turkmenistan's.",
+      "source_id": "tm-edgar-2003",
+      "passage": "This contrasted sharply with the legislation passed in the Uzbek republic, which had outlawed bridewealth entirely in July 1926.",
+      "pdf_page": 12,
+      "printed_page": "142",
+      "section": "The Assault on Custom",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f22",
+      "era": "early-soviet",
+      "topic": "kalym",
+      "date": "1928",
+      "claim": "From 1928 bridewealth became a crime punishable by up to three years in prison, and bride exchange between families (garshlik) was also banned.",
+      "source_id": "tm-edgar-2003",
+      "passage": "This legislation ended the ambiguous status of bridewealth, making it a crime punishable by up to three years in prison. One of the newly identified \"crimes\" was garshlik-the exchange of brides between two families.",
+      "pdf_page": 13,
+      "printed_page": "143",
+      "section": "The Assault on Custom",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f23",
+      "era": "early-soviet",
+      "topic": "crimes-of-custom",
+      "date": "1928",
+      "claim": "In the first half of 1928 Turkmen courts heard only 162 'crimes of custom' cases, with 106 convictions.",
+      "source_id": "tm-edgar-2003",
+      "passage": "In the first half of 1928, Soviet courts in Turkmenistan had heard only 162 such cases, with 106 resulting in conviction.",
+      "pdf_page": 13,
+      "printed_page": "143",
+      "section": "The Assault on Custom",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f24",
+      "era": "early-soviet",
+      "topic": "crimes-of-custom",
+      "date": "1929",
+      "claim": "In the first seven months of 1929, courts heard 1,127 cases of customary crimes.",
+      "source_id": "tm-edgar-2003",
+      "passage": "In the first seven months of 1929, the courts heard 1127 cases of customary crimes.",
+      "pdf_page": 13,
+      "printed_page": "143",
+      "section": "The Assault on Custom",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f25",
+      "era": "early-soviet",
+      "topic": "zhenotdel",
+      "date": null,
+      "claim": "Most Zhenotdel staff were European women who could not speak with the mostly non-Russian-speaking Turkmen population.",
+      "source_id": "tm-edgar-2003",
+      "passage": "The Zhenotdel engaged in agitation and propaganda, but most of its employees were European women incapable of communicating with the overwhelmingly non-Russian speaking Turkmen population.",
+      "pdf_page": 13,
+      "printed_page": "143",
+      "section": "The Assault on Custom",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f26",
+      "era": "early-soviet",
+      "topic": "divorce",
+      "date": "1926",
+      "claim": "Opponents of easy divorce won in Turkmenistan: new restrictions came in just as women elsewhere in the USSR gained unprecedented freedom to divorce.",
+      "source_id": "tm-edgar-2003",
+      "passage": "The opponents of divorce in Turkmenistan ultimately won the battle, introducing harsh new restrictions at a time when women elsewhere in the Soviet Union had unprecedented freedom to end their marriages.",
+      "pdf_page": 15,
+      "printed_page": "145",
+      "section": "The Assault on Custom",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f27",
+      "era": "early-soviet",
+      "topic": "divorce",
+      "date": "1926-10-06",
+      "claim": "A Turkmen decree required divorce suits among the native population to be decided in court, not at registry offices.",
+      "source_id": "tm-edgar-2003",
+      "passage": "The TsIK decree stipulated that divorce suits among the native population must be decided in courts, not in administrative or civil registry offices.",
+      "pdf_page": 16,
+      "printed_page": "146",
+      "section": "The Assault on Custom",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f28",
+      "era": "early-soviet",
+      "topic": "divorce",
+      "date": "1928",
+      "claim": "1928 statistics showed women sought divorce mainly over polygamy, abuse and beatings, not frivolity as officials claimed.",
+      "source_id": "tm-edgar-2003",
+      "passage": "According to 1928 statistics on divorce petitions, only 25 to 30 percent were from the wives of \"poor peasants.\" The most common reasons for divorce were not the desire for \"trinkets\" cited by Atabaev but much more serious complaints: polygamy, \"sexual deviancy,\" abusive treatment and beatings",
+      "pdf_page": 17,
+      "printed_page": "147",
+      "section": "The Assault on Custom",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f29",
+      "era": "early-soviet",
+      "topic": "divorce",
+      "date": null,
+      "claim": "There are no full statistics on divorce in 1920s Turkmenistan, so the competing claims cannot be settled.",
+      "source_id": "tm-edgar-2003",
+      "passage": "In the absence of comprehensive statistics on divorce in 1920s Turkmenistan, it is hard to know which side's views more closely reflected reality.",
+      "pdf_page": 18,
+      "printed_page": "148",
+      "section": "The Assault on Custom",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f30",
+      "era": "late-soviet",
+      "topic": "kalym",
+      "date": null,
+      "claim": "Bridewealth went underground after it was banned and continued to validate Turkmen marriages throughout the Soviet era.",
+      "source_id": "tm-edgar-2003",
+      "passage": "the practice simply went underground when it was outlawed; the exchange of galing continued to validate Turkmen marriages throughout the Soviet era.",
+      "pdf_page": 14,
+      "printed_page": "144",
+      "section": "The Assault on Custom",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f31",
+      "era": "late-soviet",
+      "topic": "education",
+      "date": "1991",
+      "claim": "By official Soviet figures, literacy in Turkmenistan was nearly universal in 1991.",
+      "source_id": "tm-loc-cs-16",
+      "passage": "According to Soviet government statistics, literacy in Turkmenistan was nearly universal in 1991. Experts considered the overall level of education to be comparable to the average for the Soviet republics.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "1"
+    },
+    {
+      "id": "tm-f32",
+      "era": "late-soviet",
+      "topic": "education",
+      "date": "1989",
+      "claim": "The 1989 census found 65.1 percent of people aged 15 and over had finished secondary school, up from 45.6 percent in 1979.",
+      "source_id": "tm-loc-cs-16",
+      "passage": "According to the 1989 census, 65.1 percent of the population aged fifteen and older had completed secondary school, compared with 45.6 percent in 1979.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "1"
+    },
+    {
+      "id": "tm-f33",
+      "era": "late-soviet",
+      "topic": "labor",
+      "date": "1989",
+      "claim": "Women made up 41.7 percent of Turkmenistan's workforce in 1989, almost unchanged from 39.5 percent in 1970.",
+      "source_id": "tm-loc-cs-23",
+      "passage": "The percentage of women within the total work force of Turkmenistan was 41.7 in 1989, reflecting a near constant since 1970 (39.5).",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "1"
+    },
+    {
+      "id": "tm-f34",
+      "era": "late-soviet",
+      "topic": "labor",
+      "date": "1989",
+      "claim": "Women's share of trained specialists rose from 44.0 percent in 1970 to 49.4 percent in 1989.",
+      "source_id": "tm-loc-cs-23",
+      "passage": "The percentage of women within the total number of specialists in the work force who have completed middle and upper special education rose from 44.0 in 1970 to 49.4 in 1989.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "1"
+    },
+    {
+      "id": "tm-f35",
+      "era": "late-soviet",
+      "topic": "labor",
+      "date": null,
+      "claim": "In the Soviet period many women took paid work out of economic need, divorce became more common, and educated urban women entered professions; women also kept up some Muslim rites to protect husbands' careers.",
+      "source_id": "tm-loc-cs-11",
+      "passage": "During the Soviet period, women assumed responsibility for the observance of some Muslim rites to protect their husbands' careers. Many women entered the work force out of economic necessity, a factor that disrupted some traditional family practices and increased the incidence of divorce. At the same time, educated urban women entered professional services and careers.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "1"
+    },
+    {
+      "id": "tm-f36",
+      "era": "independence",
+      "topic": "kalym",
+      "date": "1996",
+      "claim": "In the mid-1990s brideprice was still practiced, and a bride's family might demand huge sums from the groom.",
+      "source_id": "tm-loc-cs-11",
+      "passage": "Depending on region and a family's wealth, the bride's family may demand huge sums of money from the groom in return for the bride's hand in marriage.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "1"
+    },
+    {
+      "id": "tm-f37",
+      "era": "independence",
+      "topic": "marriage",
+      "date": "1996",
+      "claim": "In rural areas matchmakers often arranged marriages within the same clan, but most couples knew each other and consented; divorce was rare.",
+      "source_id": "tm-loc-cs-11",
+      "passage": "Aside from finding the right match in terms of social status, education, and other qualities, the matchmakers invariably must find couples of the same clan and locale. Most couples have known each other beforehand and freely consent to the marriage arrangement. Divorce among Turkmen is relatively rare.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "1"
+    },
+    {
+      "id": "tm-f38",
+      "era": "independence",
+      "topic": "state-honors",
+      "date": "1996-06-18",
+      "claim": "On 18 June 1996 the Majlis created the Order of Gurbansoltan-eje (named for President Niyazov's mother) to reward women's services.",
+      "source_id": "tm-cedaw-replies-2006",
+      "passage": "By a decision of 18 June 1996, the Majlis of Turkmenistan established the Order of Gurbansoltan-eje to reward women for special services in employment and public and political life.",
+      "pdf_page": 17,
+      "printed_page": null,
+      "section": "Responses of the Government of Turkmenistan",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f39",
+      "era": "independence",
+      "topic": "education",
+      "date": "2006",
+      "claim": "The government told the CEDAW Committee in 2006 that women were 62 percent of secondary school teachers.",
+      "source_id": "tm-cedaw-replies-2006",
+      "passage": "For example, women represent 62 per cent of the total number of secondary school teachers in Turkmenistan.",
+      "pdf_page": 2,
+      "printed_page": null,
+      "section": "1. Information regarding the questions about education",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f40",
+      "era": "independence",
+      "topic": "stereotypes",
+      "date": "1991",
+      "claim": "After independence in 1991, traditional gender stereotypes came back strongly in Turkmenistan.",
+      "source_id": "tm-iwraw-2006",
+      "passage": "Like many former Soviet republics, Turkmenistan has seen the resurgence of traditional gender stereotypes since gaining independence in 1991.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "SEX ROLES AND STEREOTYPING",
+      "paragraph": "1"
+    },
+    {
+      "id": "tm-f41",
+      "era": "independence",
+      "topic": "education",
+      "date": null,
+      "claim": "Soviet-era parents often pushed daughters into higher education when it was free; by the 2000s university entry required bribes and families favoured sons.",
+      "source_id": "tm-iwraw-2006",
+      "passage": "For example, whereas many parents encouraged their daughters to pursue higher education degrees and professional opportunities during the Soviet period, when education was free, most parents in Turkmenistan today cannot afford to pay the bribes required for admission to universities.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "SEX ROLES AND STEREOTYPING",
+      "paragraph": "1"
+    },
+    {
+      "id": "tm-f42",
+      "era": "independence",
+      "topic": "ruhnama",
+      "date": null,
+      "claim": "Niyazov's Ruhnama became compulsory in education, media and politics and replaced many school textbooks.",
+      "source_id": "tm-iwraw-2006",
+      "passage": "It has become a mandatory daily fixture in education, the media, and politics, and therefore may be viewed as an expression of government policy. In many elementary and secondary schools, professional institutes, and universities, it has replaced textbooks on traditional subjects.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "SEX ROLES AND STEREOTYPING",
+      "paragraph": "2"
+    },
+    {
+      "id": "tm-f43",
+      "era": "independence",
+      "topic": "ruhnama",
+      "date": null,
+      "claim": "In the Niyazov era girls were raised above all to be mothers and women were expected to run the home.",
+      "source_id": "tm-iwraw-2006",
+      "passage": "Women are the primary caregivers in the home, and they are expected to manage the affairs of the home. Girls are raised to be mothers, first and foremost.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "SEX ROLES AND STEREOTYPING",
+      "paragraph": "7"
+    },
+    {
+      "id": "tm-f44",
+      "era": "independence",
+      "topic": "labor",
+      "date": null,
+      "claim": "Large cuts to health care and education under Niyazov left thousands of women without jobs.",
+      "source_id": "tm-iwraw-2006",
+      "passage": "Massive government cuts in the health care and education sectors have left thousands of women jobless.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "EXECUTIVE SUMMARY",
+      "paragraph": "3"
+    },
+    {
+      "id": "tm-f45",
+      "era": "independence",
+      "topic": "education",
+      "date": null,
+      "claim": "Compulsory schooling was cut from 11 to 9 years, reducing girls' opportunities.",
+      "source_id": "tm-iwraw-2006",
+      "passage": "Since the government reduced compulsory education from 11 to nine years, women have even less opportunity for personal advancement.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "EXECUTIVE SUMMARY",
+      "paragraph": "4"
+    },
+    {
+      "id": "tm-f46",
+      "era": "independence",
+      "topic": "parliament",
+      "date": "2004",
+      "claim": "According to the US State Department, there were eight women members of parliament in 2004.",
+      "source_id": "tm-iwraw-2006",
+      "passage": "According to the United States Bureau of Democracy, Human Rights, and Labor, there were eight women members of parliament",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Political and Public Life",
+      "paragraph": "2"
+    },
+    {
+      "id": "tm-f47",
+      "era": "independence",
+      "topic": "civil-society",
+      "date": null,
+      "claim": "The only women's organization the government presented, the Union of Women Gurbansultan-Eje, was closely tied to the state.",
+      "source_id": "tm-iwraw-2006",
+      "passage": "The Union of Women-Gurbansultan-Eje, the only women's \"NGO\" highlighted in the government report, has strong ties to the government.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "EXECUTIVE SUMMARY",
+      "paragraph": "8"
+    },
+    {
+      "id": "tm-f48",
+      "era": "independence",
+      "topic": "civil-society",
+      "date": "2003-10",
+      "claim": "An October 2003 law made all unregistered public activity a crime, forcing most NGOs to stop work.",
+      "source_id": "tm-iwraw-2006",
+      "passage": "In October 2003, a new law \"On Public Associations\" amended the Turkmen Criminal Code to criminalize all unregistered activities in the country.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Political and Public Life",
+      "paragraph": "7"
+    },
+    {
+      "id": "tm-f49",
+      "era": "independence",
+      "topic": "enforced-disappearance",
+      "date": "2002-11",
+      "claim": "Relatives of at least 80 prisoners who disappeared after the alleged November 2002 assassination attempt on Niyazov, most of them women, have waited years for news.",
+      "source_id": "tm-amnesty-2018",
+      "passage": "For fifteen years the relatives of these prisoners, most of them women, have been waiting to receive information about the fate and whereabouts of their husbands, brothers, fathers and sons.",
+      "pdf_page": 1,
+      "printed_page": null,
+      "section": "Torture and other ill-treatment of the relatives of those subjected to enforced disappearances",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f50",
+      "era": "today",
+      "topic": "enforced-disappearance",
+      "date": "2014-10",
+      "claim": "In October 2014 the UN Human Rights Committee found that Tatiana Shikhmuradova had suffered torture and ill-treatment because of her husband's disappearance.",
+      "source_id": "tm-amnesty-2018",
+      "passage": "In October 2014, the Human Rights Committee found that Tatiana Shikhmuradova had been subjected to torture and other ill-treatment because of the \"anguish and distress caused by the incommunicado detention and disappearance of her husband\".",
+      "pdf_page": 2,
+      "printed_page": null,
+      "section": "Torture and other ill-treatment of the relatives of those subjected to enforced disappearances",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f51",
+      "era": "today",
+      "topic": "data-gaps",
+      "date": null,
+      "claim": "Human rights violations in Turkmenistan are very hard to verify because the country is closed to outside scrutiny.",
+      "source_id": "tm-amnesty-2018",
+      "passage": "It is very difficult to verify the true extent of human rights violations, due to difficulties in accessing information from within the country and the fact that the country remains closed to international scrutiny.",
+      "pdf_page": 1,
+      "printed_page": null,
+      "section": "Introduction",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f52",
+      "era": "today",
+      "topic": "equality-law",
+      "date": "2015-08-18",
+      "claim": "Article 29 of the Constitution and Law No. 264-V of 18 August 2015 grant women and men equal rights and opportunities.",
+      "source_id": "tm-diplomat-2022",
+      "passage": "Article 29 of Turkmenistan's constitution and Law No.264-V of August 18, 2015, grant equal civil rights and opportunities for men and women.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "24"
+    },
+    {
+      "id": "tm-f53",
+      "era": "today",
+      "topic": "equality-law",
+      "date": "2024",
+      "claim": "The CEDAW Committee found in 2024 that the 2015 equal rights act does not cover direct and indirect discrimination.",
+      "source_id": "tm-cedaw-co-2024",
+      "passage": "The State Guarantees of Equal Rights and Equal Opportunities for Women and Men Act (2015) does not cover direct and indirect discrimination",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": "Legal framework for the prohibition of discrimination against women",
+      "paragraph": "13(a)"
+    },
+    {
+      "id": "tm-f54",
+      "era": "today",
+      "topic": "cedaw",
+      "date": "1997",
+      "claim": "Turkmenistan became party to CEDAW in 1997 and, according to The Diplomat, signed its Optional Protocol in 2009.",
+      "source_id": "tm-diplomat-2022",
+      "passage": "Later in 1997, Turkmenistan ratified the Convention on the Elimination of All Forms of Discrimination Against Women (CEDAW) and signed its Optional Protocol in 2009.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "24"
+    },
+    {
+      "id": "tm-f55",
+      "era": "today",
+      "topic": "gender-policy",
+      "date": "2020-12",
+      "claim": "In December 2020 the government adopted a National Action Plan for Gender Equality for 2021-2025.",
+      "source_id": "tm-diplomat-2022",
+      "passage": "In December 2020, the Turkmen government adopted the 2021-2025 National Action Plan for Gender Equality, which established national goals, objectives, and priorities",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "25"
+    },
+    {
+      "id": "tm-f56",
+      "era": "today",
+      "topic": "cedaw",
+      "date": "2024-02-02",
+      "claim": "The CEDAW Committee reviewed Turkmenistan's sixth periodic report on 2 February 2024.",
+      "source_id": "tm-cedaw-co-2024",
+      "passage": "The Committee considered the sixth periodic report of Turkmenistan (CEDAW/C/TKM/6) at its 2037th and 2038th meetings (CEDAW/C/SR.2037 and CEDAW/C/SR.2038), held on 2 February 2024.",
+      "pdf_page": 1,
+      "printed_page": null,
+      "section": "Introduction",
+      "paragraph": "1"
+    },
+    {
+      "id": "tm-f57",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2012",
+      "claim": "In 2012 the CEDAW Committee noted there was no specific law on violence against women, including domestic and sexual violence, and no data on it.",
+      "source_id": "tm-cedaw-co-2012",
+      "passage": "The Committee expresses its deep concern at the absence of specific legislation to deal with violence against women, in particular domestic and sexual violence, as well as at the lack of information and statistical data on its nature, extent and causes.",
+      "pdf_page": 5,
+      "printed_page": null,
+      "section": "Violence against women",
+      "paragraph": "22"
+    },
+    {
+      "id": "tm-f58",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2018",
+      "claim": "In 2018 there was still no law specifically making domestic violence a crime; such cases were prosecuted under general assault articles.",
+      "source_id": "tm-amnesty-2018",
+      "passage": "As stated by the government in its periodic report, there is currently no legislation that specifically prosecutes domestic violence in Turkmenistan.",
+      "pdf_page": 1,
+      "printed_page": null,
+      "section": "Gender-based violence",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f59",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2026",
+      "claim": "As of HRW's 2026 report, Turkmenistan still had no domestic violence law and did not treat it as a standalone crime.",
+      "source_id": "tm-hrw-wr2026",
+      "passage": "Turkmenistan has no law on domestic violence, does not criminalize it as a standalone offense, and lacks adequate protections for survivors.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Women’s and Girls’ Rights",
+      "paragraph": "2"
+    },
+    {
+      "id": "tm-f60",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2020",
+      "claim": "The first national survey on violence against women, 'Health and Status of a Woman in the Family', was carried out in 2020 under the first National Action Plan on Gender Equality.",
+      "source_id": "tm-unfpa-survey-2022",
+      "passage": "The sample survey \"Health and Status of a Woman in the Family in Turkmenistan\" was conducted in 2020 as part of the implementation of objectives of the first National Action Plan on Gender Equality in Turkmenistan for 2015-2020.",
+      "pdf_page": 1,
+      "printed_page": null,
+      "section": "Health and Status of a Woman in the Family in Turkmenistan (report summary)",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f61",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2020",
+      "claim": "12 percent of women surveyed had experienced physical and/or sexual violence by a husband or partner at least once.",
+      "source_id": "tm-unfpa-survey-2022",
+      "passage": "In Turkmenistan, 12% of women have experienced physical and/or sexual abuse by a husband/partner at least once in their lives.",
+      "pdf_page": 1,
+      "printed_page": null,
+      "section": "Prevalence of different forms of violence",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f62",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2020",
+      "claim": "Among women abused by a partner, 64 percent reported severe physical abuse and one in five (21.6 percent) was abused while pregnant.",
+      "source_id": "tm-unfpa-survey-2022",
+      "passage": "The majority of women (64%) who experienced physical abuse by their husband/partner reported severe forms of physical abuse. Among women who experienced husband/partner violence, one in five (21.6%) experienced violence during pregnancy.",
+      "pdf_page": 3,
+      "printed_page": null,
+      "section": "Impact of violence on women's health and children's well-being",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f63",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2020",
+      "claim": "Few women sought outside help: those who did turned mainly to police (9.8 percent), then courts (5.9), medical institutions (3.8) and local elders (3.2).",
+      "source_id": "tm-unfpa-survey-2022",
+      "passage": "They mainly turned to the police (9.8%), less often to the courts (5.9%), medical institutions (3.8%), and local elders (3.2%).",
+      "pdf_page": 3,
+      "printed_page": null,
+      "section": "Coping strategies for husband/partner violence",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f64",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2022",
+      "claim": "The CEDAW Committee dated the national survey on women's health and status in the family to 2022.",
+      "source_id": "tm-cedaw-co-2024",
+      "passage": "The Committee notes the conduct in 2022 of the National Survey on Health and Status of a Woman in the Family, the resulting recommendations and the road map to address them",
+      "pdf_page": 7,
+      "printed_page": null,
+      "section": "Gender-based violence against women",
+      "paragraph": "27"
+    },
+    {
+      "id": "tm-f65",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2022",
+      "claim": "RFE/RL reported the UNFPA-supported survey as covering 3,500 households, with 16 percent reporting some partner abuse and 12 percent physical or sexual violence.",
+      "source_id": "tm-rferl-womensday-2023",
+      "passage": "The survey supported by the United Nations Population Fund (UNFPA) found that 16 percent of the population, based on a survey of 3,500 households, had experienced some form of abuse by an intimate partner, with 12 percent attesting to physical or sexual violence.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "30"
+    },
+    {
+      "id": "tm-f66",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2023",
+      "claim": "Aynabat Yaylymova, founder of the Saglyk health website, called some survey numbers questionable and said mother-in-law abuse of daughters-in-law was not covered.",
+      "source_id": "tm-rferl-womensday-2023",
+      "passage": "Yet Aynabat Yaylymova, the founder of the Saglyk website dedicated to improving public health literacy in Turkmenistan, said some of the numbers in the survey were \"questionable,\" while common forms of abuse -- such as mother-in-law to daughter-in-law abuse -- were not covered by the survey.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "31"
+    },
+    {
+      "id": "tm-f67",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2019",
+      "claim": "A UN-led 2019 survey found 58.4 percent of women aged 15-49 said husbands could be justified in hitting wives; Eurasianet cautions such answers may be skewed.",
+      "source_id": "tm-eurasianet-2022",
+      "passage": "A United Nations-led survey from 2019 found, for example, that 58.4 percent of queried women between the ages of 15 and 49 said they believed husbands were justified in hitting their wives for reasons including refusing sex, burning dinner or going out without telling their husband.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Misogyny as government policy, neighborly outreach, and Russia tries hard to make Turkmenistan feel appreciated. Our weekly briefing.",
+      "paragraph": "7"
+    },
+    {
+      "id": "tm-f68",
+      "era": "today",
+      "topic": "marriage-age",
+      "date": "2012",
+      "claim": "A new Family Code raised the marriage age to 18, but polygamy persisted despite being banned.",
+      "source_id": "tm-cedaw-co-2012",
+      "passage": "While welcoming the adoption of the new Family Code, that raised the marriage age to 18 years, and the State party's efforts to enforce the prohibition of polygamy, the Committee is concerned about the persistence of polygamy",
+      "pdf_page": 9,
+      "printed_page": null,
+      "section": "Marriage and family relations",
+      "paragraph": "38"
+    },
+    {
+      "id": "tm-f69",
+      "era": "today",
+      "topic": "marriage-age",
+      "date": "2018",
+      "claim": "In 2018 the CEDAW Committee reported child and forced marriage despite the ban on marriage under 18, and continued dowry payments.",
+      "source_id": "tm-cedaw-co-2018",
+      "passage": "The prevalence of child and/or forced marriage, despite the prohibition of marriage under the age of 18 years, and the continued practice of dowry payments",
+      "pdf_page": 5,
+      "printed_page": null,
+      "section": "Stereotypes and harmful practices",
+      "paragraph": "20(a)"
+    },
+    {
+      "id": "tm-f70",
+      "era": "today",
+      "topic": "polygamy",
+      "date": "2018",
+      "claim": "The ban on polygamy was weakly enforced and there was no data on how common it was.",
+      "source_id": "tm-cedaw-co-2018",
+      "passage": "The limited measures to enforce the prohibition of polygamy and the lack of data on its prevalence in the State party",
+      "pdf_page": 15,
+      "printed_page": null,
+      "section": "Marriage and family relations",
+      "paragraph": "50(a)"
+    },
+    {
+      "id": "tm-f71",
+      "era": "today",
+      "topic": "travel",
+      "date": "2018",
+      "claim": "Women who wanted to marry foreigners faced administrative barriers, intimidation and travel bans.",
+      "source_id": "tm-cedaw-co-2018",
+      "passage": "Reports of administrative barriers, discrimination and intimidation, including through travel bans, faced by women who wish to marry foreign spouses",
+      "pdf_page": 15,
+      "printed_page": null,
+      "section": "Marriage and family relations",
+      "paragraph": "50(c)"
+    },
+    {
+      "id": "tm-f72",
+      "era": "today",
+      "topic": "virginity-testing",
+      "date": "2018",
+      "claim": "The CEDAW Committee reported forced gynaecological examinations of women and girls by police and special services to check virginity.",
+      "source_id": "tm-cedaw-co-2018",
+      "passage": "Women and girls undergoing forced gynaecological examinations by police and special service officers to determine their virginity, the conduct of which perpetuates stereotypes of men's entitlement or power over women",
+      "pdf_page": 6,
+      "printed_page": null,
+      "section": "Stereotypes and harmful practices",
+      "paragraph": "20(c)"
+    },
+    {
+      "id": "tm-f73",
+      "era": "today",
+      "topic": "virginity-testing",
+      "date": "2024",
+      "claim": "HRW reported a minimum age of 35 to get a driving licence and compulsory gynaecological exams for schoolgirls in Mary and Balkan regions.",
+      "source_id": "tm-hrw-wr2025",
+      "passage": "This includes arbitrary requirements, such as a minimum age of 35 to obtain drivers' licenses, and, in Mary and Balkan regions, mandatory gynecological examinations for secondary school girls to verify their \"moral purity.\"",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Women’s and Girls’ Rights",
+      "paragraph": "1"
+    },
+    {
+      "id": "tm-f74",
+      "era": "today",
+      "topic": "abortion",
+      "date": "2015",
+      "claim": "A 2015 law cut the time limit for abortion on request from 12 weeks to five weeks; it was only made public in April 2022.",
+      "source_id": "tm-eurasianet-2022",
+      "passage": "As Open Democracy reported earlier in the month, a 2015 law lowering access to abortion from 12 weeks of pregnancy to five weeks was made public only in April.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Misogyny as government policy, neighborly outreach, and Russia tries hard to make Turkmenistan feel appreciated. Our weekly briefing.",
+      "paragraph": "6"
+    },
+    {
+      "id": "tm-f75",
+      "era": "today",
+      "topic": "abortion",
+      "date": "2024",
+      "claim": "Abortion on request is limited to five weeks of pregnancy and abortions outside the legal grounds can bring up to two years in prison.",
+      "source_id": "tm-cedaw-co-2024",
+      "passage": "The limitation of abortion services upon request to five weeks of gestation, and the fact that abortion services obtained beyond the specified grounds are criminalized under the Criminal Code, carrying a maximum penalty of 2 years",
+      "pdf_page": 14,
+      "printed_page": null,
+      "section": "Health",
+      "paragraph": "45(a)"
+    },
+    {
+      "id": "tm-f76",
+      "era": "today",
+      "topic": "health",
+      "date": "2024",
+      "claim": "Only 47 percent of women of reproductive age use modern contraception, and access to reproductive health services is limited, especially in rural areas.",
+      "source_id": "tm-cedaw-co-2024",
+      "passage": "That only 47 per cent of women of fertile age are using modern contraceptives and that the access of women and adolescent girls to adequate sexual and reproductive health services and information, including family planning, is limited, in particular in rural areas",
+      "pdf_page": 14,
+      "printed_page": null,
+      "section": "Health",
+      "paragraph": "45(b)"
+    },
+    {
+      "id": "tm-f77",
+      "era": "today",
+      "topic": "parliament",
+      "date": "2012",
+      "claim": "In 2012 women held 17 percent of seats in parliament.",
+      "source_id": "tm-cedaw-co-2012",
+      "passage": "the Committee is concerned at the underrepresentation of women at all levels of political and public life, in particular in Parliament (17 per cent), Regional People's Councils (16.67 per cent)",
+      "pdf_page": 7,
+      "printed_page": null,
+      "section": "Participation in political and public life",
+      "paragraph": "26"
+    },
+    {
+      "id": "tm-f78",
+      "era": "today",
+      "topic": "parliament",
+      "date": "2024",
+      "claim": "In early 2024 women held 24.8 percent of seats in the Mejlis and 27 percent in the Halk Maslahaty.",
+      "source_id": "tm-cedaw-co-2024",
+      "passage": "It notes with concern, however, that women represent only 24.8 per cent of the deputies in the Mejlis (lower chamber) and 27 per cent of the deputies in the Halk Maslahaty (upper chamber) of parliament.",
+      "pdf_page": 9,
+      "printed_page": null,
+      "section": "Equal participation in political and public life",
+      "paragraph": "33"
+    },
+    {
+      "id": "tm-f79",
+      "era": "today",
+      "topic": "parliament",
+      "date": "2024",
+      "claim": "There was only one woman in the Cabinet of Ministers in 2024.",
+      "source_id": "tm-cedaw-co-2024",
+      "passage": "It also notes that there is only one woman in the Cabinet of Ministers, who is the Deputy Chair responsible for culture and the media",
+      "pdf_page": 9,
+      "printed_page": null,
+      "section": "Equal participation in political and public life",
+      "paragraph": "33"
+    },
+    {
+      "id": "tm-f80",
+      "era": "today",
+      "topic": "parliament",
+      "date": "2023",
+      "claim": "The CEDAW Committee welcomed the appointment of a woman as Speaker of the newly elected parliament.",
+      "source_id": "tm-cedaw-co-2024",
+      "passage": "The Committee welcomes the appointment of a woman as Speaker of the newly elected parliament.",
+      "pdf_page": 9,
+      "printed_page": null,
+      "section": "Equal participation in political and public life",
+      "paragraph": "33"
+    },
+    {
+      "id": "tm-f81",
+      "era": "today",
+      "topic": "parliament",
+      "date": "2023-04-06",
+      "claim": "Dunyagozel Gulmanova, born in 1989, has chaired the Mejlis since 6 April 2023, according to the IPU.",
+      "source_id": "tm-ipu-mejlis",
+      "passage": "Dunyagozel Akmuhammedovna Gulmanova (Female) Date of birth: 14 Jan 1989 - Term Start (and end) of the term of the Speaker View field in the data dictionary 06 Apr 2023",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Speaker",
+      "paragraph": "6"
+    },
+    {
+      "id": "tm-f82",
+      "era": "today",
+      "topic": "parliament",
+      "date": "2026",
+      "claim": "IPU data list 31 women among 122 sitting members of the Mejlis, or 25.4 percent.",
+      "source_id": "tm-ipu-mejlis",
+      "passage": "Women The number of female parliamentarians who currently hold seats in parliament. View field in the data dictionary 31 - Percentage of women Calculated by dividing the current number of women by the current number of members. View field in the data dictionary 25.4%",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Members",
+      "paragraph": "20"
+    },
+    {
+      "id": "tm-f83",
+      "era": "today",
+      "topic": "parliament",
+      "date": "2026",
+      "claim": "Turkmenistan has no electoral quota for women in parliament.",
+      "source_id": "tm-ipu-mejlis",
+      "passage": "Electoral quota for women Quotas to promote gender-balanced representation in parliament View field in the data dictionary No",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Reserved seats and quotas",
+      "paragraph": "6"
+    },
+    {
+      "id": "tm-f84",
+      "era": "today",
+      "topic": "restrictions",
+      "date": "2018",
+      "claim": "The government has consistently told the CEDAW Committee that no law or policy imposes a dress code on women or restricts their travel.",
+      "source_id": "tm-cedaw-co-2018",
+      "passage": "The Committee takes note of the consistent position of the State party that there are no laws or policies imposing a dress code on women or restricting their right to travel.",
+      "pdf_page": 5,
+      "printed_page": null,
+      "section": "Stereotypes and harmful practices",
+      "paragraph": "20"
+    },
+    {
+      "id": "tm-f85",
+      "era": "today",
+      "topic": "travel",
+      "date": "2018",
+      "claim": "Female students were reportedly barred from using taxis and from travelling abroad to study or work.",
+      "source_id": "tm-cedaw-co-2018",
+      "passage": "Travel restrictions on women, which prohibit female students from using taxis and from travelling outside the country to study or work",
+      "pdf_page": 6,
+      "printed_page": null,
+      "section": "Stereotypes and harmful practices",
+      "paragraph": "20(d)"
+    },
+    {
+      "id": "tm-f86",
+      "era": "today",
+      "topic": "travel",
+      "date": "2017-01",
+      "claim": "In January 2017 female students were told they could travel around the country only by air and could not take taxis.",
+      "source_id": "tm-amnesty-2018",
+      "passage": "In January 2017 female students throughout the country were informed that they were only permitted to travel around the country by air and that they were forbidden to take taxis to \"avoid indecent behaviour\".",
+      "pdf_page": 3,
+      "printed_page": null,
+      "section": "Harmful stereotyping",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f87",
+      "era": "today",
+      "topic": "dress",
+      "date": "2018-03",
+      "claim": "In March 2018 women public-sector workers in Ashgabat were told not to dye their hair, wear nail varnish or use eyelash and nail extensions.",
+      "source_id": "tm-amnesty-2018",
+      "passage": "In March 2018, women working in the public sector in Ashgabat were instructed not to dye their hair, wear nail varnish, or use eyelash and nail extensions.",
+      "pdf_page": 2,
+      "printed_page": null,
+      "section": "Harmful stereotyping",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f88",
+      "era": "today",
+      "topic": "driving",
+      "date": "2017-12",
+      "claim": "From December 2017, with no official policy, traffic police stopped women drivers and impounded their cars.",
+      "source_id": "tm-amnesty-2018",
+      "passage": "Starting in December 2017, despite the absence of any official policy on the matter, women drivers were stopped by traffic police, and given a warning while their cars were impounded.",
+      "pdf_page": 3,
+      "printed_page": null,
+      "section": "Harmful stereotyping",
+      "paragraph": null
+    },
+    {
+      "id": "tm-f89",
+      "era": "today",
+      "topic": "driving",
+      "date": "2018",
+      "claim": "Turkmen.news dates the targeting of women drivers by traffic police to the end of 2018.",
+      "source_id": "tm-turkmennews-driving-2020",
+      "passage": "It emerged at the end of 2018 that the traffic police were targeting women in large numbers.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Housing, Court Rulings - Main Targets of Public Complaint, Turkmen Ombudswoman’s Report Shows",
+      "paragraph": "6"
+    },
+    {
+      "id": "tm-f90",
+      "era": "today",
+      "topic": "driving",
+      "date": "2019",
+      "claim": "RFE/RL dates the campaign against women drivers to early 2019.",
+      "source_id": "tm-rferl-curbs-removed-2020",
+      "passage": "Women in Turkmenistan have been fighting against the campaign ever since it began in early 2019.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "6"
+    },
+    {
+      "id": "tm-f91",
+      "era": "today",
+      "topic": "driving",
+      "date": "2020-09-19",
+      "claim": "On 19 September 2020 about 15 women came to Ashgabat's traffic police to demand their licence renewals.",
+      "source_id": "tm-turkmennews-driving-2020",
+      "passage": "The next day, September 19, around 15 women arrived to submit their applications to renew their licenses.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Housing, Court Rulings - Main Targets of Public Complaint, Turkmen Ombudswoman’s Report Shows",
+      "paragraph": "5"
+    },
+    {
+      "id": "tm-f92",
+      "era": "today",
+      "topic": "driving",
+      "date": "2020",
+      "claim": "Women who sued the traffic police over refused licence renewals lost every case.",
+      "source_id": "tm-turkmennews-driving-2020",
+      "passage": "According to turkmen.news information, several women have taken the State Traffic Police to court, asking for the refusal to renew their driving licenses to be declared illegal. However, every time the court has taken the side of the traffic police.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Housing, Court Rulings - Main Targets of Public Complaint, Turkmen Ombudswoman’s Report Shows",
+      "paragraph": "8"
+    },
+    {
+      "id": "tm-f93",
+      "era": "today",
+      "topic": "driving",
+      "date": "2020-10",
+      "claim": "In October 2020 around 100 women rallied in Lebap region demanding their driving licences be renewed.",
+      "source_id": "tm-rferl-curbs-removed-2020",
+      "passage": "In October, around 100 women staged a rally, an extraordinary event in the tightly controlled Central Asian nation, in the northeastern region of Lebap, demanding that their driver's licenses be renewed.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "8"
+    },
+    {
+      "id": "tm-f94",
+      "era": "today",
+      "topic": "driving",
+      "date": "2020-12-01",
+      "claim": "From 1 December 2020, without announcement, Ashgabat traffic police began accepting women's licence applications again.",
+      "source_id": "tm-rferl-curbs-removed-2020",
+      "passage": "RFE/RL correspondents reported from the Turkmen capital that, without any official announcement, the change was implemented as of December 1, ending a campaign that had started with arbitrary stops",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "2"
+    },
+    {
+      "id": "tm-f95",
+      "era": "today",
+      "topic": "driving",
+      "date": null,
+      "claim": "Women are largely kept from driving although no formal ban has ever been published.",
+      "source_id": "tm-rferl-beauty-ban-2022",
+      "passage": "In Turkmenistan, women -- with few exceptions -- are largely prohibited from driving, although the government has never publicly issued any formal ban on women being behind the wheel.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "12"
+    },
+    {
+      "id": "tm-f96",
+      "era": "today",
+      "topic": "driving",
+      "date": "2025",
+      "claim": "AFP reported in 2025 that no law bars women under 30 from getting a licence, but an informal ban is universally followed.",
+      "source_id": "tm-afp-driving-2025",
+      "passage": "There is no legislation specifically outlawing women under 30 from obtaining a driving license. But it is one of many informal prohibitions that is universally followed, so women that do drive must do so without this precious permit, which is indeed against the law.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "7"
+    },
+    {
+      "id": "tm-f97",
+      "era": "today",
+      "topic": "dress",
+      "date": "2022-04",
+      "claim": "From April 2022 women were barred, without any announcement, from tight clothes, hair dye, false nails and eyelashes.",
+      "source_id": "tm-rferl-beauty-ban-2022",
+      "passage": "In Turkmenistan, women are no longer allowed to wear \"tight-fitting\" clothes, dye their hair, or use beauty accessories such as false nails or eyelashes.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "1"
+    },
+    {
+      "id": "tm-f98",
+      "era": "today",
+      "topic": "travel",
+      "date": "2022-04",
+      "claim": "Traffic police banned male drivers from giving rides to unrelated women and women from the front seat.",
+      "source_id": "tm-rferl-beauty-ban-2022",
+      "passage": "In a new, Taliban-style ban, traffic police in Turkmenistan also now prohibit male drivers of private vehicles from picking up women unless they are related. Females are also banned from sitting in the front seat next to the driver.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "2"
+    },
+    {
+      "id": "tm-f99",
+      "era": "today",
+      "topic": "dress",
+      "date": "2022",
+      "claim": "Women public-sector workers were made to sign pledges not to wear tight clothes, dye hair or use Botox and false nails or eyelashes.",
+      "source_id": "tm-rferl-beauty-ban-2022",
+      "passage": "The women were told to sign a written pledge that they will not wear tight clothes, dye their hair, microblade their eyebrows, or use Botox and false nails and eyelashes, among other numerous restrictions.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "26"
+    },
+    {
+      "id": "tm-f100",
+      "era": "today",
+      "topic": "dress",
+      "date": "2022",
+      "claim": "At least 20 female flight attendants were reportedly dismissed over alleged Botox and lip enhancement.",
+      "source_id": "tm-rferl-beauty-ban-2022",
+      "passage": "According to several sources in Ashgabat, at least 20 female flight attendants were dismissed in recent weeks over their alleged use of Botox and lip enhancement.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "30"
+    },
+    {
+      "id": "tm-f101",
+      "era": "today",
+      "topic": "dress",
+      "date": "2022-04-12",
+      "claim": "On 12 April 2022 Radio Azatlyk reported police in Bayramali (Mary region) cracking down on beauty salons.",
+      "source_id": "tm-diplomat-2022",
+      "passage": "On April 12, 2022, RFE/RL's Turkmen Service, Radio Azatlyk, reported that law enforcement officers in Bayramali, a city in the Mary region, started to crack down on salons.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "9"
+    },
+    {
+      "id": "tm-f102",
+      "era": "today",
+      "topic": "restrictions",
+      "date": "2022",
+      "claim": "Police in some cities detained couples holding hands and lectured them on 'the woman's place in the family'.",
+      "source_id": "tm-rferl-salons-2022",
+      "passage": "In some cities, police have rounded up couples holding hands in public. Several people who were briefly detained for such a public display of affection told RFE/RL that they were released after being given a lecture on Turkmen traditional values and the woman's place in the family and society.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "18"
+    },
+    {
+      "id": "tm-f103",
+      "era": "today",
+      "topic": "travel",
+      "date": "2022-11",
+      "claim": "In November 2022 women were kept off a flight to Dubai because of cosmetic procedures.",
+      "source_id": "tm-rferl-flight-2022",
+      "passage": "Several women in Turkmenistan say they were not allowed to board a plane to Dubai because they had cosmetic procedures such as Botoxed lips, fake eyelashes, and nails.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "1"
+    },
+    {
+      "id": "tm-f104",
+      "era": "today",
+      "topic": "restrictions",
+      "date": "2023",
+      "claim": "Some 2022 rules were relaxed in 2023 after foreign media coverage and rare open opposition from women.",
+      "source_id": "tm-rferl-womensday-2023",
+      "passage": "Some of these policies have been relaxed amid foreign media coverage and previously rare instances of opposition from women themselves, according to RFE/RL correspondents in Turkmenistan.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "18"
+    },
+    {
+      "id": "tm-f105",
+      "era": "today",
+      "topic": "dress",
+      "date": "2023",
+      "claim": "At least 11 underground beauty practitioners in Balkan were jailed within a year after clients suffered infections and allergic reactions.",
+      "source_id": "tm-rferl-womensday-2023",
+      "passage": "An RFE/RL correspondent in Balkan Province reported this month that at least 11 practitioners had been sentenced to jail in the last year for providing botox and lip-filler services after clients allegedly suffered infections and allergic reactions.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "21"
+    },
+    {
+      "id": "tm-f106",
+      "era": "today",
+      "topic": "motherhood",
+      "date": "2023",
+      "claim": "250 winners of a state award for mothers of eight or more children had to sign pledges not to sell the gold chains that come with it.",
+      "source_id": "tm-rferl-womensday-2023",
+      "passage": "RFE/RL's Turkmen Service last month reported that 250 recipients of an annual state award for women with eight or more children had been made to sign declarations affirming that they would not seek to sell the gold chains and expensive gifts that accompany the honor.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "37"
+    },
+    {
+      "id": "tm-f107",
+      "era": "today",
+      "topic": "dress",
+      "date": "2025-03",
+      "claim": "In March 2025 unmarried women working in Ashgabat were told to wear yellow headscarves and married women yellow dresses, or risk dismissal.",
+      "source_id": "tm-rferl-dresscode-2025",
+      "passage": "The directive for young women came in early March, along with a requirement for married women to attend work in yellow dresses. Those who fail to comply with the latest color condition have been warned they can be fired.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "2"
+    },
+    {
+      "id": "tm-f108",
+      "era": "today",
+      "topic": "restrictions",
+      "date": "2024",
+      "claim": "The CEDAW Committee in 2024 cited reports of pressure on women over dress and appearance and limits on travelling alone and driving.",
+      "source_id": "tm-cedaw-co-2024",
+      "passage": "Reports of pressure faced by women and girls to conform to gender stereotypes relating to dress and appearance, and restrictions on their freedom to travel alone and to drive a car",
+      "pdf_page": 6,
+      "printed_page": null,
+      "section": "Stereotypes",
+      "paragraph": "25(a)"
+    },
+    {
+      "id": "tm-f109",
+      "era": "today",
+      "topic": "activism",
+      "date": "2024",
+      "claim": "Women human rights defenders and their families have faced harassment, detention, travel bans and other reprisals.",
+      "source_id": "tm-cedaw-co-2024",
+      "passage": "Reports that women human rights defenders and their families have been subjected to harassment, intimidation, violence, unlawful detention, travel bans and other reprisals for their legitimate work to promote and advocate women's human rights",
+      "pdf_page": 10,
+      "printed_page": null,
+      "section": "Women human rights defenders and civil society",
+      "paragraph": "35(c)"
+    },
+    {
+      "id": "tm-f110",
+      "era": "today",
+      "topic": "activism",
+      "date": "2025-06",
+      "claim": "In June 2025 the exile-based Turkmenistan Helsinki Foundation raised concerns about online harassment and hate speech against women.",
+      "source_id": "tm-hrw-wr2026",
+      "passage": "In June, the Turkmenistan Helsinki Foundation for Human Rights, an exile-based human rights organization, raised concerns over online harassment and hate speech targeting women.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Women’s and Girls’ Rights",
+      "paragraph": "3"
+    },
+    {
+      "id": "tm-f111",
+      "era": "today",
+      "topic": "activism",
+      "date": "2022-05-02",
+      "claim": "Exiled activist Dursoltan Tagaeva, living in Turkey, said Turkmen women were extremely unhappy with the 2022 restrictions.",
+      "source_id": "tm-rferl-beauty-ban-2022",
+      "passage": "\"Turkmen women are extremely unhappy with these restrictions,\" said Dursoltan Tagaeva, a prominent Turkmen activist who lives in self-exile in Turkey.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "article body",
+      "paragraph": "38"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1923-01",
+      "event": "Turkestan republic decree bans bridewealth",
+      "fact_ids": [
+        "tm-f18"
+      ]
+    },
+    {
+      "date": "1926-08",
+      "event": "Farap delegates refuse to accept a ban on bridewealth",
+      "fact_ids": [
+        "tm-f19"
+      ]
+    },
+    {
+      "date": "1926-10",
+      "event": "Turkmen law bans polygamy, sets marriage age 16 for girls; divorce restricted",
+      "fact_ids": [
+        "tm-f20",
+        "tm-f27"
+      ]
+    },
+    {
+      "date": "1927",
+      "event": "Turkmen Zhenotdel told to launch a hujum, but no unveiling campaign follows",
+      "fact_ids": [
+        "tm-f16",
+        "tm-f15"
+      ]
+    },
+    {
+      "date": "1928",
+      "event": "Bridewealth and bride exchange become crimes punishable by up to three years",
+      "fact_ids": [
+        "tm-f22"
+      ]
+    },
+    {
+      "date": "1989",
+      "event": "Women are 41.7 percent of the workforce",
+      "fact_ids": [
+        "tm-f33"
+      ]
+    },
+    {
+      "date": "1996-06-18",
+      "event": "Order of Gurbansoltan-eje created to reward women",
+      "fact_ids": [
+        "tm-f38"
+      ]
+    },
+    {
+      "date": "1997",
+      "event": "Turkmenistan becomes party to CEDAW",
+      "fact_ids": [
+        "tm-f54"
+      ]
+    },
+    {
+      "date": "2003-10",
+      "event": "Law criminalizes unregistered public activity, crippling NGOs",
+      "fact_ids": [
+        "tm-f48"
+      ]
+    },
+    {
+      "date": "2015-08-18",
+      "event": "Law on state guarantees of equal rights for women and men adopted",
+      "fact_ids": [
+        "tm-f52"
+      ]
+    },
+    {
+      "date": "2017-12",
+      "event": "Traffic police begin stopping women drivers without any official policy",
+      "fact_ids": [
+        "tm-f88"
+      ]
+    },
+    {
+      "date": "2020",
+      "event": "First national survey on violence against women carried out",
+      "fact_ids": [
+        "tm-f60",
+        "tm-f61"
+      ]
+    },
+    {
+      "date": "2020-10",
+      "event": "About 100 women rally in Lebap for their driving licences",
+      "fact_ids": [
+        "tm-f93"
+      ]
+    },
+    {
+      "date": "2022-04",
+      "event": "Unannounced bans on women's beauty procedures, tight clothes and front seats",
+      "fact_ids": [
+        "tm-f97",
+        "tm-f98"
+      ]
+    },
+    {
+      "date": "2023-04-06",
+      "event": "Dunyagozel Gulmanova becomes chair of the Mejlis",
+      "fact_ids": [
+        "tm-f81"
+      ]
+    },
+    {
+      "date": "2024-02-02",
+      "event": "CEDAW Committee reviews Turkmenistan's sixth report",
+      "fact_ids": [
+        "tm-f56",
+        "tm-f108"
+      ]
+    },
+    {
+      "date": "2025-03",
+      "event": "Yellow headscarves and dresses ordered for women state employees in Ashgabat",
+      "fact_ids": [
+        "tm-f107"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Dunyagozel Gulmanova",
+      "dates": "born 1989",
+      "summary": "Chair (speaker) of the Mejlis, Turkmenistan's parliament, since 6 April 2023, according to the Inter-Parliamentary Union. The UN CEDAW Committee welcomed the appointment of a woman as speaker, while noting that women still held only about a quarter of seats.",
+      "fact_ids": [
+        "tm-f81",
+        "tm-f80",
+        "tm-f78"
+      ]
+    },
+    {
+      "name": "Tatiana Shikhmuradova",
+      "dates": null,
+      "summary": "Wife of former official Boris Shikhmuradov, who was sentenced in a closed trial in December 2002 and then disappeared. In 2014 the UN Human Rights Committee found that the anguish of not knowing her husband's fate amounted to torture and ill-treatment of her.",
+      "fact_ids": [
+        "tm-f50",
+        "tm-f49"
+      ]
+    },
+    {
+      "name": "Aynabat Yaylymova",
+      "dates": null,
+      "summary": "Turkmen-born founder of the Saglyk public-health website, living in the United States. She questioned some figures in the 2020 national survey on violence against women and criticized the lack of public follow-up.",
+      "fact_ids": [
+        "tm-f66"
+      ]
+    },
+    {
+      "name": "Dursoltan Tagaeva",
+      "dates": null,
+      "summary": "A prominent Turkmen activist living in self-exile in Turkey. In May 2022 she told RFE/RL that Turkmen women were extremely unhappy with the new informal restrictions.",
+      "fact_ids": [
+        "tm-f111"
+      ]
+    }
+  ],
+  "then_and_now": [
+    {
+      "theme": "Marriage age and child marriage",
+      "then_fact_ids": [
+        "tm-f20"
+      ],
+      "now_fact_ids": [
+        "tm-f68",
+        "tm-f69"
+      ],
+      "note": "The 1926 Turkmen law set 16 as the minimum age for girls; a later Family Code raised it to 18, but the CEDAW Committee still reported child and forced marriage in 2018."
+    },
+    {
+      "theme": "Bride price (galing / kalym)",
+      "then_fact_ids": [
+        "tm-f11",
+        "tm-f22",
+        "tm-f30"
+      ],
+      "now_fact_ids": [
+        "tm-f36",
+        "tm-f69"
+      ],
+      "note": "Made a crime in 1928, bridewealth survived underground through the Soviet era and was openly practiced in the 1990s; CEDAW noted continued 'dowry payments' in 2018."
+    },
+    {
+      "theme": "Polygamy",
+      "then_fact_ids": [
+        "tm-f11",
+        "tm-f20"
+      ],
+      "now_fact_ids": [
+        "tm-f68",
+        "tm-f70"
+      ],
+      "note": "Banned in 1926, yet UN reviews in 2012 and 2018 found it persisting with little enforcement or data."
+    },
+    {
+      "theme": "Women in parliament",
+      "then_fact_ids": [
+        "tm-f46",
+        "tm-f77"
+      ],
+      "now_fact_ids": [
+        "tm-f78",
+        "tm-f82",
+        "tm-f83"
+      ],
+      "note": "From eight women MPs in 2004 and 17 percent in 2012 to about a quarter of the Mejlis today, still without any quota."
+    },
+    {
+      "theme": "Control of women's dress and appearance",
+      "then_fact_ids": [
+        "tm-f01",
+        "tm-f17"
+      ],
+      "now_fact_ids": [
+        "tm-f97",
+        "tm-f107",
+        "tm-f84"
+      ],
+      "note": "Turkmen women never wore the veil and the 1920s unveiling campaign had no Turkmen target; today's controls come through unwritten state orders on dress, cosmetics and colours."
+    },
+    {
+      "theme": "Education",
+      "then_fact_ids": [
+        "tm-f31",
+        "tm-f34"
+      ],
+      "now_fact_ids": [
+        "tm-f41",
+        "tm-f45"
+      ],
+      "note": "Late-Soviet literacy was nearly universal and women were half of trained specialists; after independence schooling was cut and families favoured sons."
+    }
+  ],
+  "data_points": [
+    {
+      "indicator": "Women's share of the total workforce",
+      "year": 1970,
+      "value": 39.5,
+      "unit": "percent",
+      "fact_id": "tm-f33"
+    },
+    {
+      "indicator": "Women's share of the total workforce",
+      "year": 1989,
+      "value": 41.7,
+      "unit": "percent",
+      "fact_id": "tm-f33"
+    },
+    {
+      "indicator": "Women's share of specialists with middle or higher special education",
+      "year": 1970,
+      "value": 44.0,
+      "unit": "percent",
+      "fact_id": "tm-f34"
+    },
+    {
+      "indicator": "Women's share of specialists with middle or higher special education",
+      "year": 1989,
+      "value": 49.4,
+      "unit": "percent",
+      "fact_id": "tm-f34"
+    },
+    {
+      "indicator": "Customary-crime court cases heard (first seven months)",
+      "year": 1929,
+      "value": 1127,
+      "unit": "cases",
+      "fact_id": "tm-f24"
+    },
+    {
+      "indicator": "Customary-crime court cases heard (first half)",
+      "year": 1928,
+      "value": 162,
+      "unit": "cases",
+      "fact_id": "tm-f23"
+    },
+    {
+      "indicator": "Women in parliament",
+      "year": 2004,
+      "value": 8,
+      "unit": "members",
+      "fact_id": "tm-f46"
+    },
+    {
+      "indicator": "Women's share of seats in parliament",
+      "year": 2012,
+      "value": 17,
+      "unit": "percent",
+      "fact_id": "tm-f77"
+    },
+    {
+      "indicator": "Women's share of seats in the Mejlis",
+      "year": 2024,
+      "value": 24.8,
+      "unit": "percent",
+      "fact_id": "tm-f78"
+    },
+    {
+      "indicator": "Women's share of seats in the Mejlis (IPU, current)",
+      "year": 2026,
+      "value": 25.4,
+      "unit": "percent",
+      "fact_id": "tm-f82"
+    },
+    {
+      "indicator": "Women ever subjected to physical and/or sexual partner violence",
+      "year": 2020,
+      "value": 12,
+      "unit": "percent",
+      "fact_id": "tm-f61"
+    },
+    {
+      "indicator": "Women aged 15-49 saying a husband may be justified in hitting his wife",
+      "year": 2019,
+      "value": 58.4,
+      "unit": "percent",
+      "fact_id": "tm-f67"
+    },
+    {
+      "indicator": "Women of reproductive age using modern contraception",
+      "year": 2024,
+      "value": 47,
+      "unit": "percent",
+      "fact_id": "tm-f76"
+    },
+    {
+      "indicator": "Women's share of secondary school teachers (government figure)",
+      "year": 2006,
+      "value": 62,
+      "unit": "percent",
+      "fact_id": "tm-f39"
+    }
+  ],
+  "disagreements": [
+    {
+      "note": "Independent information on Turkmenistan is scarce. Amnesty and IWRAW both say violations are hard to verify and official statistics are lacking; most reporting on informal restrictions rests on anonymous sources gathered by exile or foreign media (RFE/RL's Azatlyk, Turkmen.news, AFP). The government denies that any law restricts women's dress or travel.",
+      "fact_ids": [
+        "tm-f51",
+        "tm-f84",
+        "tm-f95"
+      ]
+    },
+    {
+      "note": "Year of the national survey on women's health and status in the family: UNFPA's summary says fieldwork was in 2020 (published August 2022); the 2024 CEDAW observations refer to its 'conduct in 2022'. RFE/RL gives 3,500 households and describes 16 percent of 'the population', while UNFPA reports 3,596 households and counts only women aged 18-59 who have had a partner. Aynabat Yaylymova calls some figures 'questionable'.",
+      "fact_ids": [
+        "tm-f60",
+        "tm-f64",
+        "tm-f65",
+        "tm-f66",
+        "tm-f61"
+      ]
+    },
+    {
+      "note": "Start of the campaign against women drivers: Amnesty dates police stops to December 2017; Turkmen.news says the targeting emerged at the end of 2018 and licence refusals began in summer 2019; RFE/RL says it began in early 2019. The age involved also differs: AFP (2025) speaks of women under 30, HRW (2025) of a minimum age of 35. No written rule exists, so all of these are reports.",
+      "fact_ids": [
+        "tm-f88",
+        "tm-f89",
+        "tm-f90",
+        "tm-f96",
+        "tm-f73"
+      ]
+    },
+    {
+      "note": "The 2019 UN-led survey figure (58.4 percent of women saying a husband may be justified in hitting his wife) is reported by Eurasianet with an explicit warning that answers in Turkmenistan are likely skewed by social desirability bias.",
+      "fact_ids": [
+        "tm-f67"
+      ]
+    },
+    {
+      "note": "Women in parliament: CEDAW (February 2024) gives 24.8 percent for the Mejlis and 27 percent for the Halk Maslahaty as an upper chamber; IPU's current data list the Mejlis as unicameral with 25.4 percent women (31 of 122). The figures come from different dates.",
+      "fact_ids": [
+        "tm-f78",
+        "tm-f82"
+      ]
+    },
+    {
+      "note": "1920s divorce: Turkmen officials such as Atabaev blamed 'frivolous' women and greedy relatives, while the women's commission (KUBT) found abuse and polygamy were the main reasons. Edgar notes that comprehensive statistics do not exist. Likewise she argues the tsarist and early Soviet image of 'free' unveiled Turkmen women was overdrawn.",
+      "fact_ids": [
+        "tm-f28",
+        "tm-f29",
+        "tm-f13"
+      ]
+    },
+    {
+      "note": "The Optional Protocol date (2009, 'signed') comes from a journalistic article in The Diplomat and was not checked against UN treaty records here.",
+      "fact_ids": [
+        "tm-f54"
+      ]
+    },
+    {
+      "note": "Late-Soviet coverage is thin: no saved source treats Turkmen women's cotton work, health or representation in Soviet legislatures specifically; the late-Soviet facts are general education and workforce statistics from the 1996 Library of Congress study.",
+      "fact_ids": [
+        "tm-f31",
+        "tm-f33",
+        "tm-f35"
+      ]
+    }
+  ],
+  "dropped_leads": [
+    {
+      "lead": "Women's carpet weaving in pre-Soviet Turkmen society",
+      "why": "No saved source states that women wove carpets; the LOC study mentions only tribal carpet patterns and women's household crafts."
+    },
+    {
+      "lead": "Adrienne Edgar, Tribal Nation (2004)",
+      "why": "No accessible full text; used her 2003 Russian Review article instead."
+    },
+    {
+      "lead": "Unofficial bans on women (or all citizens) under 30/40 leaving the country by air",
+      "why": "Seen only in search snippets (Belsat, Times of Central Asia, RFE/RL via GlobalSecurity); no article on the age-based exit ban was saved and verified."
+    },
+    {
+      "lead": "IWPR 2012 report on revival of kalym (payments up to $10,000)",
+      "why": "IWPR and Refworld archive pages blocked automated fetching."
+    },
+    {
+      "lead": "Library of Congress Global Legal Monitor (June 2022) on restrictions on women's appearance",
+      "why": "loc.gov returned HTTP 403."
+    },
+    {
+      "lead": "Turkmenistan Helsinki Foundation's own report on women (survey of residents and migrants, 23 percent pay gap)",
+      "why": "Only seen via a Progres.online summary in search; the THF page fetched was an EU report, so it was discarded. HRW's mention of THF's June 2025 statement is used instead."
+    },
+    {
+      "lead": "Late-Soviet women's work in cotton, self-immolation, and Turkmen women in Soviet legislatures",
+      "why": "Search found only Uzbek and Tajik material; no Turkmen-specific accessible source."
+    },
+    {
+      "lead": "Violence against unveiled women during the 1927 hujum in Turkmenistan",
+      "why": "Edgar shows there was no Turkmen hujum or mass unveiling, so there is no such episode to document."
+    },
+    {
+      "lead": "Jadid reformers and women's education in Turkmen lands",
+      "why": "No source found."
+    },
+    {
+      "lead": "Bride kidnapping in Turkmenistan",
+      "why": "Only a Times of Central Asia snippet saying prevalence is hard to assess; not fetched."
+    },
+    {
+      "lead": "Ruhnama text on women (IWRAW quotes passages with ellipses and brackets)",
+      "why": "Quoted passages contain ellipses/brackets, which the rules forbid; used IWRAW's own description and the 2006 government text instead."
+    },
+    {
+      "lead": "Crude Accountability, Amnesty and HRW reports quoting named Turkmen women on cotton forced labour",
+      "why": "Not reached within the time available; cotton is mentioned only in CEDAW 2018 (passage too short to use)."
+    }
+  ]
+}

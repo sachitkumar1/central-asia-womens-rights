@@ -1,0 +1,1703 @@
+{
+  "country": "Uzbekistan",
+  "sources": [
+    {
+      "id": "uz-hamilton-keller",
+      "kind": "html",
+      "title": "Creating Soviet Central Asians, continued (Keller: Soviet Central Asians 3)",
+      "authors": [
+        "Keller, Shoshana"
+      ],
+      "org": "Hamilton College",
+      "container": "Central Asian History (Hamilton College website)",
+      "publisher": "Hamilton College",
+      "date": null,
+      "url": "https://academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3",
+      "type": "book excerpt",
+      "notes": "Undated teaching essay by historian Shoshana Keller on Soviet campaigns to 'liberate' Central Asian women; cites Kamp, Northrop and Edgar; section 'Liberating women'."
+    },
+    {
+      "id": "uz-han-2025",
+      "kind": "pdf",
+      "title": "The Unveiling Campaign in Uzbekistan and Its Local Support",
+      "authors": [
+        "Han, Rabia"
+      ],
+      "org": null,
+      "container": "Avrasya İncelemeleri Dergisi - Journal of Eurasian Inquiries, vol. 14, no. 1, 2025, pp. 39-58, doi:10.26650/jes.2025.1591880",
+      "publisher": null,
+      "date": "2025",
+      "pages": "20",
+      "url": "https://dergipark.org.tr/en/download/article-file/4396321",
+      "type": "journal article",
+      "notes": "Peer-reviewed open-access (CC BY-NC) article on the 1927 hujum; summarizes Kamp, Northrop, Khalid, Keller and translates Yangi Yo'l women's writings."
+    },
+    {
+      "id": "uz-davis-thorny",
+      "kind": "html",
+      "title": "The Thorny Road to Emancipation: Women in Soviet Central Asia",
+      "authors": [
+        "Kassenova, Nargis",
+        "Rukhelman, Svetlana"
+      ],
+      "org": "Davis Center for Russian and Eurasian Studies, Harvard University",
+      "container": "Davis Center Insights (web exhibit)",
+      "publisher": "Harvard University",
+      "date": "2019-03-08",
+      "url": "https://daviscenter.fas.harvard.edu/insights/thorny-road-emancipation-women-soviet-central-asia",
+      "type": "book excerpt",
+      "notes": "Harvard Davis Center web exhibit text on Soviet emancipation policy, the Zhenotdel and the 1927 hujum, with bibliography (Northrop, Aminova)."
+    },
+    {
+      "id": "uz-hrw-2001",
+      "kind": "pdf",
+      "title": "Sacrificing Women to Save the Family? Domestic Violence in Uzbekistan",
+      "authors": [],
+      "org": "Human Rights Watch",
+      "container": "Human Rights Watch Reports, vol. 13, no. 4 (D)",
+      "publisher": "Human Rights Watch",
+      "date": "2001-06",
+      "pages": "54",
+      "url": "https://www.hrw.org/reports/2001/uzbekistan/uzbek0701.pdf",
+      "type": "NGO report",
+      "notes": "Field research (May-June 2000) with 20 survivors plus officials; background chapter covers Jadids, the hujum, Soviet and post-1991 women's status. Cover says June 2001, running headers say July 2001."
+    },
+    {
+      "id": "uz-jica-2005",
+      "kind": "pdf",
+      "title": "Uzbekistan Country Gender Profile: Final Report",
+      "authors": [],
+      "org": "Japan International Cooperation Agency (JICA)",
+      "container": "JICA Country Gender Profiles (prepared by ServAer Consulting Limited)",
+      "publisher": "Japan International Cooperation Agency",
+      "date": "2005-12",
+      "pages": "58",
+      "url": "https://www.jica.go.jp/english/activities/issues/gender/background/n_files/e05uzb.pdf",
+      "type": "intergovernmental report",
+      "notes": "Donor gender profile with Soviet-era employment, childcare and parliament statistics (State Committee on Statistics data); JICA disclaims responsibility for accuracy of on-site data."
+    },
+    {
+      "id": "uz-rferl-sterilization-2013",
+      "kind": "html",
+      "title": "Report: Forced Sterilization Of Women Widespread In Uzbekistan",
+      "authors": [],
+      "org": "Radio Free Europe/Radio Liberty",
+      "container": "RFE/RL",
+      "publisher": "Radio Free Europe/Radio Liberty",
+      "date": "2013-12-13",
+      "url": "https://www.rferl.org/a/uzbekistan-forced-sterilization-widespread/25200182.html",
+      "type": "news",
+      "notes": "RFE/RL report on Natalia Antelava's Open Society Foundations report on forced sterilization, with her direct statements."
+    },
+    {
+      "id": "uz-hrw-cotton-2017",
+      "kind": "html",
+      "title": "“We Can’t Refuse to Pick Cotton”: Forced and Child Labor Linked to World Bank Group Investments in Uzbekistan",
+      "authors": [],
+      "org": "Human Rights Watch; Uzbek-German Forum for Human Rights",
+      "container": "Human Rights Watch website",
+      "publisher": "Human Rights Watch",
+      "date": "2017-06-27",
+      "url": "https://www.hrw.org/report/2017/06/27/we-cant-refuse-pick-cotton/forced-and-child-labor-linked-world-bank-group",
+      "type": "NGO report",
+      "notes": "Joint HRW/Uzbek-German Forum report on forced labor in the 2015 and 2016 cotton harvests, with testimony of women, nurses and monitors."
+    },
+    {
+      "id": "uz-cedaw-co-2015",
+      "kind": "pdf",
+      "title": "Concluding Observations on the Fifth Periodic Report of Uzbekistan",
+      "authors": [],
+      "org": "UN Committee on the Elimination of Discrimination against Women",
+      "container": "United Nations Official Document System",
+      "publisher": "United Nations",
+      "date": "2015-11-24",
+      "doc_symbol": "CEDAW/C/UZB/CO/5",
+      "pages": "12",
+      "url": "https://documents.un.org/doc/undoc/gen/n15/387/76/pdf/n1538776.pdf",
+      "type": "UN treaty body",
+      "notes": "CEDAW review including concern about sterilization as contraception and allegations of forced sterilization."
+    },
+    {
+      "id": "uz-cedaw-co-2022",
+      "kind": "pdf",
+      "title": "Concluding Observations on the Sixth Periodic Report of Uzbekistan",
+      "authors": [],
+      "org": "UN Committee on the Elimination of Discrimination against Women",
+      "container": "United Nations Official Document System",
+      "publisher": "United Nations",
+      "date": "2022-03-01",
+      "doc_symbol": "CEDAW/C/UZB/CO/6",
+      "pages": "16",
+      "url": "https://documents.un.org/doc/undoc/gen/n22/274/25/pdf/n2227425.pdf",
+      "type": "UN treaty body",
+      "notes": "Most recent CEDAW review: 2019 laws, marriage age, 30% quota, forced labor in cotton, polygamy, domestic violence gaps."
+    },
+    {
+      "id": "uz-lex-2019-law",
+      "kind": "html",
+      "title": "Law of the Republic of Uzbekistan On Protection of Women from Harassment and Abuse (No. LRU-561)",
+      "authors": [],
+      "org": "Republic of Uzbekistan",
+      "container": "National Database of Legislation (lex.uz), unofficial English translation",
+      "publisher": "Ministry of Justice of the Republic of Uzbekistan",
+      "date": "2019-09-02",
+      "doc_symbol": "LRU-561",
+      "url": "https://lex.uz/en/docs/5147718",
+      "type": "government/law",
+      "notes": "Official legal database; current consolidated (amended) unofficial English text of the 2019 law, adopted by the Legislative Chamber 17 Aug 2019 and Senate 23 Aug 2019."
+    },
+    {
+      "id": "uz-amnesty-dv-2023",
+      "kind": "html",
+      "title": "Uzbekistan: Parliament passes long-overdue legislation criminalizing domestic violence",
+      "authors": [],
+      "org": "Amnesty International",
+      "container": "Amnesty International website",
+      "publisher": "Amnesty International",
+      "date": "2023-04-06",
+      "url": "https://www.amnesty.org/en/latest/news/2023/04/uzbekistan-parliament-passes-long-overdue-legislation-criminalizing-domestic-violence/",
+      "type": "NGO report",
+      "notes": "Amnesty statement on the Senate's 6 April 2023 adoption of amendments criminalizing domestic violence."
+    },
+    {
+      "id": "uz-hrw-dv-dec2026",
+      "kind": "html",
+      "title": "Uzbekistan Is Not Enforcing Domestic Violence Laws",
+      "authors": [],
+      "org": "Human Rights Watch",
+      "container": "Human Rights Watch website",
+      "publisher": "Human Rights Watch",
+      "date": "2026-12-03",
+      "url": "https://www.hrw.org/news/2026/12/02/uzbekistan-is-not-enforcing-domestic-violence-laws",
+      "type": "NGO report",
+      "notes": "HRW research (interviews with 10 survivors and 23 service providers, 2025-2026) on enforcement of the domestic violence laws; government data on protection orders and shelters."
+    },
+    {
+      "id": "uz-odihr-2024",
+      "kind": "pdf",
+      "title": "Republic of Uzbekistan, Parliamentary Elections, 27 October 2024: ODIHR Election Observation Mission Final Report",
+      "authors": [],
+      "org": "OSCE Office for Democratic Institutions and Human Rights",
+      "container": "OSCE website",
+      "publisher": "OSCE/ODIHR",
+      "date": "2025-02-26",
+      "pages": "37",
+      "url": "https://cdn.osce.org/sites/default/files/f/documents/c/2/586212.pdf",
+      "type": "intergovernmental report",
+      "notes": "Final observation report; women's representation and the 40% candidate quota. Cover misprints the date as 26 February 2024; PDF metadata shows 26 February 2025."
+    },
+    {
+      "id": "uz-diplomat-early-marriage-2024",
+      "kind": "html",
+      "title": "Brides Too Soon: The Rising Trend of Early Marriages in Uzbekistan",
+      "authors": [
+        "Saida, Niginakhon"
+      ],
+      "org": null,
+      "container": "The Diplomat",
+      "publisher": "The Diplomat",
+      "date": "2024-07-18",
+      "url": "https://thediplomat.com/2024/07/brides-too-soon-the-rising-trend-of-early-marriages-in-uzbekistan/",
+      "type": "news",
+      "notes": "Regional journalism with interviews of Uzbek women and law professor Kamola Alieva on early marriage after the 2019 reform."
+    }
+  ],
+  "quotes": [
+    {
+      "id": "uz-q01",
+      "text": "The poor Sart women are deprived of rights everywhere. Their situation is worse than that of our Tatar women. They are forced to walk in forty-degree heat, wrapped in fabrics and with black curtains on their faces.",
+      "speaker": "Unnamed Tatar writer, in Sakir Muhammedof's 'Travel Memoirs from Bukhara' (no. 330, 12 June 1908), quoted by Rabia Han",
+      "speaker_role": "Tatar Muslim reformist writer",
+      "source_id": "uz-han-2025",
+      "pdf_page": 14,
+      "printed_page": "52",
+      "section": "Local Supporters of The Assault Campaign",
+      "paragraph": null,
+      "era": "pre-soviet",
+      "topic": "dress",
+      "context": "A Tatar writer criticizing the seclusion and veiling of settled Turkestani ('Sart') women in 1908, before Soviet rule."
+    },
+    {
+      "id": "uz-q02",
+      "text": "Oh, you foreign thing called paranji, your hand is filthy; don’t come near Uzbek women and girls, get yourself out of here!",
+      "speaker": "Hamza Hakimzoda Niyoziy",
+      "speaker_role": "Uzbek Jadid poet and playwright (1889-1929)",
+      "source_id": "uz-han-2025",
+      "pdf_page": 14,
+      "printed_page": "52",
+      "section": "Local Supporters of The Assault Campaign",
+      "paragraph": null,
+      "era": "early-soviet",
+      "topic": "unveiling",
+      "context": "Opening of his hujum-era poem 'Today is March 8', published in support of the unveiling campaign (cited by Han from Kamp)."
+    },
+    {
+      "id": "uz-q03",
+      "text": "No matter how it is done, work must be established to take the hujum to its conclusion, and we must roll up our sleeves to save women and girls from the misfortune of the paranji",
+      "speaker": "H. Tillakhon Qizi",
+      "speaker_role": "Uzbek woman writer in the women's journal Yangi Yo'l",
+      "source_id": "uz-han-2025",
+      "pdf_page": 10,
+      "printed_page": "48",
+      "section": "Local Supporters of The Assault Campaign",
+      "paragraph": null,
+      "era": "early-soviet",
+      "topic": "unveiling",
+      "context": "From her 1928 essay 'Bizning Tilaklar' ('Our Wishes') in Yangi Yo'l no. 10, urging that the stalled hujum be completed (translated by Marianne Kamp)."
+    },
+    {
+      "id": "uz-q04",
+      "text": "Enough! We have been choked for so long; we too want to see the bright world; we will live like millions of other women in our country and work like them. Open the way to us!",
+      "speaker": "Uzbek women activists, as reported in Yangi Yo'l (1929)",
+      "speaker_role": "Uzbek women activists at the Fourth Party Congress of Uzbekistan",
+      "source_id": "uz-han-2025",
+      "pdf_page": 12,
+      "printed_page": "50",
+      "section": "Local Supporters of The Assault Campaign",
+      "paragraph": null,
+      "era": "early-soviet",
+      "topic": "unveiling",
+      "context": "Demand by women activists at the 1929 Uzbek Party Congress for a militia to arrest attackers of unveiled women and for a law on unveiling."
+    },
+    {
+      "id": "uz-q05",
+      "text": "Dear friend, there was no support; the woman was alone in the struggle; a month passed, another, nothing remained of the slogan, and she had to wear the paranja again, and only the many, many bruises added to her body were new",
+      "speaker": "An Uzbek woman of the hujum era, quoted by Herbert Dinerstein (1957) and cited by Rabia Han",
+      "speaker_role": "Uzbek woman who unveiled",
+      "source_id": "uz-han-2025",
+      "pdf_page": 7,
+      "printed_page": "45",
+      "section": "Introduction",
+      "paragraph": null,
+      "era": "early-soviet",
+      "topic": "violence",
+      "context": "Describing how women who unveiled during the hujum were left without support and beaten by their own men."
+    },
+    {
+      "id": "uz-q06",
+      "text": "It was a very difficult period for women who wanted to be free of the misfortune of the paranji and to learn.",
+      "speaker": "An Uzbek woman who lived through the hujum, interviewed by Marianne Kamp in 1991",
+      "speaker_role": "eyewitness of the 1927 unveiling campaign",
+      "source_id": "uz-han-2025",
+      "pdf_page": 16,
+      "printed_page": "54",
+      "section": "Local Supporters of The Assault Campaign",
+      "paragraph": null,
+      "era": "early-soviet",
+      "topic": "unveiling",
+      "context": "Oral history recollection (published in Kamp, 'Remembering the Hujum', 2001) of the killings of women who unveiled."
+    },
+    {
+      "id": "uz-q07",
+      "text": "The enemies did not allow it. Okay, instead of one martyr Tursunoy, I will train a hundred of them.",
+      "speaker": "Muhyiddin Qoriyakubov",
+      "speaker_role": "Uzbek theater director",
+      "source_id": "uz-han-2025",
+      "pdf_page": 15,
+      "printed_page": "53",
+      "section": "Local Supporters of The Assault Campaign",
+      "paragraph": null,
+      "era": "early-soviet",
+      "topic": "violence",
+      "context": "Said after the 1928 murder of the 17-year-old actress Tursunoy Saidazimova for unveiling."
+    },
+    {
+      "id": "uz-q08",
+      "text": "Central Asian women (and men), confronted with the headlong pace of change in the public sphere, reacted by holding on yet more firmly to the order they knew in the domestic sphere, where they had a greater degree of control.",
+      "speaker": "Shirin Akiner (spelled Shireen in the report's footnote), quoted by Human Rights Watch",
+      "speaker_role": "scholar of Central Asia",
+      "source_id": "uz-hrw-2001",
+      "pdf_page": 7,
+      "printed_page": null,
+      "section": "Uzbek women Under Soviet rule",
+      "paragraph": null,
+      "era": "late-soviet",
+      "topic": "family",
+      "context": "Explaining why patriarchal family structures survived Soviet modernization by the 1980s."
+    },
+    {
+      "id": "uz-q09",
+      "text": "I didn’t even call the police. It is no use. They will call you constantly to come to the precinct. I did not need that. I worked and I could not go to court every day.",
+      "speaker": "Mukadas (pseudonym), quoted by Human Rights Watch",
+      "speaker_role": "survivor of domestic violence from a large city",
+      "source_id": "uz-hrw-2001",
+      "pdf_page": 14,
+      "printed_page": null,
+      "section": "Under-Reporting of Domestic Violence",
+      "paragraph": null,
+      "era": "independence",
+      "topic": "domestic-violence",
+      "context": "Interviewed 24 May 2000 about why she did not report her husband's violence."
+    },
+    {
+      "id": "uz-q10",
+      "text": "The women are afraid that their husbands will go to jail. But I don’t know of any cases where the husband has gone to jail.",
+      "speaker": "Village council secretary, quoted by Human Rights Watch",
+      "speaker_role": "local official in rural Uzbekistan",
+      "source_id": "uz-hrw-2001",
+      "pdf_page": 15,
+      "printed_page": null,
+      "section": "Under-Reporting of Domestic Violence",
+      "paragraph": null,
+      "era": "independence",
+      "topic": "domestic-violence",
+      "context": "Explaining in 2000 why women seldom pursue criminal complaints against abusive husbands."
+    },
+    {
+      "id": "uz-q11",
+      "text": "The typical story is that the woman gives birth, then tries to get pregnant again, fails to get pregnant, then goes to a doctor and finds out that she has been sterilized",
+      "speaker": "Natalia Antelava",
+      "speaker_role": "BBC journalist and author of the Open Society Foundations report on forced sterilization",
+      "source_id": "uz-rferl-sterilization-2013",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "paragraph": "7 (counted from top of page)",
+      "era": "independence",
+      "topic": "sterilization",
+      "context": "Presenting her report to reporters in New York, December 2013."
+    },
+    {
+      "id": "uz-q12",
+      "text": "Whoever is sent for weeding work lives like homeless people for 20 or 25 days. There are no beds, the floor is dirty, the paint is peeling off the walls.",
+      "speaker": "A nurse at Turtkul Central Hospital, quoted by Human Rights Watch and the Uzbek-German Forum",
+      "speaker_role": "nurse forced into cotton fieldwork",
+      "source_id": "uz-hrw-cotton-2017",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Healthcare Workers Forced to Work in Cotton Fields",
+      "paragraph": "4",
+      "era": "today",
+      "topic": "labor",
+      "context": "Describing mandatory spring weeding in the cotton fields in May-June 2016."
+    },
+    {
+      "id": "uz-q13",
+      "text": "Women rights activists and human rights defenders in Uzbekistan have been campaigning for years for better protection from domestic violence.",
+      "speaker": "Heather McGill",
+      "speaker_role": "Central Asia Researcher, Amnesty International",
+      "source_id": "uz-amnesty-dv-2023",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "paragraph": "2 (counted from top of page)",
+      "era": "today",
+      "topic": "domestic-violence",
+      "context": "Reacting on 6 April 2023 to the Senate's adoption of amendments criminalizing domestic violence."
+    },
+    {
+      "id": "uz-q14",
+      "text": "While Uzbekistan has taken notable steps to strengthen laws and introduced new tools to address domestic violence, many women still remain trapped in violent households,",
+      "speaker": "Viktoriya Kim",
+      "speaker_role": "Assistant Central Asia Researcher, Human Rights Watch",
+      "source_id": "uz-hrw-dv-dec2026",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "paragraph": "6 (counted from top of page)",
+      "era": "today",
+      "topic": "domestic-violence",
+      "context": "Launching HRW's December 2026 findings on non-enforcement of domestic violence laws."
+    },
+    {
+      "id": "uz-q15",
+      "text": "absence of a systematic risk assessment mechanism to identify the likelihood of repeated violence against women represent a significant gap in the state’s response to domestic violence, potentially leading to serious consequences for survivors.",
+      "speaker": "Gulnora Ishankhanova",
+      "speaker_role": "Tashkent-based women's rights lawyer",
+      "source_id": "uz-hrw-dv-dec2026",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Protection Orders",
+      "paragraph": "51 (counted from top of page)",
+      "era": "today",
+      "topic": "domestic-violence",
+      "context": "Commenting to Human Rights Watch (2026) on weak police oversight of protection orders."
+    },
+    {
+      "id": "uz-q16",
+      "text": "Live with this marriage. Otherwise, your kids will become orphans.",
+      "speaker": "Mother of Lola I. (pseudonym), quoted by Human Rights Watch",
+      "speaker_role": "mother of a domestic violence survivor, herself a survivor",
+      "source_id": "uz-hrw-dv-dec2026",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Discriminatory Social Norms",
+      "paragraph": "67 (counted from top of page)",
+      "era": "today",
+      "topic": "domestic-violence",
+      "context": "What Lola I., 30, was told when she confided that her partner beat her (HRW interviews, 2026)."
+    },
+    {
+      "id": "uz-q17",
+      "text": "In some remote areas, we observe how parents rush to marry off their daughters simply because girls appear old enough.",
+      "speaker": "Kamola Alieva",
+      "speaker_role": "lawyer, gender expert and associate professor at Tashkent State University of Law",
+      "source_id": "uz-diplomat-early-marriage-2024",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "paragraph": "15 (counted from top of page)",
+      "era": "today",
+      "topic": "marriage-age",
+      "context": "On social pressure behind early marriages after the legal age was raised to 18."
+    },
+    {
+      "id": "uz-q18",
+      "text": "Let them get married only when they finish their studies and can provide for themselves. Only then will they not depend on someone or tolerate the mother-in-law’s complaints or the husband’s violence.",
+      "speaker": "Shohida Kenjaeva",
+      "speaker_role": "Uzbek woman who married at 20 as a student and later divorced",
+      "source_id": "uz-diplomat-early-marriage-2024",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "paragraph": "27 (counted from top of page)",
+      "era": "today",
+      "topic": "marriage-age",
+      "context": "Reflecting on her own early marriage and the violence she suffered as a young kelin (bride)."
+    },
+    {
+      "id": "uz-q19",
+      "text": "I very much regret marrying her off so early. The worst part is, I don’t see happiness in her eyes anymore.",
+      "speaker": "Sayyora (pseudonym), 42",
+      "speaker_role": "mother from Tashkent",
+      "source_id": "uz-diplomat-early-marriage-2024",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "paragraph": "18 (counted from top of page)",
+      "era": "today",
+      "topic": "marriage-age",
+      "context": "On arranging her daughter's marriage at 20 while the daughter was still studying."
+    },
+    {
+      "id": "uz-q20",
+      "text": "The persistence of polygamy and forced marriage, in particular in rural areas, despite their legal prohibition.",
+      "speaker": "CEDAW Committee",
+      "speaker_role": "UN Committee on the Elimination of Discrimination against Women",
+      "source_id": "uz-cedaw-co-2022",
+      "pdf_page": 15,
+      "printed_page": null,
+      "section": "Marriage and family relations",
+      "paragraph": "41(d)",
+      "era": "today",
+      "topic": "polygamy",
+      "context": "Concern listed in the 2022 review of Uzbekistan's sixth periodic report."
+    }
+  ],
+  "facts": [
+    {
+      "id": "uz-f01",
+      "era": "pre-soviet",
+      "topic": "dress",
+      "date": null,
+      "claim": "In the early 1900s, Uzbek and Tajik women in Central Asia's settled towns wore the paranji and chachvon, garments covering the whole body, head and face.",
+      "source_id": "uz-han-2025",
+      "passage": "In the early 1900s, Tajik and Uzbek women wore burka-like garments called paranji and chachvon, which covered the entire body, head, and face, including the eyes.",
+      "pdf_page": 3,
+      "printed_page": "41",
+      "section": "Introduction",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f02",
+      "era": "pre-soviet",
+      "topic": "marriage",
+      "date": null,
+      "claim": "On the eve of the Soviet campaigns, urban Uzbek women were fully veiled, and polygyny and child marriage were widespread.",
+      "source_id": "uz-hamilton-keller",
+      "passage": "Uzbek and Sart town-dwellers were completely hidden by the burqa-like paranji, polygyny and child marriage were widely practiced, illiteracy and poor health were everywhere.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Liberating women",
+      "paragraph": "2 (counted from top of page)"
+    },
+    {
+      "id": "uz-f03",
+      "era": "pre-soviet",
+      "topic": "kalym",
+      "date": null,
+      "claim": "Bride price was part of a marriage system in which a poor family might marry a young daughter to a wealthy older man as a second or third wife.",
+      "source_id": "uz-hamilton-keller",
+      "passage": "If one family fell into desperate poverty, marrying their pubescent daughter off as the second or third wife of a wealthy older man who paid a nice brideprice might ease the family’s poverty.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Liberating women",
+      "paragraph": "4 (counted from top of page)"
+    },
+    {
+      "id": "uz-f04",
+      "era": "pre-soviet",
+      "topic": "dress",
+      "date": null,
+      "claim": "After the Russian conquest of the 1860s-70s, conservative forces in local society tended to reinforce female seclusion and veiling.",
+      "source_id": "uz-hrw-2001",
+      "passage": "They fought against the conservative elements in society that, in reaction to the Imperial Russian conquest of the region in the 1860s- 70s, had tended to reinforce traditional forms of female seclusion and veiling.",
+      "pdf_page": 6,
+      "printed_page": null,
+      "section": "Uzbek women Under Soviet rule",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f05",
+      "era": "pre-soviet",
+      "topic": "education",
+      "date": null,
+      "claim": "The Jadids, Muslim modernist reformers, argued for women's equality and secular education decades before Soviet rule.",
+      "source_id": "uz-hrw-2001",
+      "passage": "Jadid approaches to the “woman question” focused on equality and secular education for women as a necessary step for the renewal and progress of the nation.",
+      "pdf_page": 6,
+      "printed_page": null,
+      "section": "Uzbek women Under Soviet rule",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f06",
+      "era": "pre-soviet",
+      "topic": "activism",
+      "date": "1905",
+      "claim": "Between 1905 and 1917 Muslim women of the Russian Empire held councils on women's rights, with some delegates from Turkestan.",
+      "source_id": "uz-han-2025",
+      "passage": "It is evident that between 1905 and 1917, Russian Muslim women organized councils where discussions on the rights and positions of women in society took place.",
+      "pdf_page": 13,
+      "printed_page": "51",
+      "section": "Local Supporters of The Assault Campaign",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f07",
+      "era": "pre-soviet",
+      "topic": "education",
+      "date": null,
+      "claim": "Activist Saodat Shamsieva recalled that Uzbek girls began wearing the paranji at 11 or 12 and left school, while Tatar girls did not.",
+      "source_id": "uz-han-2025",
+      "passage": "Shamsieva noted that there were many Russians in her town and that while she attended a Tatar school, Uzbek girls wore the paranji when they turned 11 or 12 and dropped out of school, whereas Tatar girls did not wear the paranji and continued their education.",
+      "pdf_page": 13,
+      "printed_page": "51",
+      "section": "Local Supporters of The Assault Campaign",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f08",
+      "era": "early-soviet",
+      "topic": "zhenotdel",
+      "date": "1919",
+      "claim": "Women's Departments (Zhenotdel) were created in the Communist Party's regional and city committees after 1919 to promote the new laws on women.",
+      "source_id": "uz-davis-thorny",
+      "passage": "The new norms were to be promoted among the public by Women’s Departments (Zhenotdély), created as part of regional and city committees of the Communist Party after 1919.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Early Reforms; Removing the Veil",
+      "paragraph": "1"
+    },
+    {
+      "id": "uz-f09",
+      "era": "early-soviet",
+      "topic": "unveiling",
+      "date": "1926-03-08",
+      "claim": "On 8 March 1926, a year before the hujum, activist Bashorat Jalilova urged women to throw off the paranji with the cry 'an end to slavery.'",
+      "source_id": "uz-han-2025",
+      "passage": "For example, on 8 March 1926, Bashorat Jalilova, one of the women activists, tried to encourage women to unveil and throw off their paranji while saying “an end to slavery.”",
+      "pdf_page": 8,
+      "printed_page": "46",
+      "section": "Local Supporters of The Assault Campaign",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f10",
+      "era": "early-soviet",
+      "topic": "unveiling",
+      "date": "1924",
+      "claim": "Saodat Shamsieva took off her paranji by her own choice in 1924 in Fergana, before the official campaign.",
+      "source_id": "uz-han-2025",
+      "passage": "After coming to Fargana, she removed her paranji and started wearing a scarf in 1924. She did this of her own free will, stating that no one knew her in this new city, and therefore no one could force her to wear a paranji.",
+      "pdf_page": 13,
+      "printed_page": "51",
+      "section": "Local Supporters of The Assault Campaign",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f11",
+      "era": "early-soviet",
+      "topic": "media",
+      "date": "1926",
+      "claim": "Yangi Yo'l ('New Way') was published in Uzbekistan from 1926 to 1934, under the Uzbek Women's Division until 1930.",
+      "source_id": "uz-han-2025",
+      "passage": "Yangi Yo’l, which literally means “new way,” was published in Uzbekistan from 1926 to 1934. The journal was under the auspices of the Uzbek Women’s Division until 1930, after which it transferred to the Division of Agitational Work and Mass Campaigns.",
+      "pdf_page": 8,
+      "printed_page": "46",
+      "section": "Local Supporters of The Assault Campaign",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f12",
+      "era": "early-soviet",
+      "topic": "unveiling",
+      "date": "1927-03-08",
+      "claim": "The hujum began on International Women's Day, 8 March 1927, with mass meetings in Tashkent, Samarkand, Kokand and Andijan where women threw off the paranji.",
+      "source_id": "uz-han-2025",
+      "passage": "March 8th, 1927, International Women’s Day marked the beginning of a “new life” for Central Asian women, particularly Uzbek women. Tashkent, Samarqand, Kokand, and Andijan witnessed numerous public meetings where women threw off their paranji",
+      "pdf_page": 3,
+      "printed_page": "41",
+      "section": "Introduction",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f13",
+      "era": "early-soviet",
+      "topic": "unveiling",
+      "date": "1927",
+      "claim": "A main goal of the hujum was to end the paranja, the head-to-toe veil worn by urban Muslim women in front of men outside the family.",
+      "source_id": "uz-davis-thorny",
+      "passage": "One of hujúm’s main goals was to eliminate the paranjá (head-to-toe veil) worn by urban Muslim women and girls in the presence of male nonrelatives.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Early Reforms; Removing the Veil",
+      "paragraph": "2"
+    },
+    {
+      "id": "uz-f14",
+      "era": "early-soviet",
+      "topic": "law",
+      "date": "1927",
+      "claim": "The unveiling campaign came with campaigns against bride price, bride abduction, child marriage, seclusion and polygyny.",
+      "source_id": "uz-hamilton-keller",
+      "passage": "The unveiling campaign was accompanied by campaigns against brideprice, bride abduction, child marriage, the seclusion of women from public life, and polygyny.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Liberating women",
+      "paragraph": "4 (counted from top of page)"
+    },
+    {
+      "id": "uz-f15",
+      "era": "early-soviet",
+      "topic": "unveiling",
+      "date": null,
+      "claim": "Party and union members were pressured to unveil their wives; in Asaka village workers were told they would lose their jobs if they did not.",
+      "source_id": "uz-han-2025",
+      "passage": "For instance, in Asaka village, there was a meeting with the local union workers about the unveiling process. If they could not force their wives to unveil, they would lose their positions and jobs.",
+      "pdf_page": 6,
+      "printed_page": "44",
+      "section": "Introduction",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f16",
+      "era": "early-soviet",
+      "topic": "violence",
+      "date": "1928",
+      "claim": "Archival data show violent incidents nearly doubled between 1926 and 1928, and 60 percent of violence cases in 1928 were linked to the hujum.",
+      "source_id": "uz-han-2025",
+      "passage": "One source from RGASPI shows that incidents of violence almost doubled between 1926 and 1928, with 60 percent of violence cases in 1928 related to the Hujum.",
+      "pdf_page": 6,
+      "printed_page": "44",
+      "section": "Introduction",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f17",
+      "era": "early-soviet",
+      "topic": "violence",
+      "date": "1928-10",
+      "claim": "In October 1928 the killing of unveiled women was classified as a terrorist act.",
+      "source_id": "uz-han-2025",
+      "passage": "Although some women re-veiled due to fear, others did not change their ideas and resisted unveiling. Killing unveiled women was accepted as a terrorist act in October 1928.",
+      "pdf_page": 6,
+      "printed_page": "44",
+      "section": "Introduction",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f18",
+      "era": "early-soviet",
+      "topic": "violence",
+      "date": null,
+      "claim": "Rabia Han, citing Marianne Kamp, writes that at least 2,000 women were murdered in the terror against unveiled women (an estimate; Han notes the exact number is uncertain).",
+      "source_id": "uz-han-2025",
+      "passage": "that at least 2,000 women were murdered due to this terror.29 Despite some women re-veiling, some persisted in the campaign, especially women activists.",
+      "pdf_page": 7,
+      "printed_page": "45",
+      "section": "Introduction",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f19",
+      "era": "early-soviet",
+      "topic": "violence",
+      "date": null,
+      "claim": "In the first years of the hujum thousands of women were attacked and raped and hundreds were killed, often by male relatives.",
+      "source_id": "uz-davis-thorny",
+      "passage": "During the first years of the hujúm, thousands of Central Asian women were attacked and raped, and hundreds were killed, often by their male relatives.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Early Reforms; Removing the Veil",
+      "paragraph": "4"
+    },
+    {
+      "id": "uz-f20",
+      "era": "early-soviet",
+      "topic": "violence",
+      "date": null,
+      "claim": "Men destroyed schools rather than let daughters attend, and assaulted or murdered women who sought divorce or unveiled.",
+      "source_id": "uz-hamilton-keller",
+      "passage": "The campaigns led to widespread violence: men destroyed schools rather than let their daughters attend, or assaulted and murdered women who asked for divorce or unveiled themselves.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Liberating women",
+      "paragraph": "5 (counted from top of page)"
+    },
+    {
+      "id": "uz-f21",
+      "era": "early-soviet",
+      "topic": "violence",
+      "date": "1928",
+      "claim": "Actress Tursunoy Saidazimova, born in 1911, was killed by her husband in 1928 at age 17 because she had removed her paranji.",
+      "source_id": "uz-han-2025",
+      "passage": "Born in 1911, the professional theater actress was killed by her husband in an honor killing in 1928 when she was only 17 years old because she had removed her paranji.",
+      "pdf_page": 15,
+      "printed_page": "53",
+      "section": "Local Supporters of The Assault Campaign",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f22",
+      "era": "early-soviet",
+      "topic": "unveiling",
+      "date": null,
+      "claim": "Historians disagree: Northrop reads the hujum as colonial intervention and resistance, while Kamp sees the attacks as a conflict among Uzbeks over patriarchy and reform.",
+      "source_id": "uz-han-2025",
+      "passage": "Marianne Kamp offers a different perspective on hujum than Northrop. Instead of seeing it as colonizer attack/subaltern resistance, she believes that these attacks/murders between Uzbek groups as an inner conflict, one group wanted to maintain the patriarchal system and male dominance, while the other sought reform women.",
+      "pdf_page": 5,
+      "printed_page": "43",
+      "section": "Introduction",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f23",
+      "era": "early-soviet",
+      "topic": "education",
+      "date": "1926",
+      "claim": "Women's education started from a tiny base: the Tashkent academy for women teachers graduated 14 of 600 students in 1926.",
+      "source_id": "uz-hamilton-keller",
+      "passage": "Of the roughly 2000 Uzbek secular teachers available in 1927, 95% had only an elementary school education themselves. The academy in Tashkent for training women teachers graduated 14 out of 600 enrolled students in 1926.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Liberating women",
+      "paragraph": "2 (counted from top of page)"
+    },
+    {
+      "id": "uz-f24",
+      "era": "early-soviet",
+      "topic": "education",
+      "date": null,
+      "claim": "The Soviet state promoted girls' schooling and made it a crime to prevent a woman from attending school.",
+      "source_id": "uz-hamilton-keller",
+      "passage": "The state printed large runs of primary readers that emphasized the importance of girls’ education, and made it a crime to prevent a woman from attending school.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Liberating women",
+      "paragraph": "3 (counted from top of page)"
+    },
+    {
+      "id": "uz-f25",
+      "era": "late-soviet",
+      "topic": "dress",
+      "date": null,
+      "claim": "By the end of the Second World War, veiled women had become a rare sight, though some older women kept veiling.",
+      "source_id": "uz-hrw-2001",
+      "passage": "Though some women of the older generation continued to veil, by the end of World War II veiled women became an increasingly rare sight.",
+      "pdf_page": 7,
+      "printed_page": null,
+      "section": "Uzbek women Under Soviet rule",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f26",
+      "era": "late-soviet",
+      "topic": "education",
+      "date": null,
+      "claim": "By the 1970s urban Central Asian women lived much like Russian women, but rural women, the majority, saw less change and polygyny persisted on collective farms.",
+      "source_id": "uz-hamilton-keller",
+      "passage": "Urban women by the 1970s were living much like their Russian counterparts, and some attained real political power. Rural women (a solid majority of all women) experienced less change, as customs like polygyny were easier to continue on the collective farms.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Liberating women",
+      "paragraph": "5 (counted from top of page)"
+    },
+    {
+      "id": "uz-f27",
+      "era": "late-soviet",
+      "topic": "education",
+      "date": null,
+      "claim": "By the 1980s women made up 41 percent of students in higher education in Soviet Central Asia.",
+      "source_id": "uz-hrw-2001",
+      "passage": "Though the Central Asian republics as a whole lagged behind the other Union republics in the number of persons indigenous to those territories with higher education, these figures moved closer to gender parity, with women comprising 41 percent of students enrolled in higher education.",
+      "pdf_page": 7,
+      "printed_page": null,
+      "section": "Uzbek women Under Soviet rule",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f28",
+      "era": "late-soviet",
+      "topic": "family",
+      "date": null,
+      "claim": "Early-1980s surveys found Uzbek families aimed for 5.58 children on average, against 2.02 for ethnic Russian families.",
+      "source_id": "uz-hrw-2001",
+      "passage": "Surveys in the early 1980s reported that Uzbek families aimed, on average, to have 5.58 children, far outpacing ethnic Russian expectations of 2.02 children per family.",
+      "pdf_page": 7,
+      "printed_page": null,
+      "section": "Uzbek women Under Soviet rule",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f29",
+      "era": "late-soviet",
+      "topic": "labor",
+      "date": null,
+      "claim": "Soviet Uzbekistan had a high level of women's employment compared with other countries.",
+      "source_id": "uz-jica-2005",
+      "passage": "During the days of the Soviet Union, Uzbekistan had a high level of women’s employment, relative to other countries.",
+      "pdf_page": 32,
+      "printed_page": "30",
+      "section": "C. Economic Activities",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f30",
+      "era": "late-soviet",
+      "topic": "labor",
+      "date": null,
+      "claim": "Under glasnost in the late 1980s, Uzbek critics denounced women's 'double burden' of paid work plus all domestic labor.",
+      "source_id": "uz-hrw-2001",
+      "passage": "Taking advantage of the new openness, initiated by First Secretary Gorbachev, Uzbek social critics of all stripes denounced women’s so-called “double burden,” created by women’s integration into the labor force and expectations that women would continue to cover all of the domestic labor in the home.",
+      "pdf_page": 7,
+      "printed_page": null,
+      "section": "Uzbek women Under Soviet rule",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f31",
+      "era": "late-soviet",
+      "topic": "violence",
+      "date": null,
+      "claim": "Female suicide was one of the first social problems openly discussed under glasnost in the late 1980s.",
+      "source_id": "uz-hrw-2001",
+      "passage": "Female suicide was one of the first social problems to be openly discussed during the brief interlude of glasnost from the late 1980s through the early 1990s, according to Uzbek social scientists.",
+      "pdf_page": 41,
+      "printed_page": null,
+      "section": "Suicide",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f32",
+      "era": "late-soviet",
+      "topic": "violence",
+      "date": "1989",
+      "claim": "In 1989 filmmaker Roza Mergenbaeva made a Party-sponsored documentary on female self-immolation; she later claimed 300 cases in 1990.",
+      "source_id": "uz-hrw-2001",
+      "passage": "In 1989, Uzbek filmmaker Roza Mergenbaeva made a documentary about female self-immolation sponsored by the Communist party itself. She claimed in 1995 that there were 300 cases in 1990",
+      "pdf_page": 41,
+      "printed_page": null,
+      "section": "Suicide (footnote 258)",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f33",
+      "era": "late-soviet",
+      "topic": "parliament",
+      "date": null,
+      "claim": "Women held about 35 percent of seats in the Supreme Soviet of the Uzbek SSR under a Soviet quota, which was abolished in the 1980s.",
+      "source_id": "uz-jica-2005",
+      "passage": "The abolition of a quota system for women in the 1980s produced a sharp decline in the number of women in Parliament and other decision-making positions. Women accounted for 35 percent of members in the Supreme Soviet of Uzbek SSR.",
+      "pdf_page": 38,
+      "printed_page": "36",
+      "section": "D. Political Participation",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f34",
+      "era": "independence",
+      "topic": "parliament",
+      "date": "2002",
+      "claim": "By 2002 women were only 9.9 percent of members of the Oliy Majlis.",
+      "source_id": "uz-jica-2005",
+      "passage": "By contrast they accounted for only 9,9 percent of parliamentarians in the Oliy Majlis in 2002.",
+      "pdf_page": 38,
+      "printed_page": "36",
+      "section": "D. Political Participation",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f35",
+      "era": "independence",
+      "topic": "tradition",
+      "date": null,
+      "claim": "After 1991, official ideology promoted an imagined pre-revolutionary past in which women belonged in the private sphere.",
+      "source_id": "uz-hrw-2001",
+      "passage": "Social scientists have noted that “one of the more fully elaborated and vigorously promulgated components of Uzbekistan’s new national ideology is an imagined pre-revolutionary past in which the restriction of women to the private sphere supposedly enriched the lives of women and the entire nation.”",
+      "pdf_page": 8,
+      "printed_page": null,
+      "section": "Post-independence Uzbekistan",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f36",
+      "era": "independence",
+      "topic": "politics",
+      "date": "1995",
+      "claim": "A 1995 presidential decree gave the national Women's Committee official government posts and made its chairwoman a deputy prime minister.",
+      "source_id": "uz-hrw-2001",
+      "passage": "A 1995 presidential decree, on “Measures to Increase the Role of Women in State and Society,” gave representatives of the national Women's Committee, heirs of the Soviet Women's Committee, official government posts.26 According to the decree, the chairwoman of the national Women's Committee serves as deputy prime minister",
+      "pdf_page": 9,
+      "printed_page": null,
+      "section": "Post-independence Uzbekistan",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f37",
+      "era": "independence",
+      "topic": "dress",
+      "date": "1998",
+      "claim": "The 1998 Law on Religion sharply restricted unregulated religious practice and banned 'religious dress' in public.",
+      "source_id": "uz-hrw-2001",
+      "passage": "Reacting to a perceived political challenge from independent Islam, the state passed a 1998 Law on Religion that sharply restricted all forms of religious practice not regulated by the state, and forbade the wearing of “religious dress” in public.",
+      "pdf_page": 8,
+      "printed_page": null,
+      "section": "Post-independence Uzbekistan",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f38",
+      "era": "independence",
+      "topic": "marriage-age",
+      "date": null,
+      "claim": "In the 1990s the legal minimum marriage age was 17 for girls and 18 for boys, while the average age at marriage for girls fell.",
+      "source_id": "uz-hrw-2001",
+      "passage": "The past decade has seen the average marriage age, particularly for girls, decline, although the law sets the minimum age of marriage for girls at seventeen, and for boys at eighteen.",
+      "pdf_page": 9,
+      "printed_page": null,
+      "section": "Women’s Status in the Family and Society",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f39",
+      "era": "independence",
+      "topic": "education",
+      "date": "1997",
+      "claim": "Women's share of higher-education students fell from 41 percent in 1991 to 37 percent in 1997.",
+      "source_id": "uz-hrw-2001",
+      "passage": "Women made up fully half of the population, and 41 percent of students enrolled in higher educational institutions in 1991. By 1997, that figure had dropped to 37 percent.",
+      "pdf_page": 10,
+      "printed_page": null,
+      "section": "Women’s Status in the Family and Society",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f40",
+      "era": "independence",
+      "topic": "labor",
+      "date": null,
+      "claim": "In the post-Soviet transition women were more at risk of poverty than men and made up 63 percent of the unemployed.",
+      "source_id": "uz-jica-2005",
+      "passage": "As a result, women in Uzbekistan are more at risk of poverty than men, particularly if women are divorced, widowed, unmarried mothers or have large families. The unemployment rate for women is higher than that of men (with women accounting for 63 percent of unemployed).",
+      "pdf_page": 4,
+      "printed_page": "2",
+      "section": "Executive Summary",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f41",
+      "era": "independence",
+      "topic": "domestic-violence",
+      "date": null,
+      "claim": "Human Rights Watch found in 2000-2001 that officials, on central orders, pushed abused wives to reconcile in order to keep divorce statistics low.",
+      "source_id": "uz-hrw-2001",
+      "passage": "Instead, local authorities, under orders from central government officials, attempt to reconcile married couples, often sacrificing the women’s safety for low divorce statistics.",
+      "pdf_page": 3,
+      "printed_page": null,
+      "section": "Summary",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f42",
+      "era": "independence",
+      "topic": "sterilization",
+      "date": "1999",
+      "claim": "According to journalist Natalia Antelava, a systematic forced-sterilization program had affected tens of thousands of women since 1999.",
+      "source_id": "uz-rferl-sterilization-2013",
+      "passage": "Since 1999, Uzbekistan's ongoing and systematic forced-sterilization program has affected tens of thousands of women, Antelava added.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "paragraph": "11 (counted from top of page)"
+    },
+    {
+      "id": "uz-f43",
+      "era": "independence",
+      "topic": "sterilization",
+      "date": null,
+      "claim": "Poorer women and women from ethnic minorities were the most likely to be sterilized, Antelava reported.",
+      "source_id": "uz-rferl-sterilization-2013",
+      "passage": "She said that women with lower socioeconomic status and representatives of ethnic minorities were the most likely to be sterilized.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "paragraph": "5 (counted from top of page)"
+    },
+    {
+      "id": "uz-f44",
+      "era": "today",
+      "topic": "sterilization",
+      "date": "2015-11-24",
+      "claim": "In 2015 the CEDAW Committee voiced concern at the stark rise in sterilization as contraception and at allegations of forced sterilization.",
+      "source_id": "uz-cedaw-co-2015",
+      "passage": "The stark increase in the use of sterilization as a method of contraception, owing to the unavailability and/or inaccessibility of non -irreversible methods of contraception, and allegations of forced sterilization;",
+      "pdf_page": 8,
+      "printed_page": null,
+      "section": "Health",
+      "paragraph": "27(a)"
+    },
+    {
+      "id": "uz-f45",
+      "era": "today",
+      "topic": "labor",
+      "date": "2015",
+      "claim": "In fall 2015 officials forced Firuza, a 47-year-old grandmother in Turtkul, Karakalpakstan, to harvest cotton for several weeks.",
+      "source_id": "uz-hrw-cotton-2017",
+      "passage": "For several weeks in the fall of 2015, government officials forced Firuza, a 47-year-old grandmother, to harvest cotton in Turtkul, a district in Uzbekistan’s most western region, the autonomous Republic of Karakalpakstan.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Summary",
+      "paragraph": "4"
+    },
+    {
+      "id": "uz-f46",
+      "era": "today",
+      "topic": "labor",
+      "date": null,
+      "claim": "Pregnant women were not exempted from forced cotton picking in 2015-2016.",
+      "source_id": "uz-hrw-cotton-2017",
+      "passage": "Several people emphasized that pregnant women or people who became ill while picking were not exempted from cotton picking.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Involuntary Labor",
+      "paragraph": "4"
+    },
+    {
+      "id": "uz-f47",
+      "era": "today",
+      "topic": "activism",
+      "date": "2017-03-01",
+      "claim": "Elena Urlaeva was the only Uzbek-German Forum monitor working openly in 2016 and faced surveillance, harassment and arbitrary detentions.",
+      "source_id": "uz-hrw-cotton-2017",
+      "passage": "In 2016 only one Uzbek-German Forum monitor, Elena Urlaeva, continued to work openly, and she was subjected to surveillance, harassment, arbitrary detentions and other abuses. On March 1, 2017, police again detained Urlaeva.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Threats and Reprisals Against Human Rights Defenders",
+      "paragraph": "3"
+    },
+    {
+      "id": "uz-f48",
+      "era": "today",
+      "topic": "labor",
+      "date": "2022-03-01",
+      "claim": "In 2022 the CEDAW Committee still noted reports of forced labor and exploitation of women in the cotton harvest.",
+      "source_id": "uz-cedaw-co-2022",
+      "passage": "Reports, despite the criminalization of forced labour, of forced labour and exploitation of women during the cotton harvest season;",
+      "pdf_page": 8,
+      "printed_page": null,
+      "section": "Trafficking in women and exploitation of prostitution",
+      "paragraph": "23(a)"
+    },
+    {
+      "id": "uz-f49",
+      "era": "today",
+      "topic": "harassment",
+      "date": "2019-09-02",
+      "claim": "Uzbekistan's 2019 law 'On protection of women from harassment and abuse' aims to protect women from all forms of harassment and abuse.",
+      "source_id": "uz-lex-2019-law",
+      "passage": "The purpose of this Law is to regulate relations in the sphere of protection of women from all forms of harassment and abuse.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Article 1. The purpose of this Law",
+      "paragraph": "Art. 1, para. 1"
+    },
+    {
+      "id": "uz-f50",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": null,
+      "claim": "Under the law, police must issue a protection order within 24 hours of finding harassment or abuse, valid for up to 30 days.",
+      "source_id": "uz-lex-2019-law",
+      "passage": "A protection order shall be issued within 24 hours from the moment, when an official of the internal affairs body responsible for individual prevention of harassment and abuse in the relevant territory reveals the fact of harassment and abuse or the threat thereof, for up to thirty days and shall come into force from the moment of its issuance.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Article 23. Issuance of a protection order",
+      "paragraph": "Art. 23, para. 4"
+    },
+    {
+      "id": "uz-f51",
+      "era": "today",
+      "topic": "marriage-age",
+      "date": "2019",
+      "claim": "In 2019 Uzbekistan amended article 15 of the Family Code to set the minimum marriage age at 18 for both women and men.",
+      "source_id": "uz-cedaw-co-2022",
+      "passage": "The amendment to article 15 of the Family Code, establishing the minimum age of marriage at 18 years for both women and men, in 2019;",
+      "pdf_page": 2,
+      "printed_page": null,
+      "section": "Positive Aspects",
+      "paragraph": "4(e)"
+    },
+    {
+      "id": "uz-f52",
+      "era": "today",
+      "topic": "marriage-age",
+      "date": null,
+      "claim": "An exception still lets local governors (khokims) allow marriage at 17 in cases such as pregnancy or childbirth.",
+      "source_id": "uz-cedaw-co-2022",
+      "passage": "The fact that, in exceptional circumstances such as pregnancy or childbirth, the khokim (local government) can authorize marriages at 17 years of age;",
+      "pdf_page": 15,
+      "printed_page": null,
+      "section": "Marriage and family relations",
+      "paragraph": "41(a)"
+    },
+    {
+      "id": "uz-f53",
+      "era": "today",
+      "topic": "parliament",
+      "date": "2019",
+      "claim": "The 2019 Electoral Code required at least 30 percent women among candidates nominated for national elections.",
+      "source_id": "uz-cedaw-co-2022",
+      "passage": "The Electoral Code, establishing a minimum quota of 30 per cent for the women candidates nominated for national elections, in 2019.",
+      "pdf_page": 2,
+      "printed_page": null,
+      "section": "Positive Aspects",
+      "paragraph": "4(f)"
+    },
+    {
+      "id": "uz-f54",
+      "era": "today",
+      "topic": "parliament",
+      "date": "2019",
+      "claim": "In the 2019 elections, 41.3 percent of candidates to the Legislative Chamber were women.",
+      "source_id": "uz-cedaw-co-2022",
+      "passage": "The Committee notes with appreciation that, in the 2019 elections, 41.3 per cent of candidates to the Legislative Chamber were women.",
+      "pdf_page": 8,
+      "printed_page": null,
+      "section": "Participation in political and public life",
+      "paragraph": "25"
+    },
+    {
+      "id": "uz-f55",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2022-03-01",
+      "claim": "As of 2022, domestic violence had no legal definition or specific criminal provision, a gap the CEDAW Committee criticized.",
+      "source_id": "uz-cedaw-co-2022",
+      "passage": "The absence of a legal definition and a provision specifically criminalizing domestic violence in the Law on Protection of Women from Harassment and Violence, and the weak enforcement and monitoring of the implementation of the law;",
+      "pdf_page": 6,
+      "printed_page": null,
+      "section": "Gender-based violence against women",
+      "paragraph": "21(a)"
+    },
+    {
+      "id": "uz-f56",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2023-04-06",
+      "claim": "On 6 April 2023 the Senate unanimously adopted amendments to the Criminal and Administrative Codes criminalizing domestic violence.",
+      "source_id": "uz-amnesty-dv-2023",
+      "passage": "On 6 April, the Senate of Oliy Majlisi of Uzbekistan unanimously adopted a package of amendments to the country’s Criminal and Administrative Codes, which criminalize domestic violence and provide women and children with additional protection mechanisms.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Background",
+      "paragraph": "9 (counted from top of page)"
+    },
+    {
+      "id": "uz-f57",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2021",
+      "claim": "From January to November 2021 almost 36,000 cases of violence against women were reported, including more than 12,000 of physical violence.",
+      "source_id": "uz-amnesty-dv-2023",
+      "passage": "From January to November 2021, almost 36,000 cases of violence towards women were reported, including more than 12,000 cases of physical violence.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Background",
+      "paragraph": "11 (counted from top of page)"
+    },
+    {
+      "id": "uz-f58",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2025-03",
+      "claim": "A UNDP analysis found 56.8 percent of 882 criminal domestic violence cases heard in 2023-2024 were dismissed after reconciliation.",
+      "source_id": "uz-hrw-dv-dec2026",
+      "passage": "According to a March 2025 UN Development Programme analysis, 56.8 percent of 882 criminal domestic violence cases considered in court in 2023 and 2024 were dismissed following reconciliation.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Reconciliation, Repeated Violence, and Barriers to Legal Protection",
+      "paragraph": "34 (counted from top of page)"
+    },
+    {
+      "id": "uz-f59",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2026",
+      "claim": "The government reported protection orders for 133,769 women and children in the first nine months of 2026, over 80 percent for family violence.",
+      "source_id": "uz-hrw-dv-dec2026",
+      "passage": "In its letter, the Uzbek government stated that 133,769 women and children received protection orders in the first nine months of 2026, over 80 percent of them issued in cases of family violence.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Protection Orders",
+      "paragraph": "44 (counted from top of page)"
+    },
+    {
+      "id": "uz-f60",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2026",
+      "claim": "By official data, Uzbekistan has 14 regional government shelters with 400 beds, 194 emergency rooms with 776 places, and 208 Inson Centers.",
+      "source_id": "uz-hrw-dv-dec2026",
+      "passage": "According to state-provided data, Uzbekistan has 14 regional government run shelters providing 400 beds, 194 primary-assistance rooms providing 776 places for short-term emergency accommodation, and 208 Inson Centers.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Barriers to Accessing Support Services",
+      "paragraph": "54 (counted from top of page)"
+    },
+    {
+      "id": "uz-f61",
+      "era": "today",
+      "topic": "parliament",
+      "date": "2024-10-27",
+      "claim": "For the 2024 elections the candidate quota for women was raised from 30 to 40 percent, with at least two women in every five list places.",
+      "source_id": "uz-odihr-2024",
+      "passage": "Positively, the gender quota for candidate lists was increased from 30 to 40 per cent, requiring the placement of at least two women among every five candidates on the party lists.",
+      "pdf_page": 9,
+      "printed_page": "7",
+      "section": "IV. Legal Framework and Electoral System",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f62",
+      "era": "today",
+      "topic": "parliament",
+      "date": "2024-10-27",
+      "claim": "In October 2024 women won 57 of 150 seats in the Legislative Chamber; all regional governors were men.",
+      "source_id": "uz-odihr-2024",
+      "passage": "All regional governors (hokims) are men.18 Women were elected to hold 57 of the 150 seats in the new Legislative Chamber.",
+      "pdf_page": 8,
+      "printed_page": "6",
+      "section": "III. Background and Political Context",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f63",
+      "era": "today",
+      "topic": "parliament",
+      "date": "2024",
+      "claim": "Before the 2024 elections women held 48 of 150 lower-house seats and 21 of 100 Senate seats, and the Senate chair was a woman.",
+      "source_id": "uz-odihr-2024",
+      "passage": "Women held 48 of the 150 seats in the outgoing Legislative Chamber and 21 out of 100 members in the Senate. Furthermore, at the time of the elections, the Chairperson of the Senate, one of seven Deputy Speakers of the outgoing Legislative Chamber, and one of four Deputy Prime Ministers were women.",
+      "pdf_page": 8,
+      "printed_page": "6",
+      "section": "III. Background and Political Context",
+      "paragraph": null
+    },
+    {
+      "id": "uz-f64",
+      "era": "today",
+      "topic": "marriage-age",
+      "date": "2021",
+      "claim": "A study recorded 1,496 births to girls under 18 in 2021, a 56 percent increase on 2020.",
+      "source_id": "uz-diplomat-early-marriage-2024",
+      "passage": "Liliya Achilova and Khurshida Saydivaliyeva’s study on early marriage and births, published by Society, Gender and Family in Central Asia, reported 1,496 births among girls under 18 in 2021, a 56 percent increase compared to 2020.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "paragraph": "6 (counted from top of page)"
+    },
+    {
+      "id": "uz-f65",
+      "era": "today",
+      "topic": "marriage-age",
+      "date": "2021",
+      "claim": "In a 2021 survey of 250 girls who married or gave birth early, 70 percent said their parents were responsible for the marriage.",
+      "source_id": "uz-diplomat-early-marriage-2024",
+      "passage": "A 2021 study by the Mahalla and Family Research Institute surveyed 250 teenage girls who married or gave birth early. Among the respondents, 70 percent indicated that their parents were responsible for their marriages, while only a quarter married for love.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "paragraph": "16 (counted from top of page)"
+    },
+    {
+      "id": "uz-f66",
+      "era": "today",
+      "topic": "polygamy",
+      "date": null,
+      "claim": "Polygamy, though banned, is reported to be rising; its scale is unknown, with some estimates in the hundreds of thousands.",
+      "source_id": "uz-diplomat-early-marriage-2024",
+      "passage": "Polygamy is also on the rise. While the exact number of polygamous marriages remains unknown, some report it to be in the hundreds of thousands.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "paragraph": "23 (counted from top of page)"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1905",
+      "event": "Muslim women's councils on women's rights in the Russian Empire (to 1917)",
+      "fact_ids": [
+        "uz-f06"
+      ]
+    },
+    {
+      "date": "1919",
+      "event": "Communist Party Women's Departments (Zhenotdel) set up in Central Asia",
+      "fact_ids": [
+        "uz-f08"
+      ]
+    },
+    {
+      "date": "1924",
+      "event": "Saodat Shamsieva unveils by her own choice in Fergana",
+      "fact_ids": [
+        "uz-f10"
+      ]
+    },
+    {
+      "date": "1926-03-08",
+      "event": "Bashorat Jalilova calls on women to unveil: 'an end to slavery'",
+      "fact_ids": [
+        "uz-f09"
+      ]
+    },
+    {
+      "date": "1927-03-08",
+      "event": "Hujum launched on International Women's Day",
+      "fact_ids": [
+        "uz-f12",
+        "uz-f13"
+      ]
+    },
+    {
+      "date": "1928",
+      "event": "Actress Tursunoy Saidazimova killed by her husband for unveiling",
+      "fact_ids": [
+        "uz-f21"
+      ]
+    },
+    {
+      "date": "1928-10",
+      "event": "Killing of unveiled women classified as terrorism",
+      "fact_ids": [
+        "uz-f17"
+      ]
+    },
+    {
+      "date": "1989",
+      "event": "Documentary on women's self-immolation as glasnost opens debate",
+      "fact_ids": [
+        "uz-f32",
+        "uz-f31"
+      ]
+    },
+    {
+      "date": "1995",
+      "event": "Decree makes Women's Committee chair a deputy prime minister",
+      "fact_ids": [
+        "uz-f36"
+      ]
+    },
+    {
+      "date": "1998",
+      "event": "Law on Religion bans religious dress in public",
+      "fact_ids": [
+        "uz-f37"
+      ]
+    },
+    {
+      "date": "1999",
+      "event": "Start of forced-sterilization program, according to Antelava",
+      "fact_ids": [
+        "uz-f42"
+      ]
+    },
+    {
+      "date": "2015-11-24",
+      "event": "CEDAW raises alarm over sterilization",
+      "fact_ids": [
+        "uz-f44"
+      ]
+    },
+    {
+      "date": "2019-09-02",
+      "event": "Law on protection of women from harassment and abuse",
+      "fact_ids": [
+        "uz-f49"
+      ]
+    },
+    {
+      "date": "2019",
+      "event": "Marriage age raised to 18 for women; 30% candidate quota",
+      "fact_ids": [
+        "uz-f51",
+        "uz-f53"
+      ]
+    },
+    {
+      "date": "2023-04-06",
+      "event": "Senate adopts law criminalizing domestic violence",
+      "fact_ids": [
+        "uz-f56"
+      ]
+    },
+    {
+      "date": "2024-10-27",
+      "event": "Elections under a 40% quota; women win 57 of 150 seats",
+      "fact_ids": [
+        "uz-f61",
+        "uz-f62"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Tursunoy Saidazimova",
+      "dates": "1911-1928",
+      "summary": "A professional theater actress who removed her paranji during the hujum. She was killed by her husband in 1928, at 17, because she had unveiled. After her death, theater director Muhyiddin Qoriyakubov vowed to train a hundred more like her.",
+      "fact_ids": [
+        "uz-f21"
+      ]
+    },
+    {
+      "name": "Saodat Shamsieva",
+      "dates": "born 1908",
+      "summary": "An activist from Khorezm who studied at a Tatar school and saw Uzbek girls leave school once they were veiled. She unveiled by her own choice in Fergana in 1924, before the official campaign, and later edited a women's magazine.",
+      "fact_ids": [
+        "uz-f07",
+        "uz-f10"
+      ]
+    },
+    {
+      "name": "Bashorat Jalilova",
+      "dates": "active 1920s",
+      "summary": "An Uzbek woman activist who, on 8 March 1926, a year before the official hujum, urged women to throw off the paranji, calling for 'an end to slavery.'",
+      "fact_ids": [
+        "uz-f09"
+      ]
+    },
+    {
+      "name": "Elena Urlaeva",
+      "dates": "active 2010s",
+      "summary": "Head of the Human Rights Alliance of Uzbekistan and a monitor of forced labor in the cotton harvest. In 2016 she was the only Uzbek-German Forum monitor working openly, and she was detained repeatedly and held in a psychiatric hospital.",
+      "fact_ids": [
+        "uz-f47"
+      ]
+    }
+  ],
+  "then_and_now": [
+    {
+      "theme": "marriage age",
+      "then_fact_ids": [
+        "uz-f02",
+        "uz-f38"
+      ],
+      "now_fact_ids": [
+        "uz-f51",
+        "uz-f52",
+        "uz-f64"
+      ],
+      "note": "Child marriage was common before Soviet rule; in the 1990s the legal age for girls was 17. Since 2019 it is 18 for both sexes, but unregistered religious marriages of minors continue."
+    },
+    {
+      "theme": "women in the legislature",
+      "then_fact_ids": [
+        "uz-f33",
+        "uz-f34"
+      ],
+      "now_fact_ids": [
+        "uz-f53",
+        "uz-f61",
+        "uz-f62"
+      ],
+      "note": "A Soviet quota gave women about a third of seats; after it ended, women fell to under 10 percent by 2002. New quotas (30% in 2019, 40% in 2024) brought women to 57 of 150 seats."
+    },
+    {
+      "theme": "the veil and the state",
+      "then_fact_ids": [
+        "uz-f12",
+        "uz-f17"
+      ],
+      "now_fact_ids": [
+        "uz-f37"
+      ],
+      "note": "In 1927 the state pushed women to unveil; in 1998 it banned 'religious dress' in public. Both times the state, not women themselves, set the rules on dress."
+    },
+    {
+      "theme": "forced labor in cotton",
+      "then_fact_ids": [
+        "uz-f29"
+      ],
+      "now_fact_ids": [
+        "uz-f45",
+        "uz-f48"
+      ],
+      "note": "Soviet labor policy brought women into paid work with benefits; after independence women were coerced into unpaid cotton work under threat of losing child benefits."
+    }
+  ],
+  "data_points": [
+    {
+      "indicator": "Women's share of members of the Supreme Soviet of the Uzbek SSR",
+      "year": 1985,
+      "value": 35,
+      "unit": "percent (JICA text gives 35%; its table lists 183 of 510 seats for 1985)",
+      "fact_id": "uz-f33"
+    },
+    {
+      "indicator": "Women's share of members of the Oliy Majlis",
+      "year": 2002,
+      "value": 9.9,
+      "unit": "percent",
+      "fact_id": "uz-f34"
+    },
+    {
+      "indicator": "Women in the Legislative Chamber after elections",
+      "year": 2024,
+      "value": 57,
+      "unit": "seats of 150",
+      "fact_id": "uz-f62"
+    },
+    {
+      "indicator": "Women among candidates to the Legislative Chamber",
+      "year": 2019,
+      "value": 41.3,
+      "unit": "percent",
+      "fact_id": "uz-f54"
+    },
+    {
+      "indicator": "Women's share of higher-education students",
+      "year": 1991,
+      "value": 41,
+      "unit": "percent",
+      "fact_id": "uz-f39"
+    },
+    {
+      "indicator": "Women's share of higher-education students",
+      "year": 1997,
+      "value": 37,
+      "unit": "percent",
+      "fact_id": "uz-f39"
+    },
+    {
+      "indicator": "Reported cases of violence against women (Jan-Nov)",
+      "year": 2021,
+      "value": 36000,
+      "unit": "cases (approx.)",
+      "fact_id": "uz-f57"
+    },
+    {
+      "indicator": "Criminal domestic violence cases dismissed after reconciliation (2023-2024)",
+      "year": 2024,
+      "value": 56.8,
+      "unit": "percent of 882 cases",
+      "fact_id": "uz-f58"
+    },
+    {
+      "indicator": "Women and children given protection orders (first nine months)",
+      "year": 2026,
+      "value": 133769,
+      "unit": "people",
+      "fact_id": "uz-f59"
+    },
+    {
+      "indicator": "Births to girls under 18",
+      "year": 2021,
+      "value": 1496,
+      "unit": "births",
+      "fact_id": "uz-f64"
+    }
+  ],
+  "disagreements": [
+    {
+      "note": "Death toll of the hujum violence is uncertain: Han cites an estimate (from Kamp) of at least 2,000 women murdered, while the Davis Center exhibit says hundreds were killed and thousands attacked in the first years. Treat all figures as estimates.",
+      "fact_ids": [
+        "uz-f18",
+        "uz-f19"
+      ]
+    },
+    {
+      "note": "Historians interpret the hujum differently: Northrop as colonial intervention met by resistance, Kamp as an internal Uzbek conflict over reform; Han stresses local women's support.",
+      "fact_ids": [
+        "uz-f22"
+      ]
+    },
+    {
+      "note": "The scale of forced sterilization ('tens of thousands since 1999') is the estimate of journalist Natalia Antelava based on testimony; CEDAW (2015) refers to 'allegations' of forced sterilization rather than confirmed figures.",
+      "fact_ids": [
+        "uz-f42",
+        "uz-f44"
+      ]
+    },
+    {
+      "note": "The number of polygamous marriages is unknown; 'hundreds of thousands' is an unattributed estimate reported by The Diplomat.",
+      "fact_ids": [
+        "uz-f66"
+      ]
+    },
+    {
+      "note": "JICA's text says women held 35 percent of Supreme Soviet seats, while its table shows 183 of 510 (about 36 percent) for 1985. The 300 self-immolations in 1990 is filmmaker Roza Mergenbaeva's own claim, reported second-hand.",
+      "fact_ids": [
+        "uz-f33",
+        "uz-f32"
+      ]
+    }
+  ],
+  "dropped_leads": [
+    {
+      "lead": "Nurkhon Yuldashkhojayeva, dancer killed in 1929",
+      "why": "Only Wikipedia and its mirrors found; no fetchable scholarly or press source. Tursunoy Saidazimova (sourced in Han 2025) used instead."
+    },
+    {
+      "lead": "Marianne Kamp, The New Woman in Uzbekistan (2006), full text",
+      "why": "No open-access version found (only paid platforms and library catalogs); cited only via quotations in Han 2025 and HRW 2001."
+    },
+    {
+      "lead": "Douglas Northrop, Veiled Empire (2004), full text",
+      "why": "No open-access copy found; used only as summarized by Han 2025 and Keller."
+    },
+    {
+      "lead": "Kamp, 'Femicide as Terrorism' chapter (Project MUSE excerpt) with a 2,500 murders estimate",
+      "why": "MUSE PDF blocked (403) to the fetch script; figure only seen in a search snippet, so not used."
+    },
+    {
+      "lead": "Library of Congress country study, Uzbekistan (1996/1997)",
+      "why": "loc.gov behind a bot challenge and countrystudies.us timed out; not fetched."
+    },
+    {
+      "lead": "ADB Uzbekistan Country Gender Assessment Update (2018)",
+      "why": "PDF download refused (403); not fetched."
+    },
+    {
+      "lead": "Original BBC (Antelava, April 2012) story and full Open Society Foundations sterilization report (2013)",
+      "why": "Not fetched; the OSF item available was a messy event transcript, deleted. Sterilization covered via RFE/RL (2013) and CEDAW (2015)."
+    },
+    {
+      "lead": "Pre-Soviet specifics for the Bukhara emirate and Khiva/Kokand khanates, adat vs sharia, and kalym amounts",
+      "why": "No fetchable Uzbekistan-specific source found in time; pre-Soviet era rests on general statements in Han, Keller and HRW 2001."
+    },
+    {
+      "lead": "Women in Soviet-era cotton fields and the 1980s self-immolation debate (CEU thesis by G. Ataeva, 2023)",
+      "why": "Repository blocked the download; late-Soviet cotton labor of women is therefore thin."
+    },
+    {
+      "lead": "Signing date and article numbers of the April 2023 domestic violence law; origin of the 30% quota in 2004",
+      "why": "Only the Senate adoption (Amnesty) and 2019 Electoral Code quota (CEDAW) confirmed from saved text; 2004 date seen only in search snippets."
+    },
+    {
+      "lead": "Kyoto University CIAS discussion papers on unveiling",
+      "why": "Repository returned 403 Forbidden."
+    }
+  ]
+}

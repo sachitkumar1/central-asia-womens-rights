@@ -1,0 +1,617 @@
+{
+  "path": "/turkmenistan",
+  "title": "Turkmenistan",
+  "country": "tm",
+  "description": "No veil, a bride price that went underground, and unwritten rules on how women drive and dress: the history of women's rights in Turkmenistan, fully sourced.",
+  "sections": [
+    {
+      "id": "hero",
+      "kind": "hero",
+      "title": "Turkmenistan",
+      "content_note": "This chapter mentions domestic violence and forced medical examinations.",
+      "blocks": [
+        {
+          "type": "lede",
+          "text": "Turkmen women never wore the veil, yet custom gave them few rights. Today Turkmenistan has no law on domestic violence, and many rules on how women drive and dress are never written down.",
+          "facts": [
+            "tm-f01",
+            "tm-f13",
+            "tm-f59",
+            "tm-f95"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "before-1917",
+      "kind": "era",
+      "era": "pre-soviet",
+      "dateline": "Before 1917",
+      "title": "No veil, no inheritance",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Turkmen women never wore the veil or lived in strict seclusion. They had many specialized skills and crafts tied to the household. Women rarely held political power, but in the 1800s a few became influential leaders.",
+          "facts": [
+            "tm-f01",
+            "tm-f02",
+            "tm-f03"
+          ]
+        },
+        {
+          "type": "image",
+          "image": "met-turkmen-chyrpy",
+          "layout": "inset"
+        },
+        {
+          "type": "quote",
+          "quote": "tm-q01",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "Outsiders often took the lack of a veil as a sign of equality. The historian Adrienne Edgar disagrees. Turkmen life ran mainly on adat, an unwritten customary law, more than on Islamic law. Women were generally shut out of inheriting property, and a daughter was lost to her family when she married, since her children belonged to her husband's line.",
+          "facts": [
+            "tm-f13",
+            "tm-f04",
+            "tm-f06",
+            "tm-f07"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A new bride had to avoid all direct contact with in-laws older than her husband. In their presence she covered her mouth with the end of her headscarf and did not speak or eat. A woman might be married for a lifetime and never speak directly to her father-in-law.",
+          "facts": [
+            "tm-f08",
+            "tm-f09"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Marriage turned on galing, a payment from the groom's family to the bride's relatives. No marriage was valid without it. Polygamy was relatively rare, and it was unheard of for a woman to start a divorce.",
+          "facts": [
+            "tm-f10",
+            "tm-f11",
+            "tm-f12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "early-soviet",
+      "kind": "era",
+      "era": "early-soviet",
+      "dateline": "1917-1930s",
+      "title": "Reform by law, not by unveiling",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "With no veil to remove, the party's women's department, the Zhenotdel, focused on changing family law. In 1927 it was told to launch a hujum like the one in Uzbekistan, but little happened. There were no mass burnings of headscarves, and the shift from new laws to direct action never came.",
+          "facts": [
+            "tm-f14",
+            "tm-f16",
+            "tm-f17",
+            "tm-f15"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "tm-q03",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "A January 1923 decree had already banned bride price across Turkestan. In 1926 delegates in Farap simply declared they would keep giving and receiving it, as their ancestors had. A Turkmen law of October 1926 banned polygamy and set the marriage age at 16 for girls and 18 for boys, but it took a softer line on galing than Uzbekistan, which had banned it outright that July.",
+          "facts": [
+            "tm-f18",
+            "tm-f19",
+            "tm-f20",
+            "tm-f21"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A 1928 law made galing a crime punishable by up to three years in prison, along with garshlik, the exchange of brides between two families. Courts heard 162 such cases in the first half of 1928, and 1,127 cases of customary crimes in the first seven months of 1929.",
+          "facts": [
+            "tm-f22",
+            "tm-f23",
+            "tm-f24"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "tm-q05"
+        },
+        {
+          "type": "p",
+          "text": "Divorce became a battleground. Women's petitions cited polygamy, abuse and beatings. But the opponents of divorce won. From 1926, divorces among Turkmen had to go through the courts, at a time when women elsewhere in the Soviet Union could end a marriage more freely. With no full statistics, it is hard to know how many women sought one.",
+          "facts": [
+            "tm-f28",
+            "tm-f26",
+            "tm-f27",
+            "tm-f29"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Language was another barrier. Most Zhenotdel workers were European women who could not talk with the mostly non-Russian-speaking Turkmen.",
+          "facts": [
+            "tm-f25"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "late-soviet",
+      "kind": "era",
+      "era": "late-soviet",
+      "dateline": "1940s-1991",
+      "title": "Schools, jobs and a hidden price",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "By 1991, Soviet figures showed literacy as nearly universal. In 1989, 65.1 percent of people aged 15 and older had finished secondary school. Women were 41.7 percent of the workforce that year, about the same as in 1970, and nearly half of all trained specialists.",
+          "facts": [
+            "tm-f31",
+            "tm-f32",
+            "tm-f33",
+            "tm-f34"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Many women took jobs out of economic need, which loosened some family customs and raised the divorce rate. Galing never disappeared. It went underground and kept validating Turkmen marriages throughout the Soviet era.",
+          "facts": [
+            "tm-f35",
+            "tm-f30"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "independence",
+      "kind": "era",
+      "era": "independence",
+      "dateline": "The 1990s",
+      "title": "Motherhood as state policy",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After independence in 1991, old gender stereotypes came back, a group of women's rights organizations reported. Parents who once sent daughters to university could no longer afford the bribes needed for admission. Compulsory schooling was cut from 11 years to nine, and deep cuts in health and education left thousands of women without work.",
+          "facts": [
+            "tm-f40",
+            "tm-f41",
+            "tm-f45",
+            "tm-f44"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "tm-q07",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "A bride's family might ask huge sums for her hand. In 1996 parliament created a state award for women, the Order of Gurbansoltan-eje. The only women's group the government pointed to had strong ties to the state, and a 2003 law made all unregistered activity a crime.",
+          "facts": [
+            "tm-f36",
+            "tm-f38",
+            "tm-f47",
+            "tm-f48"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Relatives of prisoners who disappeared, most of them women, waited years for any word of their husbands, brothers, fathers and sons. In 2014 a UN committee found that Tatiana Shikhmuradova had suffered torture and ill-treatment through the anguish of her husband's disappearance.",
+          "facts": [
+            "tm-f49",
+            "tm-f50"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "tm-q08"
+        }
+      ]
+    },
+    {
+      "id": "then-now",
+      "kind": "then-now",
+      "dateline": "Then and now",
+      "title": "Written rules, unwritten rules",
+      "blocks": [
+        {
+          "type": "then-now",
+          "theme": "How the state shapes women's lives",
+          "then": {
+            "label": "1920s",
+            "text": "Officials changed women's lives through written laws on bride price, marriage age and polygamy.",
+            "facts": [
+              "tm-f20",
+              "tm-f22"
+            ]
+          },
+          "now": {
+            "label": "2020s",
+            "text": "Rules that keep most women from driving are enforced although no formal ban was ever published.",
+            "facts": [
+              "tm-f95",
+              "tm-f96"
+            ]
+          }
+        },
+        {
+          "type": "then-now",
+          "theme": "Women in parliament",
+          "then": {
+            "label": "2012",
+            "text": "Women held 17 percent of the seats in parliament.",
+            "facts": [
+              "tm-f77"
+            ]
+          },
+          "now": {
+            "label": "2024",
+            "text": "Women held 24.8 percent of the lower house, and a woman was Speaker.",
+            "facts": [
+              "tm-f78",
+              "tm-f80"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "today",
+      "kind": "era",
+      "era": "today",
+      "dateline": "2000-now",
+      "title": "Rules no one writes down",
+      "content_note": "This section mentions domestic violence and forced virginity examinations.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Turkmenistan ratified the UN women's rights convention, CEDAW, in 1997, and a 2015 law grants women and men equal rights. A UN committee notes that the law does not cover direct and indirect discrimination. In 2026 the country still had no law on domestic violence.",
+          "facts": [
+            "tm-f54",
+            "tm-f52",
+            "tm-f53",
+            "tm-f59"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Information is hard to come by, because the country stays closed to outside scrutiny. A 2020 survey run with UNFPA found that 12 percent of women had suffered physical or sexual abuse by a husband or partner. A local health writer called some of its numbers \"questionable.\" In a 2019 survey, 58.4 percent of women aged 15 to 49 said a husband could be justified in hitting his wife.",
+          "facts": [
+            "tm-f51",
+            "tm-f60",
+            "tm-f61",
+            "tm-f66",
+            "tm-f67"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "tm-q09",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "Many restrictions are never written down. In December 2017 traffic police began stopping women drivers and impounding their cars, though there was no official policy. Sources date the campaign differently, from late 2017 to early 2019. Women who went to court lost. In October 2020 about 100 women rallied in Lebap to demand their licenses, and from 1 December 2020 the curbs were quietly lifted.",
+          "facts": [
+            "tm-f88",
+            "tm-f89",
+            "tm-f90",
+            "tm-f92",
+            "tm-f93",
+            "tm-f94"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "By 2022, RFE/RL reported, women were again largely kept from driving. Accounts of the age limit differ: Human Rights Watch reports a minimum age of 35 for a license, while AFP describes an informal ban on women under 30.",
+          "facts": [
+            "tm-f95",
+            "tm-f73",
+            "tm-f96"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "tm-q19"
+        },
+        {
+          "type": "p",
+          "text": "In March 2018, women in public jobs in Ashgabat were told not to dye their hair or wear nail polish. In 2022 police cracked down on beauty salons, women were made to sign pledges not to wear tight clothes or use Botox, and men were barred from giving rides to women who were not relatives. At least 20 flight attendants lost their jobs. In 2025 married women were told to wear yellow dresses to work.",
+          "facts": [
+            "tm-f87",
+            "tm-f101",
+            "tm-f99",
+            "tm-f98",
+            "tm-f100",
+            "tm-f107"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "tm-q10",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "In 2017 female students were told they could travel around the country only by air and could not take taxis. A UN committee reported forced virginity examinations by police, and Human Rights Watch reports mandatory checks of schoolgirls' \"moral purity\" in two regions. Since a 2015 law, abortion on request is allowed only up to five weeks of pregnancy.",
+          "facts": [
+            "tm-f86",
+            "tm-f72",
+            "tm-f73",
+            "tm-f74",
+            "tm-f75"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The government told the UN in 2018 that no law imposes a dress code on women or limits their travel. In 2024 the UN committee still had reports of pressure on women's dress and limits on their freedom to travel alone and to drive.",
+          "facts": [
+            "tm-f84",
+            "tm-f108"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "tm-q22",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "In April 2023 Dunyagozel Gulmanova became Speaker of parliament. Women hold about a quarter of the seats: 24.8 percent of the lower house in 2024 by the UN committee's count, and 25.4 percent by the Inter-Parliamentary Union's current count. There is no electoral quota for women, and one woman sits in the cabinet.",
+          "facts": [
+            "tm-f81",
+            "tm-f78",
+            "tm-f82",
+            "tm-f83",
+            "tm-f79"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Some rules have eased after foreign press coverage and rare protests by women themselves. Activists in exile, such as Dursoltan Tagaeva, speak out from abroad.",
+          "facts": [
+            "tm-f104",
+            "tm-f111"
+          ]
+        },
+        {
+          "type": "image",
+          "image": "tolkuchka-bazaar-turkmenistan-2011",
+          "layout": "inset"
+        },
+        {
+          "type": "quote",
+          "quote": "tm-q15",
+          "size": "medium"
+        }
+      ]
+    },
+    {
+      "id": "in-numbers",
+      "kind": "data",
+      "dateline": "In numbers",
+      "title": "Seats and classrooms",
+      "blocks": [
+        {
+          "type": "chart",
+          "chart": "parliament",
+          "focus": "tm",
+          "sources": [
+            "wb-parliament"
+          ],
+          "note": {
+            "text": "Counts differ by source and date: a UN committee gives 24.8 percent for the lower house in February 2024, and the Inter-Parliamentary Union's current page gives 25.4 percent.",
+            "facts": [
+              "tm-f78",
+              "tm-f82",
+              "wb-parliament-def"
+            ]
+          }
+        },
+        {
+          "type": "chart",
+          "chart": "tertiary",
+          "focus": "tm",
+          "sources": [
+            "wb-ter-f",
+            "wb-ter-m"
+          ],
+          "note": {
+            "text": "Data for Turkmenistan begin only in 2014. Independent information on the country is scarce, and these figures cannot easily be checked.",
+            "facts": [
+              "tm-f51",
+              "wb-ter-f-def"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "kind": "timeline",
+      "dateline": "Key moments",
+      "title": "Turkmenistan on one thread",
+      "blocks": [
+        {
+          "type": "event",
+          "date": "1923",
+          "text": "A decree bans bride price across Turkestan.",
+          "facts": [
+            "tm-f18"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1926",
+          "text": "A law bans polygamy and sets the marriage age at 16 for girls.",
+          "facts": [
+            "tm-f20"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1927",
+          "text": "A hujum is ordered, but almost nothing happens.",
+          "facts": [
+            "tm-f16",
+            "tm-f17"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1928",
+          "text": "Galing, the bride price, becomes a crime.",
+          "facts": [
+            "tm-f22"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1989",
+          "text": "Women are 41.7 percent of the workforce.",
+          "facts": [
+            "tm-f33"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1996",
+          "text": "A state award for women is created.",
+          "facts": [
+            "tm-f38"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1997",
+          "text": "Turkmenistan ratifies CEDAW.",
+          "facts": [
+            "tm-f54"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2003",
+          "text": "All unregistered activity becomes a crime.",
+          "facts": [
+            "tm-f48"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2012",
+          "text": "A UN committee welcomes a Family Code raising the marriage age to 18.",
+          "facts": [
+            "tm-f68"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2015",
+          "text": "An equal rights law. Abortion on request is cut to five weeks.",
+          "facts": [
+            "tm-f52",
+            "tm-f74"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2017",
+          "text": "Police begin stopping women drivers.",
+          "facts": [
+            "tm-f88"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2020",
+          "text": "About 100 women rally in Lebap. Driving curbs are lifted for a time.",
+          "facts": [
+            "tm-f93",
+            "tm-f94"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2022",
+          "text": "Bans on beauty treatments and tight clothes.",
+          "facts": [
+            "tm-f97"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2023",
+          "text": "Dunyagozel Gulmanova becomes Speaker of parliament.",
+          "facts": [
+            "tm-f81"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2025",
+          "text": "Married women are told to wear yellow dresses to work.",
+          "facts": [
+            "tm-f107"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "kind": "profiles",
+      "dateline": "People",
+      "title": "Women in the story",
+      "intro": "Independent reporting from Turkmenistan is rare, and many women quoted in the press speak without giving their names.",
+      "blocks": [
+        {
+          "type": "profile",
+          "name": "Dunyagozel Gulmanova",
+          "role": "Speaker of parliament",
+          "dates": "Born 1989",
+          "text": "Gulmanova became Speaker of the lower house on 6 April 2023. A UN committee welcomed the appointment of a woman to the post.",
+          "facts": [
+            "tm-f81",
+            "tm-f80"
+          ]
+        },
+        {
+          "type": "profile",
+          "name": "Tatiana Shikhmuradova",
+          "role": "Wife of a disappeared prisoner",
+          "dates": null,
+          "text": "Shikhmuradova's husband was held incommunicado and disappeared. In 2014 the UN Human Rights Committee found that the anguish this caused amounted to torture and ill-treatment of her.",
+          "facts": [
+            "tm-f50"
+          ]
+        },
+        {
+          "type": "profile",
+          "name": "Aynabat Yaylymova",
+          "role": "Founder of the Saglyk health website",
+          "dates": null,
+          "text": "Yaylymova works to improve public health knowledge in Turkmenistan. She questioned some figures in the 2020 survey on violence against women and pointed out that abuse by mothers-in-law was left out.",
+          "facts": [
+            "tm-f66"
+          ]
+        },
+        {
+          "type": "profile",
+          "name": "Dursoltan Tagaeva",
+          "role": "Activist in exile",
+          "dates": null,
+          "text": "A prominent Turkmen activist living in self-exile in Turkey, Tagaeva has spoken out against the restrictions on women.",
+          "facts": [
+            "tm-f111"
+          ]
+        }
+      ]
+    }
+  ]
+}

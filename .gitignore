@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.venv/
+.vercel/
+research/sources/
+research/raw/
+research/shots/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.env*
+__pycache__/
+.tmp/
+.impeccable/

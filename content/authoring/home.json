@@ -1,0 +1,108 @@
+{
+  "path": "/",
+  "title": "Home",
+  "description": "A sourced, illustrated history of women's rights in Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan.",
+  "sections": [
+    {
+      "id": "opening",
+      "kind": "intro",
+      "title": "Women's rights in Central Asia",
+      "blocks": [
+        {
+          "type": "plain",
+          "text": "How laws, customs and the women who pushed against them changed life in Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan."
+        },
+        {
+          "type": "quote",
+          "quote": "uz-q04"
+        }
+      ]
+    },
+    {
+      "id": "five-countries",
+      "kind": "map",
+      "title": "Five countries, five stories",
+      "blocks": [
+        {
+          "type": "plain",
+          "text": "Choose a country on the map or in the list to read its chapter. Each one moves through five eras, from customary law to the present."
+        },
+        {
+          "type": "country",
+          "country": "kz",
+          "text": "Nomadic women once moved freely across the steppe. In 2024, the killing of Saltanat Nukenova brought back criminal penalties for domestic violence.",
+          "facts": [
+            "kz-f01",
+            "kz-f63"
+          ]
+        },
+        {
+          "type": "country",
+          "country": "kg",
+          "text": "Bride kidnapping has long been a crime, yet experts estimate about 12,000 cases a year. In 2010 Roza Otunbaeva became the first woman to lead a post-Soviet Central Asian country.",
+          "facts": [
+            "kg-f31",
+            "kg-f51",
+            "kg-f40"
+          ]
+        },
+        {
+          "type": "country",
+          "country": "tj",
+          "text": "In 1926, only 0.1 percent of Tajik women could read. In 2024 a new law banned clothing seen as foreign to Tajik culture.",
+          "facts": [
+            "tj-f16",
+            "tj-f69"
+          ]
+        },
+        {
+          "type": "country",
+          "country": "tm",
+          "text": "Turkmen women never wore the veil, but they were generally shut out of inheriting property. Today women report pressure on how they dress, travel and drive.",
+          "facts": [
+            "tm-f01",
+            "tm-f06",
+            "tm-f108"
+          ]
+        },
+        {
+          "type": "country",
+          "country": "uz",
+          "text": "The 1927 campaign to unveil women was centered here, and many women who unveiled were attacked. In 2023 the Senate voted to make domestic violence a crime.",
+          "facts": [
+            "uz-f12",
+            "uz-f19",
+            "uz-f56"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "archive",
+      "kind": "figure",
+      "title": "From the archive",
+      "blocks": [
+        {
+          "type": "image",
+          "image": "prokudin-gorskii-woman-at-yurt",
+          "layout": "full"
+        }
+      ]
+    },
+    {
+      "id": "how-to-read",
+      "kind": "text",
+      "title": "Every line has a source",
+      "blocks": [
+        {
+          "type": "plain",
+          "text": "Each paragraph ends with a small source button in MLA style. Press it to see the full citation, the exact page and paragraph, the words the source uses, and a link that opens the source at that spot."
+        },
+        {
+          "type": "plain",
+          "text": "Where sources disagree, or a number is only an estimate, the text says so."
+        }
+      ]
+    }
+  ]
+}

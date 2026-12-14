@@ -1,0 +1,566 @@
+{
+  "path": "/kazakhstan",
+  "title": "Kazakhstan",
+  "country": "kz",
+  "description": "From nomadic women of the steppe and the red yurts of the 1920s to Saltanat's Law in 2024: the history of women's rights in Kazakhstan, fully sourced.",
+  "sections": [
+    {
+      "id": "hero",
+      "kind": "hero",
+      "title": "Kazakhstan",
+      "content_note": "This chapter describes domestic violence, a killing and a famine.",
+      "blocks": [
+        {
+          "type": "lede",
+          "text": "On the steppe, Kazakh nomadic women had real freedom to move and work. In 2024, the killing of Saltanat Nukenova pushed Kazakhstan to restore criminal penalties for domestic violence.",
+          "facts": [
+            "kz-f01",
+            "kz-f63"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "before-1917",
+      "kind": "era",
+      "era": "pre-soviet",
+      "dateline": "Before 1917",
+      "title": "Women of the steppe",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Kazakh nomadic women had significant freedom and mobility. They did much of the work of the herding economy and ran the household, even though men were the heads of the family in name.",
+          "facts": [
+            "kz-f01"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Custom also bound them. A girl could be married off for kalym, a price paid for the bride, sometimes to a much older man as his second or third wife.",
+          "facts": [
+            "kz-f02"
+          ]
+        },
+        {
+          "type": "image",
+          "image": "kazakh-bride-saukele-c1870",
+          "layout": "inset"
+        },
+        {
+          "type": "p",
+          "text": "Kazakh reformers took up the cause. Between 1905 and 1917, Alikhan Bukeikhanov, Akhmet Baitursynov, Myrzhakyp Dulatov and others argued for women's emancipation. The educator Ybyrai Altynsarin worked to open a girls' school, and in 1908 a school for girls opened in Kopal.",
+          "facts": [
+            "kz-f03",
+            "kz-f07",
+            "kz-f06"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In 1917 the Alash movement, meeting in Orenburg, set out a program on women. It called for equal political rights for women and men, a woman's right to choose her husband, a minimum marriage age of 16, marriage only by consent of both sides, and an end to forcing widows to marry their late husband's relatives.",
+          "facts": [
+            "kz-f04",
+            "kz-f05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "early-soviet",
+      "kind": "era",
+      "era": "early-soviet",
+      "dateline": "1917-1930s",
+      "title": "Red yurts and a famine",
+      "content_note": "This section mentions the famine of 1930 to 1933.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In December 1920 the new Soviet government of Kazakhstan decreed an end to kalym. Forced marriage became a punishable offense in 1922, taking more than one wife in 1924, and in 1925 marrying an underage girl and amengerlik, the custom of passing a widow to her late husband's relatives.",
+          "facts": [
+            "kz-f10",
+            "kz-f05"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Cases climbed fast: 367 in 1924-1925, 1,296 the next year and 1,907 in 1926-1927. Only 611 of them, a third, were heard.",
+          "facts": [
+            "kz-f11"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "To reach families who moved with their herds, the party sent out red yurts, felt tents staffed by health workers, literacy teachers and legal workers who explained women's new rights. The first began work on 30 July 1925. Counts vary: a 1927 article found only 13 in all of Kazakhstan, a later researcher counted about 80 in 1928, and by 1929 about 130 were working, 100 of them only with women.",
+          "facts": [
+            "kz-f13",
+            "kz-f12",
+            "kz-f15",
+            "kz-f16",
+            "kz-f14"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "kz-q12",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "In 1928, 65 percent of Kazakhs still moved with their herds by season. Stalin's collectivization forced them to settle on collective farms and in towns, and it was a main cause of the famine of 1930 to 1933. The famine left Kazakhs a minority in their own republic until after independence.",
+          "facts": [
+            "kz-f18",
+            "kz-f19",
+            "kz-f20"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "kz-q16"
+        },
+        {
+          "type": "p",
+          "text": "Some women broke new ground. Akkagaz Doszhanova and Gulsum Asfendiyarova were the first Kazakh women to earn medical degrees and become doctors.",
+          "facts": [
+            "kz-f08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "late-soviet",
+      "kind": "era",
+      "era": "late-soviet",
+      "dateline": "1940s-1991",
+      "title": "Classrooms and offices",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Kazakhs became the most Sovietized Muslim nation, one study says, and Kazakh women gained more than most from Soviet programs in education, politics and work. In 1970 Kazakh women had the highest share in higher education in Central Asia, at 45 percent.",
+          "facts": [
+            "kz-f24",
+            "kz-f22"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In the late 1980s, 49 percent of Kazakh women held blue-collar or white-collar jobs, more than in the neighboring republics. In 1991 women's employment rate, 85.8 percent, was slightly higher than men's.",
+          "facts": [
+            "kz-f23",
+            "kz-f25"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "independence",
+      "kind": "era",
+      "era": "independence",
+      "dateline": "The 1990s",
+      "title": "Pushed back home",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After 1991 the number of working women fell, and the gap kept widening. Many women moved into informal work such as street trading and shuttle trade. By 2001 women were two thirds of the unemployed.",
+          "facts": [
+            "kz-f26",
+            "kz-f27",
+            "kz-f36"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "More than 100,000 day-care places disappeared in the early 1990s. In April 1995, President Nazarbayev said the country should build an economy in which a mother can work at home raising her children. Almost no women held senior posts in government or business.",
+          "facts": [
+            "kz-f29",
+            "kz-f30",
+            "kz-f31"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Some nationalist parties tried to ban abortion and birth control for Kazakh women. A new Criminal Code in 1998 dropped two old crimes: polygamy, and abducting a woman against her will.",
+          "facts": [
+            "kz-f32",
+            "kz-f34",
+            "kz-f35"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Women organized. In autumn 1998, 20 leading women's groups formed the Women's Electoral Initiative Coalition, and in 1999 they asked every party to give women at least half the places on its candidate list. In 2001 women still held only 11 percent of the seats in parliament.",
+          "facts": [
+            "kz-f33",
+            "kz-f37"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "then-now",
+      "kind": "then-now",
+      "dateline": "Then and now",
+      "title": "Laws that came and went",
+      "blocks": [
+        {
+          "type": "then-now",
+          "theme": "Kidnapping a bride",
+          "then": {
+            "label": "1990s",
+            "text": "Until 1998, abducting a woman against her will carried up to three years in prison. The new Criminal Code dropped that crime.",
+            "facts": [
+              "kz-f35"
+            ]
+          },
+          "now": {
+            "label": "2026",
+            "text": "A UN committee noted that forced marriage is now a crime, and kidnappers can no longer escape charges by letting the victim go.",
+            "facts": [
+              "kz-f65"
+            ]
+          }
+        },
+        {
+          "type": "then-now",
+          "theme": "Violence at home",
+          "then": {
+            "label": "2017",
+            "text": "Battery and minor injury, the offenses used to prosecute domestic violence, were removed from the criminal code.",
+            "facts": [
+              "kz-f41"
+            ]
+          },
+          "now": {
+            "label": "2024",
+            "text": "Criminal penalties for battery and light bodily harm against victims who depend on the abuser were restored.",
+            "facts": [
+              "kz-f59"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "today",
+      "kind": "era",
+      "era": "today",
+      "dateline": "2000-now",
+      "title": "Saltanat's Law",
+      "content_note": "This section describes domestic violence and a killing.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In 2009 Kazakhstan passed two laws: one on preventing domestic violence, and one guaranteeing equal rights and opportunities for women and men. In 2017, battery and minor injury were taken out of the criminal code. These were the offenses most often used to prosecute domestic violence.",
+          "facts": [
+            "kz-f39",
+            "kz-f40",
+            "kz-f41"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "kz-q13",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "In 2023 police received 99,026 complaints about family violence. Around 400 women die from domestic violence every year, according to UN Women.",
+          "facts": [
+            "kz-f52",
+            "kz-f57"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "kz-q01"
+        },
+        {
+          "type": "p",
+          "text": "In November 2023, the former economy minister Kuandyk Bishimbayev beat his wife, Saltanat Nukenova, to death. His trial was streamed live and watched by millions. In May 2024 a jury found him guilty of torture and murder, and he was sentenced to 24 years. Her family and activists had wanted life in prison, and Feminita marched in Almaty to protest the sentence.",
+          "facts": [
+            "kz-f53",
+            "kz-f54",
+            "kz-f55",
+            "kz-f56"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "kz-q09",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "On 15 April 2024, President Kassym-Jomart Tokayev signed a law that restored criminal penalties for battery and light bodily harm against victims who depend on the abuser. Police must now investigate domestic violence even without a complaint. People call it Saltanat's Law.",
+          "facts": [
+            "kz-f58",
+            "kz-f59",
+            "kz-f60",
+            "kz-f62"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Sources describe the law differently. UN Women says it reinstated criminal penalties for domestic violence. Human Rights Watch says it falls short, and in October 2026 the government promised a new law to make domestic violence a crime in its own right.",
+          "facts": [
+            "kz-f61",
+            "kz-f58",
+            "kz-f72"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "kz-q05",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "In 2025 a new law made stalking and forced marriage crimes, and kidnappers can no longer avoid charges just by letting the victim go. Yet of 214 complaints of forced marriage over three years, only ten reached court.",
+          "facts": [
+            "kz-f64",
+            "kz-f65",
+            "kz-f66"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "kz-q10"
+        },
+        {
+          "type": "p",
+          "text": "Kazakh feminists have taken to the streets. KazFem organized the first feminist march on 8 March 2017. Almaty allowed its first authorized women's day march in March 2021, but later requests were turned down. Courts refused to register the group Feminita as an NGO in 2019.",
+          "facts": [
+            "kz-f46",
+            "kz-f47",
+            "kz-f48",
+            "kz-f44"
+          ]
+        },
+        {
+          "type": "image",
+          "image": "aiman-umarova-2018",
+          "layout": "inset"
+        },
+        {
+          "type": "p",
+          "text": "Feminita co-founder Zhanar Sekerbayeva was arrested in February 2025 over a peaceful 2024 protest, and charged again in March 2026. Human Rights Watch says the new charges appear to be retaliation for her work on LGBT rights. That same month, a law against so-called propaganda of nontraditional sexual orientation took effect.",
+          "facts": [
+            "kz-f75",
+            "kz-f77",
+            "kz-f76"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "kz-q07",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "Women's share of parliament rose to 33.8 percent by 2026. Party lists now carry a 30 percent quota, but it is shared by women, young people and people with disabilities, which a UN committee says does not guarantee enough seats for women.",
+          "facts": [
+            "kz-f67",
+            "kz-f68"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-numbers",
+      "kind": "data",
+      "dateline": "In numbers",
+      "title": "Seats and work",
+      "blocks": [
+        {
+          "type": "chart",
+          "chart": "parliament",
+          "focus": "kz",
+          "sources": [
+            "wb-parliament"
+          ],
+          "note": {
+            "text": "Women held 11 percent of seats in 2001. A UN committee reported 33.8 percent in 2026, after the World Bank series ends, so the latest figures in the chart and the text come from different dates.",
+            "facts": [
+              "kz-f37",
+              "kz-f67",
+              "wb-parliament-def"
+            ]
+          }
+        },
+        {
+          "type": "chart",
+          "chart": "labor",
+          "focus": "kz",
+          "sources": [
+            "wb-lfp-f",
+            "wb-lfp-m"
+          ],
+          "note": {
+            "text": "Official figures miss much of women's work. In the 1990s, many more women than men worked in the informal sector, such as street trading.",
+            "facts": [
+              "kz-f27"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "kind": "timeline",
+      "dateline": "Key moments",
+      "title": "Kazakhstan on one thread",
+      "blocks": [
+        {
+          "type": "event",
+          "date": "1908",
+          "text": "A school for girls opens in Kopal.",
+          "facts": [
+            "kz-f06"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1917",
+          "text": "The Alash movement calls for equal political rights for women.",
+          "facts": [
+            "kz-f05"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1920",
+          "text": "A decree abolishes kalym.",
+          "facts": [
+            "kz-f10"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1925",
+          "text": "The first red yurts begin work among nomadic women.",
+          "facts": [
+            "kz-f12"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1930",
+          "text": "Famine begins. It lasts until 1933.",
+          "facts": [
+            "kz-f19"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1970",
+          "text": "Kazakh women lead Central Asia in higher education.",
+          "facts": [
+            "kz-f22"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1998",
+          "text": "A new Criminal Code drops the crime of abducting a woman.",
+          "facts": [
+            "kz-f35"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2009",
+          "text": "Laws on domestic violence and on equal rights.",
+          "facts": [
+            "kz-f39",
+            "kz-f40"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2017",
+          "text": "Battery is decriminalized. The first feminist march is held.",
+          "facts": [
+            "kz-f41",
+            "kz-f46"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2021",
+          "text": "Almaty's first authorized women's day march.",
+          "facts": [
+            "kz-f47"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2024",
+          "text": "Saltanat's Law restores criminal penalties for battery.",
+          "facts": [
+            "kz-f58",
+            "kz-f62"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2025",
+          "text": "Stalking and forced marriage become crimes.",
+          "facts": [
+            "kz-f64"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2026",
+          "text": "Women hold 33.8 percent of seats in parliament.",
+          "facts": [
+            "kz-f67"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "kind": "profiles",
+      "dateline": "People",
+      "title": "Women who shaped the story",
+      "blocks": [
+        {
+          "type": "profile",
+          "name": "Akkagaz Doszhanova",
+          "role": "Doctor",
+          "dates": "Died 1932",
+          "text": "With Gulsum Asfendiyarova, Doszhanova was one of the first two Kazakh women to earn a medical degree and work as a doctor. She died on 21 January 1932, at 39.",
+          "facts": [
+            "kz-f08",
+            "kz-f09"
+          ]
+        },
+        {
+          "type": "profile",
+          "name": "Saltanat Nukenova",
+          "role": null,
+          "dates": "Killed 2023",
+          "text": "Nukenova was beaten to death by her husband, a former economy minister, in November 2023. Public outrage over her killing helped bring back criminal penalties for domestic violence in April 2024, in a law people named after her.",
+          "facts": [
+            "kz-f53",
+            "kz-f63",
+            "kz-f62"
+          ]
+        },
+        {
+          "type": "profile",
+          "name": "Zhanar Sekerbayeva",
+          "role": "Co-founder of Feminita",
+          "dates": null,
+          "text": "Sekerbayeva's group was refused registration as an NGO in 2019, and it marched in Almaty after the Bishimbayev verdict. She was arrested in February 2025 and faced new charges in March 2026 that Human Rights Watch links to her LGBT rights work.",
+          "facts": [
+            "kz-f44",
+            "kz-f56",
+            "kz-f75",
+            "kz-f77"
+          ]
+        }
+      ]
+    }
+  ]
+}

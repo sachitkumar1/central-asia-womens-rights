@@ -1,0 +1,3 @@
+#!/bin/sh
+# Checks every quote and supporting passage against the saved sources. See verify-quotes.mjs.
+exec node "$(dirname "$0")/verify-quotes.mjs" "$@"

@@ -1,0 +1,579 @@
+{
+  "path": "/tajikistan",
+  "title": "Tajikistan",
+  "country": "tj",
+  "description": "Literacy campaigns, a civil war, men leaving for work abroad and a 2024 law on what women may wear: the history of women's rights in Tajikistan, fully sourced.",
+  "sections": [
+    {
+      "id": "hero",
+      "kind": "hero",
+      "title": "Tajikistan",
+      "content_note": "This chapter describes domestic violence, violence in war and the suicide of a young bride.",
+      "blocks": [
+        {
+          "type": "lede",
+          "text": "In 1926, about one Tajik woman in a thousand could read. Today, many families live with husbands working far away in Russia, and a 2024 law tells women what they may not wear.",
+          "facts": [
+            "tj-f16",
+            "tj-f40",
+            "tj-f70"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "before-1917",
+      "kind": "era",
+      "era": "pre-soviet",
+      "dateline": "Before 1917",
+      "title": "Settled lives, closed doors",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tajiks were a settled people of towns and farming villages. Family life centered on the extended family: an older couple, their unmarried daughters, and their married sons with their wives and children.",
+          "facts": [
+            "tj-f04"
+          ]
+        },
+        {
+          "type": "image",
+          "image": "turkestan-album-bibi-seshambe",
+          "layout": "wide"
+        },
+        {
+          "type": "p",
+          "text": "For women, seclusion and the veil were the norm, said Daria Fane, a US State Department official who studied the region, and nearly all women could not read. Polygyny and child marriage were widely practiced. Still, most Tajik marriages had one wife, partly because the bride price a groom had to pay was high.",
+          "facts": [
+            "tj-f01",
+            "tj-f02",
+            "tj-f03"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "tj-q24",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "In the early 1900s, Muslim reformers called the Jadids, mostly Uzbeks and Tajiks, wanted to improve women's lives in two areas: education and marriage. In 1912 reformers in Bukhara won the emir's permission to publish a Tajik-language newspaper.",
+          "facts": [
+            "tj-f05",
+            "tj-f06",
+            "tj-f08"
+          ]
+        },
+        {
+          "type": "image",
+          "image": "cma-suzani-ura-tube",
+          "layout": "inset"
+        },
+        {
+          "type": "quote",
+          "quote": "tj-q23",
+          "size": "medium"
+        }
+      ]
+    },
+    {
+      "id": "early-soviet",
+      "kind": "era",
+      "era": "early-soviet",
+      "dateline": "1917-1930s",
+      "title": "The veil comes off, and goes back on",
+      "content_note": "This section describes the killing of women who unveiled.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The first Soviet census, in 1926, found that 0.1 percent of Tajik women could read, compared with 4 percent of Tajik men.",
+          "facts": [
+            "tj-f16"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In the spring of 1927 the party, led by its women's section, launched the hujum, a campaign against the paranji. On one day alone, 10,000 women across the region cast off their veils, and 70,000 more soon followed. The campaign also targeted bride price, child marriage and polygyny.",
+          "facts": [
+            "tj-f09",
+            "tj-f11",
+            "tj-f10"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "tj-q21"
+        },
+        {
+          "type": "p",
+          "text": "A backlash followed. Unveiled women became targets of violence, and hundreds were killed between 1927 and 1929. A woman who went out without the veil could be shunned, or even killed by relatives who said she had shamed the family. Up to 80 percent of the women who unveiled later wore the veil again. In Tajikistan, veiling lasted into the 1950s.",
+          "facts": [
+            "tj-f12",
+            "tj-f15",
+            "tj-f13"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In Tajikistan the main campaign for women's equality came in the 1930s, and it met fierce opposition. When the state expanded its schools in the late 1930s, some schools were burned and some teachers were killed. Women also protested a factory daycare that they feared would \"turn their children into Russians.\"",
+          "facts": [
+            "tj-f14",
+            "tj-f17",
+            "tj-f18"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "late-soviet",
+      "kind": "era",
+      "era": "late-soviet",
+      "dateline": "1940s-1991",
+      "title": "Cotton fields and kitchens",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "By the end of Soviet rule, official figures put literacy at 99 percent. In the early 1980s women were 52 percent of workers on collective farms but only 28 percent of civil servants. They were the core of the workforce in cotton and in some fruits and vegetables.",
+          "facts": [
+            "tj-f28",
+            "tj-f20",
+            "tj-f21"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In 1991 women made up about 40 percent of the workforce, and 83.7 percent of health workers. Child care was scarce: by the end of the 1980s, preschools had room for only 16.5 percent of children, and for 2.4 percent in the countryside.",
+          "facts": [
+            "tj-f25",
+            "tj-f22"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Men ran the party, the government and the big enterprises. Girls still often married while under age, though officials condemned the practice as a \"feudal\" leftover. Couples also held a religious ceremony, the nikokh, which officially could only follow a civil registration.",
+          "facts": [
+            "tj-f24",
+            "tj-f23",
+            "tj-f27"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "tj-q26",
+          "size": "medium"
+        }
+      ]
+    },
+    {
+      "id": "independence",
+      "kind": "era",
+      "era": "independence",
+      "dateline": "The 1990s",
+      "title": "War, widows and empty classrooms",
+      "content_note": "This section mentions rape and other violence during the civil war.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Independence was followed by civil war, from 1992 to 1997. The death toll is uncertain: Amnesty International says more than 60,000 people died, and Human Rights Watch says at least 50,000, most of them men. About 600,000 people were displaced, 26,000 women were widowed and 55,000 children were orphaned.",
+          "facts": [
+            "tj-f29",
+            "tj-f30"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "tj-q10",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "The war emptied classrooms. About 20 percent of schools were destroyed. Many parents kept daughters at home, afraid they would be harassed on the street, and some married off girls of 13 to 15 to protect the family's honor. Violence against women became more common during and after the conflict.",
+          "facts": [
+            "tj-f32",
+            "tj-f31",
+            "tj-f36",
+            "tj-f37"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "tj-q09"
+        },
+        {
+          "type": "p",
+          "text": "The 1994 Constitution promised equal rights for women and men, including equal rights in divorce. Yet plural marriages spread as the number of widows grew. And many men left to find work abroad: women made up only 6 percent of migrants.",
+          "facts": [
+            "tj-f38",
+            "tj-f35",
+            "tj-f39"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "tj-q13",
+          "size": "medium"
+        }
+      ]
+    },
+    {
+      "id": "then-now",
+      "kind": "then-now",
+      "dateline": "Then and now",
+      "title": "The state at the wardrobe door",
+      "blocks": [
+        {
+          "type": "then-now",
+          "theme": "What the state wants women to wear",
+          "then": {
+            "label": "1927",
+            "text": "The Communist Party launched a campaign to make women take off the paranji.",
+            "facts": [
+              "tj-f09"
+            ]
+          },
+          "now": {
+            "label": "2024",
+            "text": "A new law bans clothing \"foreign to the national culture\" in public, in effect banning the hijab.",
+            "facts": [
+              "tj-f70"
+            ]
+          }
+        },
+        {
+          "type": "then-now",
+          "theme": "More than one wife",
+          "then": {
+            "label": "Soviet era",
+            "text": "Polygamy was illegal for about seventy years, and marriages with one wife were the more typical form.",
+            "facts": [
+              "tj-f03"
+            ]
+          },
+          "now": {
+            "label": "2024",
+            "text": "A UN committee found that polygamous marriages were increasing, despite the ban.",
+            "facts": [
+              "tj-f62"
+            ]
+          }
+        },
+        {
+          "type": "then-now",
+          "theme": "Women in power",
+          "then": {
+            "label": "1980s",
+            "text": "Women were 28 percent of civil servants, and men ran the party, the government and the big enterprises.",
+            "facts": [
+              "tj-f20",
+              "tj-f24"
+            ]
+          },
+          "now": {
+            "label": "2024",
+            "text": "Women held 24 percent of seats in the lower house of parliament. There were no women prosecutors and only one woman ambassador.",
+            "facts": [
+              "tj-f61"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "today",
+      "kind": "era",
+      "era": "today",
+      "dateline": "2000-now",
+      "title": "Waiting for a crime to be named",
+      "content_note": "This section describes domestic violence and the suicide of a young bride.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Until 2008, between 700,000 and one million Tajiks, mostly men, went to Russia for work each year. Some husbands divorced their wives by phone, saying \"taloq\" three times. A 2009 study found up to 288,600 women and families abandoned by migrant workers and living in poverty. In 2015 the government named abandoned wives a vulnerable group with a right to free help.",
+          "facts": [
+            "tj-f40",
+            "tj-f41",
+            "tj-f43",
+            "tj-f44"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "tj-q20",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "Activists formed a working group in 2003 to push for a law on domestic violence. It took a decade. In March 2013 parliament passed the Family Violence Law. The law focuses on prevention, not punishment, and it does not make domestic violence a crime. Officials may hold talks with both sides meant to \"strengthen family ties.\"",
+          "facts": [
+            "tj-f46",
+            "tj-f47",
+            "tj-f48",
+            "tj-f49"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "tj-q02"
+        },
+        {
+          "type": "p",
+          "text": "Of 1,296 complaints of domestic abuse that Human Rights Watch counted in police data, only 65 led to criminal cases. The country had four shelters for nearly nine million people. In the summer of 2017, 18-year-old Rajabbi Hurshed poisoned herself 40 days after her wedding.",
+          "facts": [
+            "tj-f50",
+            "tj-f51",
+            "tj-f81"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A 2018 UN review found that 72 percent of women and 97 percent of men believed a woman must put up with violence to keep the family together. Estimates of abuse vary. Government data cited by UN Women show 20 percent of married women abused by their husbands, while other studies suggest at least half of all women face abuse in their lifetime.",
+          "facts": [
+            "tj-f53",
+            "tj-f82",
+            "tj-f74"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "tj-q01",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "In 2024 a UN committee was still waiting for a new criminal code that would make domestic violence a crime. It found that Tajikistan had the highest rate of child marriage in Central Asia, and that polygamous marriages were increasing even though they are banned.",
+          "facts": [
+            "tj-f59",
+            "tj-f58",
+            "tj-f62"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Rules on women's dress tightened step by step. The hijab was banned in schools in 2007 and in public institutions from 2009. In 2017 millions of phone users got text messages urging women to wear national dress. In 2018 the culture ministry issued a 367-page guide to recommended outfits for girls and women from the age of seven.",
+          "facts": [
+            "tj-f66",
+            "tj-f67",
+            "tj-f68"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "On 21 June 2024, President Emomali Rahmon signed a law banning clothing seen as foreign to Tajik culture in public places, in effect banning the hijab. Reports of the fines differ, but RFE/RL put them at about $740 for individuals. In July 2024, police detained two young women over Instagram photos in shorter dresses.",
+          "facts": [
+            "tj-f69",
+            "tj-f70",
+            "tj-f71",
+            "tj-f77"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "tj-q15"
+        },
+        {
+          "type": "quote",
+          "quote": "tj-q14",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "There are small gains. In January 2024 the number of jobs closed to women fell from 334 to 194. But three women human rights defenders had to leave the country, and the journalist Ulfatkhonim Mamadshoeva was sentenced in 2022 to 21 years on charges Human Rights Watch calls trumped up.",
+          "facts": [
+            "tj-f75",
+            "tj-f63",
+            "tj-f76"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-numbers",
+      "kind": "data",
+      "dateline": "In numbers",
+      "title": "Who works, who leaves",
+      "blocks": [
+        {
+          "type": "chart",
+          "chart": "labor",
+          "focus": "tj",
+          "sources": [
+            "wb-lfp-f",
+            "wb-lfp-m"
+          ],
+          "note": {
+            "text": "Many working-age men are abroad. Of about 531,000 Tajiks the government says went to Russia for work in 2019, around 454,000 were men.",
+            "facts": [
+              "tj-f45"
+            ]
+          }
+        },
+        {
+          "type": "chart",
+          "chart": "parliament",
+          "focus": "tj",
+          "sources": [
+            "wb-parliament"
+          ],
+          "note": {
+            "text": "The sources disagree. A 2018 UN report gives women 6.3 percent of seats in parliament, far below this series, while a 2024 UN report gives 24 percent in the lower house.",
+            "facts": [
+              "tj-f56",
+              "tj-f61",
+              "wb-parliament-def"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "kind": "timeline",
+      "dateline": "Key moments",
+      "title": "Tajikistan on one thread",
+      "blocks": [
+        {
+          "type": "event",
+          "date": "1912",
+          "text": "Reformers in Bukhara win the right to publish a Tajik-language newspaper.",
+          "facts": [
+            "tj-f08"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1926",
+          "text": "The census finds 0.1 percent of Tajik women can read.",
+          "facts": [
+            "tj-f16"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1927",
+          "text": "The hujum campaign against the paranji begins.",
+          "facts": [
+            "tj-f09"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1930s",
+          "text": "A campaign for women's equality meets fierce opposition.",
+          "facts": [
+            "tj-f14"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1950s",
+          "text": "Veiling still continues in Tajikistan.",
+          "facts": [
+            "tj-f13"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1992",
+          "text": "Civil war begins. It lasts until 1997.",
+          "facts": [
+            "tj-f30"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1994",
+          "text": "The Constitution promises equal rights for women and men.",
+          "facts": [
+            "tj-f38"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2005",
+          "text": "A law on equal rights and opportunities for women and men.",
+          "facts": [
+            "tj-f80"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2007",
+          "text": "The hijab is banned in schools.",
+          "facts": [
+            "tj-f66"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2011",
+          "text": "The minimum marriage age for girls rises to 18.",
+          "facts": [
+            "tj-f57"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2013",
+          "text": "Parliament passes the Family Violence Law.",
+          "facts": [
+            "tj-f47"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2015",
+          "text": "Abandoned wives of migrants are named a vulnerable group.",
+          "facts": [
+            "tj-f44"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2017",
+          "text": "Text messages urge women to wear national dress.",
+          "facts": [
+            "tj-f67"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2024",
+          "text": "A law bans clothing seen as foreign to Tajik culture.",
+          "facts": [
+            "tj-f69"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "kind": "profiles",
+      "dateline": "People",
+      "title": "Women who shaped the story",
+      "blocks": [
+        {
+          "type": "profile",
+          "name": "Sayohat Tashbekova",
+          "role": "Trainer and self-help group founder",
+          "dates": null,
+          "text": "Abandoned by her migrant husband, Tashbekova lost her home and moved back in with her parents, with no job and no formal education. Through a UN Women project that began in 2014, she and other women set up a self-help group making clothes and household goods. She now trains women in the Rasht Valley in sewing, patchwork and knitting.",
+          "facts": [
+            "tj-f85",
+            "tj-f78",
+            "tj-f86",
+            "tj-f79"
+          ]
+        },
+        {
+          "type": "profile",
+          "name": "Ulfatkhonim Mamadshoeva",
+          "role": "Journalist",
+          "dates": null,
+          "text": "In 2022 a court sentenced Mamadshoeva to 21 years in prison on charges of organizing protests in the Gorno-Badakhshan region, charges Human Rights Watch calls trumped up. She is one of seven journalists it counted in prison for critical reporting.",
+          "facts": [
+            "tj-f76"
+          ]
+        }
+      ]
+    }
+  ]
+}

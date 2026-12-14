@@ -1,0 +1,2112 @@
+{
+  "country": "Tajikistan",
+  "sources": [
+    {
+      "id": "tj-hrw-2019",
+      "kind": "html",
+      "title": "Violence with Every Step: Weak State Response to Domestic Violence in Tajikistan",
+      "authors": [
+        "Swerdlow, Steve"
+      ],
+      "org": "Human Rights Watch",
+      "container": "Human Rights Watch website",
+      "publisher": "Human Rights Watch",
+      "date": "2019-09-19",
+      "url": "https://www.hrw.org/report/2019/09/19/violence-every-step/weak-state-response-domestic-violence-tajikistan",
+      "type": "NGO report",
+      "notes": "Field research 2015-2019 with survivors, service providers and officials; covers the 2013 Family Violence Law, shelters, polygamy and unregistered marriage."
+    },
+    {
+      "id": "tj-cedaw-co-2018",
+      "kind": "pdf",
+      "title": "Concluding Observations on the Sixth Periodic Report of Tajikistan",
+      "authors": [],
+      "org": "UN Committee on the Elimination of Discrimination against Women",
+      "container": "United Nations Official Document System",
+      "publisher": "United Nations",
+      "date": "2018-11-14",
+      "doc_symbol": "CEDAW/C/TJK/CO/6",
+      "pages": "17",
+      "url": "https://documents.un.org/doc/undoc/gen/n18/378/38/pdf/n1837838.pdf",
+      "type": "UN treaty body",
+      "notes": "Official CEDAW review (31 Oct 2018 session); violence, stereotypes, political participation, marriage."
+    },
+    {
+      "id": "tj-cedaw-co-7",
+      "kind": "pdf",
+      "title": "Concluding Observations on the Seventh Periodic Report of Tajikistan",
+      "authors": [],
+      "org": "UN Committee on the Elimination of Discrimination against Women",
+      "container": "United Nations Official Document System",
+      "publisher": "United Nations",
+      "date": "2024-02-20",
+      "doc_symbol": "CEDAW/C/TJK/CO/7",
+      "pages": "18",
+      "url": "https://documents.un.org/doc/undoc/gen/n24/045/64/pdf/n2404564.pdf",
+      "type": "UN treaty body",
+      "notes": "Most recent CEDAW review (31 Jan 2024 session); civic space, child marriage, GBV, parliament, polygamy."
+    },
+    {
+      "id": "tj-amnesty-2009",
+      "kind": "pdf",
+      "title": "Violence Is Not Just a Family Affair: Women Face Abuse in Tajikistan",
+      "authors": [],
+      "org": "Amnesty International",
+      "container": "Amnesty International (Index EUR 60/001/2009)",
+      "publisher": "Amnesty International Publications",
+      "date": "2009-11",
+      "doc_symbol": "EUR 60/001/2009",
+      "pages": "56",
+      "url": "https://www.amnesty.org/en/wp-content/uploads/2021/06/eur600012009en.pdf",
+      "type": "NGO report",
+      "notes": "Interviews from 2009 on domestic violence, civil-war violence, labour migration and unregistered/polygamous marriage."
+    },
+    {
+      "id": "tj-rferl-hijab-2024",
+      "kind": "html",
+      "title": "Tajikistan Set To Outlaw Islamic Hijab After Years Of Unofficial Ban",
+      "authors": [
+        "Najibullah, Farangis"
+      ],
+      "org": "Radio Free Europe/Radio Liberty",
+      "container": "RFE/RL",
+      "publisher": "Radio Free Europe/Radio Liberty",
+      "date": "2024-06-04",
+      "url": "https://www.rferl.org/a/tajikistan-islamic-hijab-ban-head-scarf/32979116.html",
+      "type": "news",
+      "notes": "RFE/RL report (with its Tajik Service) on the draft 2024 clothing amendments and earlier informal hijab and beard bans; quotes Dushanbe and Khujand women."
+    },
+    {
+      "id": "tj-rferl-2003",
+      "kind": "html",
+      "title": "Afghanistan: Soviet History Provides Lessons -- Good And Bad -- For Women",
+      "authors": [
+        "Hogan, Beatrice"
+      ],
+      "org": "Radio Free Europe/Radio Liberty",
+      "container": "RFE/RL",
+      "publisher": "Radio Free Europe/Radio Liberty",
+      "date": "2003-10-10",
+      "url": "https://www.rferl.org/a/1104623.html",
+      "type": "news",
+      "notes": "Report on a Harvard panel; Daria Fane's research on the 1927-1929 hujum and veiling in Tajikistan into the 1950s."
+    },
+    {
+      "id": "tj-hamilton-keller",
+      "kind": "html",
+      "title": "Creating Soviet Central Asians, continued (Soviet Central Asians 3)",
+      "authors": [
+        "Keller, Shoshana"
+      ],
+      "org": "Hamilton College",
+      "container": "Histories of Central Asia, Hamilton College",
+      "publisher": "Hamilton College",
+      "date": null,
+      "url": "https://academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3",
+      "type": "book excerpt",
+      "notes": "Scholarly online teaching text by Hamilton College historian Shoshana Keller (CC BY-NC-SA); hujum, girls' schooling, marriage customs. No date shown on the page."
+    },
+    {
+      "id": "tj-iranica-jadidism",
+      "kind": "html",
+      "title": "Jadidism",
+      "authors": [
+        "Hitchins, Keith"
+      ],
+      "org": "Encyclopaedia Iranica Foundation",
+      "container": "Encyclopaedia Iranica",
+      "publisher": "Encyclopaedia Iranica",
+      "date": "2008-12-15",
+      "url": "https://www.iranicaonline.org/articles/jadidism/",
+      "type": "book excerpt",
+      "notes": "Scholarly reference-work entry on the Uzbek and Tajik Jadid reformers of Bukhara and Turkestan, including their views on women. DOI 10.1163/2330-4804_EIRO_COM_3789."
+    },
+    {
+      "id": "tj-jica-2008",
+      "kind": "pdf",
+      "title": "Tajikistan Country Gender Profile",
+      "authors": [],
+      "org": "Japan International Cooperation Agency (JICA) Tajikistan Office",
+      "container": "JICA website",
+      "publisher": "JICA",
+      "date": "2008-06-01",
+      "pages": "64",
+      "url": "https://www.jica.go.jp/english/activities/issues/gender/background/n_files/e08taj.pdf",
+      "type": "intergovernmental report",
+      "notes": "Donor gender profile: Soviet literacy, civil-war damage, post-Soviet decline in girls' education and women's employment, migration."
+    },
+    {
+      "id": "tj-loc-gender",
+      "kind": "html",
+      "title": "Tajikistan: Gender and Family Structure",
+      "authors": [],
+      "org": "Library of Congress, Federal Research Division",
+      "container": "Kazakstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan: Country Studies, edited by Glenn E. Curtis (text via country-studies.com mirror)",
+      "publisher": "Federal Research Division, Library of Congress",
+      "date": "1997",
+      "url": "https://country-studies.com/tajikistan/gender-and-family-structure.html",
+      "type": "country study",
+      "notes": "Public-domain LOC country study (research completed March 1996, per LOC catalog record LCCN 97005110); Soviet-era women's work, family, unveiling backlash. Fetched from a mirror because countrystudies.us and loc.gov timed out."
+    },
+    {
+      "id": "tj-loc-education",
+      "kind": "html",
+      "title": "Tajikistan: Education",
+      "authors": [],
+      "org": "Library of Congress, Federal Research Division",
+      "container": "Kazakstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan: Country Studies, edited by Glenn E. Curtis (text via country-studies.com mirror)",
+      "publisher": "Federal Research Division, Library of Congress",
+      "date": "1997",
+      "url": "https://country-studies.com/tajikistan/education.html",
+      "type": "country study",
+      "notes": "Same LOC country study; 1926 census literacy and resistance to Soviet schools."
+    },
+    {
+      "id": "tj-khushkadamova",
+      "kind": "html",
+      "title": "Family and Marital Relations in the Post-Soviet Tajikistan",
+      "authors": [
+        "Khushkadamova, Khalimakhon"
+      ],
+      "org": "",
+      "container": "Russia and the Moslem World, no. 10 (220)",
+      "publisher": "INION, Russian Academy of Sciences",
+      "date": "2010",
+      "url": "https://cyberleninka.ru/article/n/family-and-marital-relations-in-the-post-soviet-tajikistan",
+      "type": "journal article",
+      "notes": "English abstract by a Tajik sociologist (via CyberLeninka) on nikoh marriage, bride-price, polygamy, war widows and migration."
+    },
+    {
+      "id": "tj-globalvoices-2024",
+      "kind": "html",
+      "title": "Inside the wardrobe: Women's clothing increasingly policed in Tajikistan",
+      "authors": [
+        "Omarova, Alva"
+      ],
+      "org": "Global Voices",
+      "container": "Global Voices (originally Vlast.kz, 11 Sept. 2024)",
+      "publisher": "Global Voices",
+      "date": "2024-10-06",
+      "url": "https://globalvoices.org/2024/10/06/inside-the-wardrobe-womens-clothing-increasingly-policed-in-tajikistan/",
+      "type": "news",
+      "notes": "Regional journalism on the June 2024 clothing law, earlier dress campaigns and an activist's response."
+    },
+    {
+      "id": "tj-asiaplus-2020",
+      "kind": "html",
+      "title": "Small-scale entrepreneurship is a lifeline for Tajik women abandoned by their migrant husbands",
+      "authors": [],
+      "org": "Asia-Plus",
+      "container": "Asia-Plus (Dushanbe), citing Eurasianet",
+      "publisher": "Asia-Plus",
+      "date": "2020-08-21",
+      "url": "https://asiaplus.news/en/2020/08/21/small-scale-entrepreneurship-is-a-lifeline-for-tajik-women-abandoned-by-their-migrant-husbands/",
+      "type": "news",
+      "notes": "Tajik outlet summarising Eurasianet reporting on abandoned wives of migrants; government 2019 migration figures."
+    },
+    {
+      "id": "tj-unwomen-2016",
+      "kind": "html",
+      "title": "Abandoned wives of Tajik migrants overcome hurdles through self-help groups",
+      "authors": [],
+      "org": "UN Women",
+      "container": "UN Women website",
+      "publisher": "UN Women",
+      "date": "2016-09",
+      "url": "https://www.unwomen.org/en/news/stories/2016/9/feature-story-abandoned-wives-of-tajik-migrants-overcome-hurdles",
+      "type": "intergovernmental report",
+      "notes": "UN Women feature on its 2013-2016 project for abandoned migrant families; Decree No. 448 (2015). Date from URL."
+    },
+    {
+      "id": "tj-hrw-wr2025",
+      "kind": "html",
+      "title": "World Report 2025: Tajikistan",
+      "authors": [],
+      "org": "Human Rights Watch",
+      "container": "Human Rights Watch website",
+      "publisher": "Human Rights Watch",
+      "date": "2025",
+      "url": "https://www.hrw.org/world-report/2025/country-chapters/tajikistan",
+      "type": "NGO report",
+      "notes": "Annual country chapter covering 2024: clothing law, jailed journalists, domestic violence, professions banned for women."
+    }
+  ],
+  "quotes": [
+    {
+      "id": "tj-q01",
+      "text": "After he beat me, I narrowly escaped and went to the city prosecutor's office covered in blood,",
+      "speaker": "Zebo Z. (pseudonym), 28, survivor of domestic violence",
+      "speaker_role": "Tajik domestic violence survivor quoted by Human Rights Watch",
+      "source_id": "tj-hrw-2019",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Summary",
+      "paragraph": "1",
+      "era": "today",
+      "topic": "domestic-violence",
+      "context": "Opening of HRW's 2019 report; the prosecutor she turned to asked whether she was to blame and phoned her husband."
+    },
+    {
+      "id": "tj-q02",
+      "text": "In Tajikistan, you find domestic violence with every step. There's violence in nearly every family.",
+      "speaker": "Social worker at a women's crisis center in a southern province (name withheld)",
+      "speaker_role": "Tajik crisis-center social worker quoted by Human Rights Watch",
+      "source_id": "tj-hrw-2019",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Prevalence of Domestic Violence and Limits of Data Collection",
+      "paragraph": "3",
+      "era": "today",
+      "topic": "domestic-violence",
+      "context": "Explaining the prevalence of abuse; the phrase gave the 2019 HRW report its title."
+    },
+    {
+      "id": "tj-q03",
+      "text": "If a family does not have enough money or food to provide for their children, then a girl can be married off to become a second or third wife, thereby displacing the economic burden from the family.",
+      "speaker": "Dilbar D. (pseudonym), director of a women's crisis center in southern Tajikistan",
+      "speaker_role": "Tajik women's crisis-center director quoted by Human Rights Watch",
+      "source_id": "tj-hrw-2019",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Polygamy",
+      "paragraph": "4",
+      "era": "today",
+      "topic": "polygamy",
+      "context": "Explaining why bigamy and polygamy persist in her community."
+    },
+    {
+      "id": "tj-q04",
+      "text": "After I got married, I announced that I wanted to continue my studies, but my in-laws and my husband said that if I went to school and spent time around men, I would become a prostitute,",
+      "speaker": "Shahnoza S. (pseudonym), survivor of domestic violence",
+      "speaker_role": "Tajik domestic violence survivor quoted by Human Rights Watch",
+      "source_id": "tj-hrw-2019",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Economic Dependence on Abusers",
+      "paragraph": "5",
+      "era": "today",
+      "topic": "education",
+      "context": "Describing how her husband's family kept her from studying or working outside the home."
+    },
+    {
+      "id": "tj-q05",
+      "text": "He promised to build another house for me but ended up keeping me in a shed, like a slave. He denied me clothing, food.",
+      "speaker": "Zulayho Z. (pseudonym), survivor of domestic violence in Shaartuz",
+      "speaker_role": "Tajik domestic violence survivor quoted by Human Rights Watch",
+      "source_id": "tj-hrw-2019",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Polygamy",
+      "paragraph": "2",
+      "era": "today",
+      "topic": "polygamy",
+      "context": "Describing life as a second wife living in the same household as her husband's first wife."
+    },
+    {
+      "id": "tj-q06",
+      "text": "In Tajik society, people simply do not know about the law, so they do not seek help from the police and prosecutor's office,",
+      "speaker": "Shamsiya S., representative of the NGO Hamroz in southern Tajikistan",
+      "speaker_role": "Tajik women's NGO worker quoted by Human Rights Watch",
+      "source_id": "tj-hrw-2019",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Lack of Information and Awareness",
+      "paragraph": "12",
+      "era": "today",
+      "topic": "domestic-violence",
+      "context": "On low public awareness of the 2013 Family Violence Law."
+    },
+    {
+      "id": "tj-q07",
+      "text": "We employ a mullah who explains the law from the perspective of the Koran and the role of women in Islam,",
+      "speaker": "Farishtamoh F., representative of a women's crisis center",
+      "speaker_role": "Tajik crisis-center worker quoted by Human Rights Watch",
+      "source_id": "tj-hrw-2019",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Implementation of the Family Violence Law",
+      "paragraph": "3",
+      "era": "today",
+      "topic": "religion",
+      "context": "On using state-employed mullahs to teach men about the Family Violence Law."
+    },
+    {
+      "id": "tj-q08",
+      "text": "resurgence of patriarchal attitudes subordinating women and of strong stereotypes regarding their roles and responsibilities in the family and society",
+      "speaker": "UN CEDAW Committee (2007), quoted by Human Rights Watch",
+      "speaker_role": "CEDAW Committee",
+      "source_id": "tj-hrw-2019",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajik Domestic Legal Framework Prior to the Family Violence Law",
+      "paragraph": "2",
+      "era": "today",
+      "topic": "patriarchy",
+      "context": "The Committee's 2007 concern, cited by HRW in its account of the decade-long campaign for a domestic violence law."
+    },
+    {
+      "id": "tj-q09",
+      "text": "Now they talk about their experiences at crisis centres, but not at home. Some were girls of 13 when it happened.",
+      "speaker": "Activist from the Gamkhori crisis centre, Khatlon region",
+      "speaker_role": "Tajik women's crisis-centre activist quoted by Amnesty International",
+      "source_id": "tj-amnesty-2009",
+      "pdf_page": 19,
+      "printed_page": null,
+      "section": "3.3.1. Violence against women in the context of the civil war",
+      "paragraph": "45",
+      "era": "independence",
+      "topic": "civil-war",
+      "context": "On survivors of sexual violence during the 1992-1997 civil war who began speaking about it years later."
+    },
+    {
+      "id": "tj-q10",
+      "text": "During the civil war, violence against all citizens in Tajikistan intensified, but women were subjected to various forms of gender-based violence, including rape, torture, verbal abuse, harassment, and forced marriage.",
+      "speaker": "Robin Haarr, researcher, quoted by Amnesty International",
+      "speaker_role": "Researcher on violence against women in Tajikistan",
+      "source_id": "tj-amnesty-2009",
+      "pdf_page": 19,
+      "printed_page": null,
+      "section": "3.3.1. Violence against women in the context of the civil war",
+      "paragraph": "45",
+      "era": "independence",
+      "topic": "civil-war",
+      "context": "Quoted in Amnesty's 2009 report, section on violence against women in the civil war."
+    },
+    {
+      "id": "tj-q11",
+      "text": "If there had been a shelter in our region, maybe we could have saved her life. And we could have helped many more women!",
+      "speaker": "Staff member of an NGO women's centre in a southern district",
+      "speaker_role": "Tajik NGO worker quoted by Amnesty International",
+      "source_id": "tj-amnesty-2009",
+      "pdf_page": 18,
+      "printed_page": null,
+      "section": "3.2.2. Labour migration",
+      "paragraph": "43",
+      "era": "today",
+      "topic": "domestic-violence",
+      "context": "After a 23-year-old woman, mistreated by her in-laws while her husband worked in Russia, took her own life in January 2008."
+    },
+    {
+      "id": "tj-q12",
+      "text": "The primary duty of women is to give birth to healthy children, and to bring them up as normal people, then there will be no violence in the family, and our life will be good.",
+      "speaker": "Deputy Governor of a local khukumat (district administration)",
+      "speaker_role": "Tajik local official quoted by Amnesty International",
+      "source_id": "tj-amnesty-2009",
+      "pdf_page": 11,
+      "printed_page": null,
+      "section": "2.2. Status of women",
+      "paragraph": "20",
+      "era": "today",
+      "topic": "patriarchy",
+      "context": "Said to Amnesty on 7 July 2009; quoted at the head of the report's section on the status of women."
+    },
+    {
+      "id": "tj-q13",
+      "text": "upon independence, as the country moved away from its Soviet past, hard-line patriarchal values, presented with religious overtones, gained prominence in public discourse",
+      "speaker": "UN Special Rapporteur on violence against women (Yakin Ertürk), quoted by Amnesty International",
+      "speaker_role": "UN Special Rapporteur",
+      "source_id": "tj-amnesty-2009",
+      "pdf_page": 11,
+      "printed_page": null,
+      "section": "2.2. Status of women",
+      "paragraph": "22",
+      "era": "independence",
+      "topic": "patriarchy",
+      "context": "From her report on Tajikistan, quoted in Amnesty's 2009 report."
+    },
+    {
+      "id": "tj-q14",
+      "text": "I had to choose between my career and my faith, and I chose the latter,",
+      "speaker": "Salomat (full name withheld), medical-school graduate",
+      "speaker_role": "Tajik woman quoted by RFE/RL",
+      "source_id": "tj-rferl-hijab-2024",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajikistan Set To Outlaw Islamic Hijab After Years Of Unofficial Ban",
+      "paragraph": "2",
+      "era": "today",
+      "topic": "dress",
+      "context": "Barred from hospital work because she wears a hijab, she became a masseuse in a Dushanbe salon (RFE/RL, June 2024)."
+    },
+    {
+      "id": "tj-q15",
+      "text": "It's important to have the freedom to choose our own clothes. There shouldn't be a law ordering us what to wear,",
+      "speaker": "Munira Shahidi, expert on art and culture",
+      "speaker_role": "Tajik cultural expert quoted by RFE/RL",
+      "source_id": "tj-rferl-hijab-2024",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajikistan Set To Outlaw Islamic Hijab After Years Of Unofficial Ban",
+      "paragraph": "12",
+      "era": "today",
+      "topic": "dress",
+      "context": "Reacting to the draft 2024 ban on clothing 'alien to Tajik culture'."
+    },
+    {
+      "id": "tj-q16",
+      "text": "For five years I worked at various places that didn't mind me wearing the hijab, but I didn't like those jobs and, besides, the ban on the hijab kept expanding,",
+      "speaker": "Unnamed 42-year-old university teacher in Khujand",
+      "speaker_role": "Tajik woman quoted by RFE/RL",
+      "source_id": "tj-rferl-hijab-2024",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajikistan Set To Outlaw Islamic Hijab After Years Of Unofficial Ban",
+      "paragraph": "16",
+      "era": "today",
+      "topic": "dress",
+      "context": "Explaining why she finally gave up her hijab to take a university post."
+    },
+    {
+      "id": "tj-q17",
+      "text": "Nobody has the right to dictate to us by law what is culturally appropriate clothing. The right to self-determination, the right to choose what we are and how we present ourselves, makes us proud women of Tajikistan.",
+      "speaker": "Anonymous Tajik activist",
+      "speaker_role": "Tajik women's rights activist quoted by Alva Omarova (Vlast.kz / Global Voices)",
+      "source_id": "tj-globalvoices-2024",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Implementing the new law",
+      "paragraph": "7",
+      "era": "today",
+      "topic": "dress",
+      "context": "Responding to the June 2024 law banning clothing deemed inconsistent with national culture."
+    },
+    {
+      "id": "tj-q18",
+      "text": "We are comfortable with what we earn. Today, not only do we provide for our families, but we also invest in our business and train other women.",
+      "speaker": "Sayohat Tashbekova, 33, abandoned wife of a migrant worker",
+      "speaker_role": "Tajik self-help group member quoted by UN Women",
+      "source_id": "tj-unwomen-2016",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Abandoned wives of Tajik migrants overcome hurdles through self-help groups",
+      "paragraph": "12",
+      "era": "today",
+      "topic": "migration",
+      "context": "On the sewing and knitting self-help group she built with other abandoned wives in the Rasht area."
+    },
+    {
+      "id": "tj-q19",
+      "text": "Our project was unique because it targeted women, wives of migrant workers, who were not considered as a vulnerable group in Tajikistan,",
+      "speaker": "Zarina Urakova, UN Women Project Coordinator",
+      "speaker_role": "UN Women project coordinator in Tajikistan",
+      "source_id": "tj-unwomen-2016",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Abandoned wives of Tajik migrants overcome hurdles through self-help groups",
+      "paragraph": "14",
+      "era": "today",
+      "topic": "migration",
+      "context": "On a 2013-2016 project for abandoned families of labour migrants."
+    },
+    {
+      "id": "tj-q20",
+      "text": "All the men in our area go to Russia for earnings, and my husband was one of the 'Russians.' I found nothing strange in that,",
+      "speaker": "Sitora (partial name), 37, of Qumsangir (now Jaihun) district",
+      "speaker_role": "Tajik woman abandoned by a migrant husband, quoted by Eurasianet via Asia-Plus",
+      "source_id": "tj-asiaplus-2020",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Small-scale entrepreneurship is a lifeline for Tajik women abandoned by their migrant husbands",
+      "paragraph": "8",
+      "era": "today",
+      "topic": "migration",
+      "context": "Her husband later divorced her by phone from Russia; she set up her own sewing shop."
+    },
+    {
+      "id": "tj-q21",
+      "text": "The wearing of the veil is not really the issue. But the veil is part of the purdah system, and this symbolizes the whole system of relegation of women to a secluded world that doesn't allow their participation in public affairs,",
+      "speaker": "Daria Fane, U.S. State Department official formerly stationed in Uzbekistan and Tajikistan",
+      "speaker_role": "Researcher on the Soviet unveiling campaign",
+      "source_id": "tj-rferl-2003",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Afghanistan: Soviet History Provides Lessons -- Good And Bad -- For Women",
+      "paragraph": "8",
+      "era": "early-soviet",
+      "topic": "unveiling",
+      "context": "At a 2003 Harvard panel comparing the 1927 hujum with Afghanistan."
+    },
+    {
+      "id": "tj-q22",
+      "text": "concern that child marriage is often administered as a religious ceremony, facilitated by the use of falsified birth certificates and the frequent use of an exception under article 13 of the Family Code.",
+      "speaker": "UN CEDAW Committee",
+      "speaker_role": "CEDAW Committee",
+      "source_id": "tj-cedaw-co-7",
+      "pdf_page": 9,
+      "printed_page": null,
+      "section": "Harmful practices",
+      "paragraph": "34",
+      "era": "today",
+      "topic": "harmful-practices",
+      "context": "Concluding observations on Tajikistan's seventh periodic report, February 2024."
+    },
+    {
+      "id": "tj-q23",
+      "text": "Yet, on the whole, the Jadids took a conservative approach to women's issues.",
+      "speaker": "Keith Hitchins, historian",
+      "speaker_role": "Author of the Encyclopaedia Iranica entry on Jadidism",
+      "source_id": "tj-iranica-jadidism",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Jadidism",
+      "paragraph": "24",
+      "era": "pre-soviet",
+      "topic": "jadids",
+      "context": "Assessing the Bukharan and Turkestani reformers who urged girls' schooling and criticised polygyny before 1917."
+    },
+    {
+      "id": "tj-q24",
+      "text": "Marriage was a crucial mechanism for regulating relations between and within nomadic and settled groups.",
+      "speaker": "Shoshana Keller, historian, Hamilton College",
+      "speaker_role": "Historian of Soviet Central Asia",
+      "source_id": "tj-hamilton-keller",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Creating Soviet Central Asians, continued (Soviet Central Asians 3)",
+      "paragraph": "4",
+      "era": "pre-soviet",
+      "topic": "marriage",
+      "context": "Explaining why customs such as bride-price and early marriage resisted Soviet reform."
+    },
+    {
+      "id": "tj-q25",
+      "text": "Rural women (a solid majority of all women) experienced less change, as customs like polygyny were easier to continue on the collective farms.",
+      "speaker": "Shoshana Keller, historian, Hamilton College",
+      "speaker_role": "Historian of Soviet Central Asia",
+      "source_id": "tj-hamilton-keller",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Creating Soviet Central Asians, continued (Soviet Central Asians 3)",
+      "paragraph": "5",
+      "era": "late-soviet",
+      "topic": "polygamy",
+      "context": "On the uneven results of Soviet emancipation policy by the 1970s."
+    },
+    {
+      "id": "tj-q26",
+      "text": "According to experts the patriarchal structure and family and marital relations weren't broken in Tajikistan in spite of the women participation in the paid work, policy of destroying a religious custom and emancipation of women.",
+      "speaker": "Khalimakhon Khushkadamova, Tajik sociologist",
+      "speaker_role": "Tajik sociologist",
+      "source_id": "tj-khushkadamova",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Family and Marital Relations in the Post-Soviet Tajikistan",
+      "paragraph": "8",
+      "era": "late-soviet",
+      "topic": "family",
+      "context": "Summing up the limits of Soviet emancipation policy in a 2010 article on post-Soviet family life."
+    }
+  ],
+  "facts": [
+    {
+      "id": "tj-f01",
+      "era": "pre-soviet",
+      "topic": "seclusion",
+      "date": null,
+      "claim": "According to researcher Daria Fane, who served in Uzbekistan and Tajikistan, seclusion, veiling and near-total illiteracy were the norm for women in pre-Soviet Central Asia.",
+      "source_id": "tj-rferl-2003",
+      "passage": "Daria Fane is a U.S. State Department official who was stationed in Uzbekistan and Tajikistan. She told the panel that seclusion, veiling, and nearly 100 percent illiteracy was the norm for women in pre-Soviet Central Asia.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Afghanistan: Soviet History Provides Lessons -- Good And Bad -- For Women",
+      "paragraph": "5"
+    },
+    {
+      "id": "tj-f02",
+      "era": "pre-soviet",
+      "topic": "veiling",
+      "date": null,
+      "claim": "In the 1920s Uzbek and Sart town women were fully covered by the paranji, and polygyny and child marriage were widely practised in Central Asia.",
+      "source_id": "tj-hamilton-keller",
+      "passage": "In the 1920s Russian communists were horrified by the condition of Central Asian women. Uzbek and Sart town-dwellers were completely hidden by the burqa-like paranji, polygyny and child marriage were widely practiced, illiteracy and poor health were everywhere.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Creating Soviet Central Asians, continued (Soviet Central Asians 3)",
+      "paragraph": "2"
+    },
+    {
+      "id": "tj-f03",
+      "era": "pre-soviet",
+      "topic": "bride-price",
+      "date": null,
+      "claim": "Tajik custom required a high bride-price from suitors, which the Library of Congress study says made monogamy the usual form of marriage even though Islam permits polygamy.",
+      "source_id": "tj-loc-gender",
+      "passage": "Although Islam permits polygamy, that practice has been illegal in Tajikistan for about seventy years; monogamy is the more typical form of spousal relationship because of the high bride-price traditionally required of suitors.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajikistan: Gender and Family Structure",
+      "paragraph": "2"
+    },
+    {
+      "id": "tj-f04",
+      "era": "pre-soviet",
+      "topic": "family",
+      "date": null,
+      "claim": "The traditional core of settled Tajik society was the extended family, in which married sons brought their wives into the parents' household.",
+      "source_id": "tj-loc-gender",
+      "passage": "The core of the traditional social structure of Tajiks and other sedentary peoples of Central Asia is usually the extended family, which is composed of an adult couple, their unmarried daughters, and their married sons and their wives and children.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajikistan: Gender and Family Structure",
+      "paragraph": "2"
+    },
+    {
+      "id": "tj-f05",
+      "era": "pre-soviet",
+      "topic": "jadids",
+      "date": null,
+      "claim": "Jadidism was a reform movement among Muslim intellectuals, mainly Uzbeks and Tajiks, from the early 1900s to the 1920s.",
+      "source_id": "tj-iranica-jadidism",
+      "passage": "a movement of reform among Muslim intellectuals in Central Asia, mainly among the Uzbeks and the Tajiks, from the first years of the 20th century to the 1920s.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Jadidism",
+      "paragraph": "1"
+    },
+    {
+      "id": "tj-f06",
+      "era": "pre-soviet",
+      "topic": "jadids",
+      "date": null,
+      "claim": "The Jadid reformers tried to improve women's status in two areas: education and marriage.",
+      "source_id": "tj-iranica-jadidism",
+      "passage": "The Jadids regarded women as members of the community, too, and they strove to improve their status in two areas in particular: education and marriage.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Jadidism",
+      "paragraph": "24"
+    },
+    {
+      "id": "tj-f08",
+      "era": "pre-soviet",
+      "topic": "jadids",
+      "date": "1912",
+      "claim": "In 1912 reformers in Bukhara obtained the emir's permission to publish a Tajik-language newspaper.",
+      "source_id": "tj-iranica-jadidism",
+      "passage": "In 1912, after a four year absence of the Jadid press, reformers in Bukhara obtained the emir's permission, apparently through the intervention of the Russian agent, to publish a Tajik-language newspaper",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Jadidism",
+      "paragraph": "14"
+    },
+    {
+      "id": "tj-f09",
+      "era": "early-soviet",
+      "topic": "unveiling",
+      "date": "1927",
+      "claim": "In spring 1927 the Uzbek Communist Party's women's section launched the hujum ('assault'), a shock campaign against the paranji.",
+      "source_id": "tj-hamilton-keller",
+      "passage": "In the spring of 1927 the Uzbek Communist Party, lead by its women's section, launched a shock campaign against the paranji, appropriately called \"the hujum,\" or assault.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Creating Soviet Central Asians, continued (Soviet Central Asians 3)",
+      "paragraph": "4"
+    },
+    {
+      "id": "tj-f10",
+      "era": "early-soviet",
+      "topic": "unveiling",
+      "date": "1927",
+      "claim": "The unveiling campaign came with campaigns against bride-price, bride abduction, child marriage, seclusion and polygyny.",
+      "source_id": "tj-hamilton-keller",
+      "passage": "The unveiling campaign was accompanied by campaigns against brideprice, bride abduction, child marriage, the seclusion of women from public life, and polygyny.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Creating Soviet Central Asians, continued (Soviet Central Asians 3)",
+      "paragraph": "4"
+    },
+    {
+      "id": "tj-f11",
+      "era": "early-soviet",
+      "topic": "unveiling",
+      "date": "1927",
+      "claim": "The hujum of 1927-1928 featured mass unveilings: 10,000 women dropped their veils on one day and about 70,000 more soon after.",
+      "source_id": "tj-rferl-2003",
+      "passage": "The Soviets saw these women as oppressed by Islamic customs and proceeded to \"emancipate\" them in the \"hudjum\" campaign of 1927 and 1928. The program was marked by mass unveilings. On one day alone, 10,000 women cast off their veils, followed by another 70,000 shortly after.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Afghanistan: Soviet History Provides Lessons -- Good And Bad -- For Women",
+      "paragraph": "6"
+    },
+    {
+      "id": "tj-f12",
+      "era": "early-soviet",
+      "topic": "violence",
+      "date": "1927",
+      "claim": "A violent backlash followed: unveiled women were targeted, and hundreds were killed between 1927 and 1929.",
+      "source_id": "tj-rferl-2003",
+      "passage": "But a backlash soon followed. Unveiled women became targets of terror and violence, with hundreds killed between 1927 and 1929.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Afghanistan: Soviet History Provides Lessons -- Good And Bad -- For Women",
+      "paragraph": "7"
+    },
+    {
+      "id": "tj-f13",
+      "era": "early-soviet",
+      "topic": "unveiling",
+      "date": null,
+      "claim": "Many women re-veiled (up to 80 percent at one point), and in Tajikistan veiling continued into the 1950s.",
+      "source_id": "tj-rferl-2003",
+      "passage": "At one point, up to 80 percent of women who cast off their veils eventually wore them again. Fane's research shows that veiling in Tajikistan continued into the 1950s.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Afghanistan: Soviet History Provides Lessons -- Good And Bad -- For Women",
+      "paragraph": "9"
+    },
+    {
+      "id": "tj-f14",
+      "era": "early-soviet",
+      "topic": "unveiling",
+      "date": null,
+      "claim": "In the 1930s Soviet authorities ran a campaign for women's equality in Tajikistan that at first met intense public opposition.",
+      "source_id": "tj-loc-gender",
+      "passage": "During the 1930s, the Soviet authorities launched a campaign for women's equality in Tajikistan, as they did elsewhere in Central Asia. Eventually major changes resulted from such programs, but initially they provoked intense public opposition.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajikistan: Gender and Family Structure",
+      "paragraph": "2"
+    },
+    {
+      "id": "tj-f15",
+      "era": "early-soviet",
+      "topic": "violence",
+      "date": null,
+      "claim": "Tajik women who appeared in public unveiled were ostracized and some were killed by relatives for 'shaming' their families.",
+      "source_id": "tj-loc-gender",
+      "passage": "For example, women who appeared in public without the traditional all-enveloping veil were ostracized by society or even killed by relatives for supposedly shaming their families by what was considered unchaste behavior.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajikistan: Gender and Family Structure",
+      "paragraph": "2"
+    },
+    {
+      "id": "tj-f16",
+      "era": "early-soviet",
+      "topic": "literacy",
+      "date": "1926",
+      "claim": "The 1926 Soviet census found literacy of 4 percent among Tajik men and 0.1 percent among Tajik women.",
+      "source_id": "tj-loc-education",
+      "passage": "According to the first Soviet census, in 1926 the literacy rate was 4 percent for Tajik men and 0.1 percent for Tajik women in the territory of present-day Tajikistan and in the Republic of Uzbekistan.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajikistan: Education",
+      "paragraph": "2"
+    },
+    {
+      "id": "tj-f17",
+      "era": "early-soviet",
+      "topic": "education",
+      "date": null,
+      "claim": "When the Soviet state expanded state schools in the late 1930s, opponents, especially Islamic leaders, burned some schools and killed some teachers.",
+      "source_id": "tj-loc-education",
+      "passage": "During the late 1930s, the Soviet government began to expand the network of state-run schools. There was strong public opposition to this change, especially from Islamic leaders. As a result, some new state schools were burned and some teachers were killed.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajikistan: Education",
+      "paragraph": "2"
+    },
+    {
+      "id": "tj-f18",
+      "era": "early-soviet",
+      "topic": "childcare",
+      "date": null,
+      "claim": "In Tajikistan women protested a factory daycare they feared would 'turn their children into Russians'.",
+      "source_id": "tj-hamilton-keller",
+      "passage": "In Tajikistan women protested a factory daycare that they feared would \"turn their children into Russians,\" which was indeed the point",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Creating Soviet Central Asians, continued (Soviet Central Asians 3)",
+      "paragraph": "3"
+    },
+    {
+      "id": "tj-f19",
+      "era": "early-soviet",
+      "topic": "violence",
+      "date": null,
+      "claim": "The Soviet liberation campaigns provoked widespread violence, including attacks on schools and the murder of women who sought divorce or unveiled.",
+      "source_id": "tj-hamilton-keller",
+      "passage": "The campaigns led to widespread violence: men destroyed schools rather than let their daughters attend, or assaulted and murdered women who asked for divorce or unveiled themselves.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Creating Soviet Central Asians, continued (Soviet Central Asians 3)",
+      "paragraph": "5"
+    },
+    {
+      "id": "tj-f20",
+      "era": "late-soviet",
+      "topic": "labor",
+      "date": null,
+      "claim": "In the early 1980s women were 52 percent of collective-farm workers but only 38 percent of industrial workers and 28 percent of civil servants.",
+      "source_id": "tj-loc-gender",
+      "passage": "In the early 1980s, women made up 51 percent of Tajikistan's population and 52 percent of the work force on collective farms, but only 38 percent of the industrial labor force, 16 percent of transportation workers, 14 percent of communications workers, and 28 percent of civil servants.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajikistan: Gender and Family Structure",
+      "paragraph": "2"
+    },
+    {
+      "id": "tj-f21",
+      "era": "late-soviet",
+      "topic": "cotton",
+      "date": null,
+      "claim": "Women formed the core of the farm workforce in cotton and some fruit and vegetable production.",
+      "source_id": "tj-loc-gender",
+      "passage": "Despite all this, women provided the core of the work force in certain areas of agriculture, especially the production of cotton and some fruits and vegetables.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajikistan: Gender and Family Structure",
+      "paragraph": "2"
+    },
+    {
+      "id": "tj-f22",
+      "era": "late-soviet",
+      "topic": "childcare",
+      "date": null,
+      "claim": "By the end of the 1980s preschools had places for only 16.5 percent of children, and 2.4 percent of rural children.",
+      "source_id": "tj-loc-gender",
+      "passage": "By the end of the 1980s, Tajikistan's preschools could accommodate only 16.5 percent of the children of appropriate age overall and only 2.4 percent of the rural children.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajikistan: Gender and Family Structure",
+      "paragraph": "2"
+    },
+    {
+      "id": "tj-f23",
+      "era": "late-soviet",
+      "topic": "marriage-age",
+      "date": null,
+      "claim": "Under-age marriage of girls remained common in the late Soviet period despite official condemnation.",
+      "source_id": "tj-loc-gender",
+      "passage": "In the late Soviet period, Tajik girls still commonly married while under age despite official condemnation of this practice as a remnant of the \"feudal\" Central Asian mentality.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajikistan: Gender and Family Structure",
+      "paragraph": "2"
+    },
+    {
+      "id": "tj-f24",
+      "era": "late-soviet",
+      "topic": "leadership",
+      "date": null,
+      "claim": "The Communist Party of Tajikistan, the government and economic management were largely run by men.",
+      "source_id": "tj-loc-gender",
+      "passage": "Women were underrepresented in government and management positions relative to their proportion of the republic's population. The Communist Party of Tajikistan, the government (especially the higher offices), and economic management organizations were largely directed by men.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajikistan: Gender and Family Structure",
+      "paragraph": "2"
+    },
+    {
+      "id": "tj-f25",
+      "era": "late-soviet",
+      "topic": "labor",
+      "date": "1991",
+      "claim": "In the late Soviet period women made up 83.7 percent of health workers and half of education workers, and about 40 percent of the workforce in 1991.",
+      "source_id": "tj-khushkadamova",
+      "passage": "In the public health the women accounted for 83,7% of all the workers, in offices of culture - 56,8%, in the system of education - 50%. In 1991 the women accounted for about 40% of the working force.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Family and Marital Relations in the Post-Soviet Tajikistan",
+      "paragraph": "6"
+    },
+    {
+      "id": "tj-f26",
+      "era": "late-soviet",
+      "topic": "bride-price",
+      "date": "1986",
+      "claim": "Bride-price persisted in Soviet Tajikistan but was officially branded a 'feudal survival' and was only openly written about from 1986 under glasnost.",
+      "source_id": "tj-khushkadamova",
+      "passage": "This form of ransom occurred during the soviet period but it was automatically considered as a feudal lordbai survivals. It was openly published only in 1986 during the period of democratization and glasnost.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Family and Marital Relations in the Post-Soviet Tajikistan",
+      "paragraph": "10"
+    },
+    {
+      "id": "tj-f27",
+      "era": "late-soviet",
+      "topic": "marriage",
+      "date": null,
+      "claim": "In the Soviet period religious nikoh weddings also took place, but officiating one without civil registration was prohibited.",
+      "source_id": "tj-khushkadamova",
+      "passage": "During the soviet period the marriage in Tajikistan was also entered into according to a religious custom \"nikokh\" but without a document confirming a registration of the marriage in the registry office it was prohibited to officiate.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Family and Marital Relations in the Post-Soviet Tajikistan",
+      "paragraph": "8"
+    },
+    {
+      "id": "tj-f28",
+      "era": "late-soviet",
+      "topic": "literacy",
+      "date": null,
+      "claim": "Soviet Tajikistan officially reached about 99 percent literacy and an 11-grade general education system.",
+      "source_id": "tj-jica-2008",
+      "passage": "During the Soviet period, Tajikistan achieved a great increase in the level of people's literacy, which was estimated officially as high as 99% and had a developed system of general basic education (11 grades), as well as quite educated labor resources.",
+      "pdf_page": 13,
+      "printed_page": null,
+      "section": "2. The Development Context in Tajikistan and General Situation of Women",
+      "paragraph": "37"
+    },
+    {
+      "id": "tj-f29",
+      "era": "independence",
+      "topic": "civil-war",
+      "date": "1992",
+      "claim": "The 1992-1997 civil war killed more than 60,000 people, displaced about 600,000 and left 26,000 women widowed.",
+      "source_id": "tj-amnesty-2009",
+      "passage": "The war resulted in the death of more than 60,000 people. Approximately 600,000 people were displaced, 26,000 women were widowed and 55,000 children were orphaned.",
+      "pdf_page": 10,
+      "printed_page": null,
+      "section": "2.1. Political and economic conditions",
+      "paragraph": "18"
+    },
+    {
+      "id": "tj-f30",
+      "era": "independence",
+      "topic": "civil-war",
+      "date": "1992",
+      "claim": "HRW puts civil war deaths at a minimum of 50,000, mostly men; with male migration this created a gender imbalance linked to more polygamous and forced marriages.",
+      "source_id": "tj-hrw-2019",
+      "passage": "Male labor migration and the legacy of Tajikistan's 1992-1997 civil war, which resulted in a minimum of 50,000 deaths, largely of men, has led to a severe gender imbalance, contributing to reported increases in the number of women entering into polygamous and forced marriages due to a dearth of males in the country.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Prevalence of Domestic Violence and Limits of Data Collection",
+      "paragraph": "7"
+    },
+    {
+      "id": "tj-f31",
+      "era": "independence",
+      "topic": "education",
+      "date": null,
+      "claim": "After the civil war many parents kept daughters home from school for fear of harassment on the streets.",
+      "source_id": "tj-amnesty-2009",
+      "passage": "In the aftermath of the civil war many parents feared that their daughters would be harassed on the streets and did not let them go to school.",
+      "pdf_page": 20,
+      "printed_page": null,
+      "section": "3.3.1. Violence against women in the context of the civil war",
+      "paragraph": "47"
+    },
+    {
+      "id": "tj-f32",
+      "era": "independence",
+      "topic": "education",
+      "date": null,
+      "claim": "About 20 percent of schools (126) were destroyed in the civil war.",
+      "source_id": "tj-jica-2008",
+      "passage": "According to the IMF and the WB, about 20% (or 126 schools) of all schools were destroyed during the civil war",
+      "pdf_page": 13,
+      "printed_page": null,
+      "section": "2. The Development Context in Tajikistan and General Situation of Women",
+      "paragraph": "37"
+    },
+    {
+      "id": "tj-f33",
+      "era": "independence",
+      "topic": "education",
+      "date": null,
+      "claim": "The share of girls among university students fell from 34 percent in 1991-1992 to 25 percent in 2003-2004.",
+      "source_id": "tj-jica-2008",
+      "passage": "As for universities, here the share of girls reduced from 34% in 1991-1992 to 25% in 2003-2004.",
+      "pdf_page": 13,
+      "printed_page": null,
+      "section": "2. The Development Context in Tajikistan and General Situation of Women",
+      "paragraph": "37"
+    },
+    {
+      "id": "tj-f34",
+      "era": "independence",
+      "topic": "education",
+      "date": null,
+      "claim": "HRW reports women were 51 percent of higher-education students in 1991 but under 37 percent by 2016.",
+      "source_id": "tj-hrw-2019",
+      "passage": "Women made up fully half of the population, and 51 percent of students enrolled in higher educational institutions in 1991. By 2016, that enrollment figure had dropped to lower than 37 percent.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Geographic, Social, and Economic Context",
+      "paragraph": "10"
+    },
+    {
+      "id": "tj-f35",
+      "era": "independence",
+      "topic": "polygamy",
+      "date": "1991",
+      "claim": "A Tajik sociologist links the spread of polygamy to the civil war, noting more than 24,000 women widowed in 1991-1992.",
+      "source_id": "tj-khushkadamova",
+      "passage": "Plural marriage distribution in Tajikistan is associated with the civil war consequences. During the period 1991-1992 more than 24 thousands women became widows.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Family and Marital Relations in the Post-Soviet Tajikistan",
+      "paragraph": "15"
+    },
+    {
+      "id": "tj-f36",
+      "era": "independence",
+      "topic": "marriage-age",
+      "date": null,
+      "claim": "During the war years parents married off girls as young as 13-15 to protect family 'honour'.",
+      "source_id": "tj-khushkadamova",
+      "passage": "During this period the parents married off the girls under age of 13-15 years in order to save the family honor.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Family and Marital Relations in the Post-Soviet Tajikistan",
+      "paragraph": "15"
+    },
+    {
+      "id": "tj-f37",
+      "era": "independence",
+      "topic": "violence",
+      "date": null,
+      "claim": "Violence against women became more common during and after the 1990s civil conflict.",
+      "source_id": "tj-jica-2008",
+      "passage": "Violence against women has become all the more common phenomenon in Tajik society during and after the civil conflict in Tajikistan in 1990's.",
+      "pdf_page": 14,
+      "printed_page": null,
+      "section": "2. The Development Context in Tajikistan and General Situation of Women",
+      "paragraph": "43"
+    },
+    {
+      "id": "tj-f38",
+      "era": "independence",
+      "topic": "law",
+      "date": "1994-11",
+      "claim": "The Constitution adopted in November 1994 gives men and women equal rights, including in divorce.",
+      "source_id": "tj-hrw-2019",
+      "passage": "Tajikistan's Constitution, adopted in November 1994, provides for equal rights between men and women and equal rights to spouses in the case of divorce.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajik Domestic Legal Framework Prior to the Family Violence Law",
+      "paragraph": "1"
+    },
+    {
+      "id": "tj-f39",
+      "era": "independence",
+      "topic": "migration",
+      "date": null,
+      "claim": "Labour migration is overwhelmingly male: women were only about 6 percent of migrants abroad.",
+      "source_id": "tj-jica-2008",
+      "passage": "Labor migration has mostly a \"male\" face. Women constitute only 6% of external migration. Prevalent majority of the migrants are illegally employed in the countries of destination and consequently deprived of social security benefits.",
+      "pdf_page": 14,
+      "printed_page": null,
+      "section": "2. The Development Context in Tajikistan and General Situation of Women",
+      "paragraph": "41"
+    },
+    {
+      "id": "tj-f40",
+      "era": "today",
+      "topic": "migration",
+      "date": null,
+      "claim": "Until 2008 an estimated 700,000 to one million Tajiks, mostly men, went to Russia for work each year.",
+      "source_id": "tj-amnesty-2009",
+      "passage": "It is estimated that until 2008 between 700,000 and one million Tajiks, mostly men, migrated to Russia for work each year.",
+      "pdf_page": 18,
+      "printed_page": null,
+      "section": "3.2.2. Labour migration",
+      "paragraph": "43"
+    },
+    {
+      "id": "tj-f41",
+      "era": "today",
+      "topic": "divorce",
+      "date": null,
+      "claim": "Migrant husbands often divorced wives at home by saying 'taloq' three times over the telephone.",
+      "source_id": "tj-amnesty-2009",
+      "passage": "Many interviews revealed that migrant husbands divorced their wives in their absence by saying \"taloq\" three times on the telephone after they had started a new family abroad.",
+      "pdf_page": 18,
+      "printed_page": null,
+      "section": "3.2.2. Labour migration",
+      "paragraph": "43"
+    },
+    {
+      "id": "tj-f43",
+      "era": "today",
+      "topic": "migration",
+      "date": "2009",
+      "claim": "An IOM study in 2009 estimated that 230,880 to 288,600 Tajik women and families had been abandoned by migrant workers and lived at or below the poverty line.",
+      "source_id": "tj-unwomen-2016",
+      "passage": "A 2009 study by the International Organization for Migrants found that between 230,880 and 288,600 Tajik women and families were abandoned by migrant workers and living at or below the poverty level",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Abandoned wives of Tajik migrants overcome hurdles through self-help groups",
+      "paragraph": "8"
+    },
+    {
+      "id": "tj-f44",
+      "era": "today",
+      "topic": "migration",
+      "date": "2015-07-02",
+      "claim": "Government Decree No. 448 of 2 July 2015 recognised abandoned wives and children of migrants as a socially vulnerable group entitled to free legal, economic and psycho-social services.",
+      "source_id": "tj-unwomen-2016",
+      "passage": "The project contributed towards the addition of abandoned wives and children of migrant workers as a new category of socially vulnerable group in the Government's Decree #448 passed on 2 July, 2015, which facilitates their access to free legal, economic and psycho-social services.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Abandoned wives of Tajik migrants overcome hurdles through self-help groups",
+      "paragraph": "14"
+    },
+    {
+      "id": "tj-f45",
+      "era": "today",
+      "topic": "migration",
+      "date": "2019",
+      "claim": "Of about 531,000 Tajiks who went to Russia for work in 2019, around 454,000 were men.",
+      "source_id": "tj-asiaplus-2020",
+      "passage": "Of the almost 531,000 Tajik nationals that the government estimates went to Russia for work in 2019, around 454,000 were men.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Small-scale entrepreneurship is a lifeline for Tajik women abandoned by their migrant husbands",
+      "paragraph": "10"
+    },
+    {
+      "id": "tj-f46",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2003",
+      "claim": "Activists formed a working group in 2003 to push for a domestic violence law; officials resisted for a decade.",
+      "source_id": "tj-hrw-2019",
+      "passage": "In 2003, activists formed a working group to push for the adoption of a specific domestic violence law. It took over a decade to bring a draft law to fruition, largely due to resistance from government officials.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajik Domestic Legal Framework Prior to the Family Violence Law",
+      "paragraph": "2"
+    },
+    {
+      "id": "tj-f47",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2013-03",
+      "claim": "Parliament passed the Law on the Prevention of Violence in the Family in March 2013, a victory for activists.",
+      "source_id": "tj-hrw-2019",
+      "passage": "Activists won a major victory in March 2013, when the Tajik Parliament passed the Family Violence Law",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajik Domestic Legal Framework Prior to the Family Violence Law",
+      "paragraph": "3"
+    },
+    {
+      "id": "tj-f48",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": null,
+      "claim": "The 2013 law focuses on prevention and does not make domestic violence a crime.",
+      "source_id": "tj-hrw-2019",
+      "passage": "As is clear from the law's title, its focus is on prevention, rather than protection or prosecution. The law does not criminalize domestic violence.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajik Domestic Legal Framework Prior to the Family Violence Law",
+      "paragraph": "3"
+    },
+    {
+      "id": "tj-f49",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": null,
+      "claim": "Under the 2013 law, officials may hold talks with abusers and victims to 'strengthen family ties', putting family unity ahead of victim protection.",
+      "source_id": "tj-hrw-2019",
+      "passage": "The law provides that agencies responsible for preventing family violence may conduct disciplinary conversations with perpetrators and victims of violence to identify the causes and circumstances of the violence, explain social and legal consequences of future violence, and \"strengthen family ties,\" placing a stronger emphasis on keeping the family unit together than protection for victims.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajik Domestic Legal Framework Prior to the Family Violence Law",
+      "paragraph": "5"
+    },
+    {
+      "id": "tj-f50",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": null,
+      "claim": "In 2013-2017 police received 1,296 domestic abuse complaints but only 65 criminal prosecutions were opened.",
+      "source_id": "tj-hrw-2019",
+      "passage": "a total of 1,296 complaints of domestic abuse were made to police, of which 1,036 were investigated by district police inspectors, and 260 by specially-appointed and trained inspectors for the prevention of domestic violence. 996 of those filed were complaints against men, compared with 296 made against women. Only 65 criminal prosecutions were initiated under various articles of the Criminal Code.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Summary",
+      "paragraph": "19"
+    },
+    {
+      "id": "tj-f51",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": null,
+      "claim": "In 2019 there were only four shelters for domestic violence survivors in a country of nearly nine million people.",
+      "source_id": "tj-hrw-2019",
+      "passage": "found a shelter for survivors of domestic violence, one of two in the capital and four in the entire country of nearly nine million people.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Summary",
+      "paragraph": "3"
+    },
+    {
+      "id": "tj-f52",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": null,
+      "claim": "So-called 'SMS divorce', a practice associated with migrant workers, was a factor in the passage of the Family Violence Law.",
+      "source_id": "tj-hrw-2019",
+      "passage": "This phenomenon of \"SMS\" divorce was a relevant factor in the passage of the Family Violence Law.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Implementation of the Family Violence Law",
+      "paragraph": "5"
+    },
+    {
+      "id": "tj-f53",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2018",
+      "claim": "CEDAW (2018) reported that 97 percent of men and 72 percent of women believed a woman must tolerate violence to keep the family together.",
+      "source_id": "tj-cedaw-co-2018",
+      "passage": "Gender-based violence against women remains widespread but underreported in the State party, such that 97 per cent of men and 72 per cent of women believe that a woman must tolerate violence to keep a family together",
+      "pdf_page": 7,
+      "printed_page": null,
+      "section": "Gender-based violence against women",
+      "paragraph": "25(a)"
+    },
+    {
+      "id": "tj-f54",
+      "era": "today",
+      "topic": "harmful-practices",
+      "date": "2016",
+      "claim": "A 2016 Family Code change introduced mandatory pre-marriage check-ups reportedly used as 'virginity tests', which CEDAW linked to rising suicides among young women.",
+      "source_id": "tj-cedaw-co-2018",
+      "passage": "The introduction into the Family Code, in 2016, of mandatory check-ups that are reportedly used to perform so-called \"virginity tests\" for future brides, which contribute to an increase in suicide rates among young women",
+      "pdf_page": 16,
+      "printed_page": null,
+      "section": "Marriage and family relations",
+      "paragraph": "45(a)"
+    },
+    {
+      "id": "tj-f55",
+      "era": "today",
+      "topic": "minorities",
+      "date": "2018",
+      "claim": "CEDAW noted that Pamiri women, who have more freedom to study and work, face prejudice from the Tajik majority.",
+      "source_id": "tj-cedaw-co-2018",
+      "passage": "Women belonging to the Pamiri minority group, who have more freedom to study and work, face prejudice and stigmatization from the Tajik majority since they do not comply with patriarchal attitudes",
+      "pdf_page": 7,
+      "printed_page": null,
+      "section": "Stereotypes and harmful practices",
+      "paragraph": "23(c)"
+    },
+    {
+      "id": "tj-f56",
+      "era": "today",
+      "topic": "parliament",
+      "date": "2018",
+      "claim": "In 2018 CEDAW cited women's share of the Majlisi Oli as 6.3 percent and of ministerial posts as 8 percent.",
+      "source_id": "tj-cedaw-co-2018",
+      "passage": "It is concerned, however, about the low level of participation of women in the Majlisi Oli (6.3 per cent), ministerial positions (8 per cent) and positions in the judiciary, foreign service and local administration",
+      "pdf_page": 10,
+      "printed_page": null,
+      "section": "Participation in public and political life",
+      "paragraph": "31"
+    },
+    {
+      "id": "tj-f57",
+      "era": "today",
+      "topic": "marriage-age",
+      "date": "2011",
+      "claim": "In 2011 the minimum marriage age for girls was raised from 17 to 18.",
+      "source_id": "tj-hrw-2019",
+      "passage": "The past quarter century has seen the average marriage age drop, particularly for girls, although in 2011 the law increased the minimum age of marriage for girls from seventeen to eighteen.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Geographic, Social, and Economic Context",
+      "paragraph": "3"
+    },
+    {
+      "id": "tj-f58",
+      "era": "today",
+      "topic": "marriage-age",
+      "date": "2024",
+      "claim": "In 2024 CEDAW said Tajikistan had the highest child-marriage rate in Central Asia, with 14.3 percent of girls married, divorced or in an informal union.",
+      "source_id": "tj-cedaw-co-7",
+      "passage": "The Committee notes with concern that the State party has the highest rate of child marriage in the Central Asian region, with the percentage of girls who are married, divorced or in an informal union amounting to 14.3 per cent.",
+      "pdf_page": 8,
+      "printed_page": null,
+      "section": "Harmful practices",
+      "paragraph": "34"
+    },
+    {
+      "id": "tj-f59",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2024",
+      "claim": "As of 2024 domestic violence was still awaiting criminalization in a delayed new criminal code.",
+      "source_id": "tj-cedaw-co-7",
+      "passage": "The Committee is concerned about delays in the adoption of the new draft criminal code, under which domestic violence will be criminalized.",
+      "pdf_page": 9,
+      "printed_page": null,
+      "section": "Gender-based violence against women",
+      "paragraph": "36"
+    },
+    {
+      "id": "tj-f60",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2024",
+      "claim": "Only one of four domestic violence shelters was state-funded in 2024.",
+      "source_id": "tj-cedaw-co-7",
+      "passage": "There is a lack of support services for victims of gender-based violence against women other than in cases of domestic violence, only one out of four shelters for victims of domestic violence is State-funded",
+      "pdf_page": 9,
+      "printed_page": null,
+      "section": "Gender-based violence against women",
+      "paragraph": "36(e)"
+    },
+    {
+      "id": "tj-f61",
+      "era": "today",
+      "topic": "parliament",
+      "date": "2024",
+      "claim": "In 2024 women held 24 percent of lower-house and 26 percent of upper-house seats; there were no women prosecutors and one woman ambassador.",
+      "source_id": "tj-cedaw-co-7",
+      "passage": "Women represent only 24 per cent of parliamentarians in the lower house, 26 per cent of parliamentarians in the upper house and 20 per cent of judiciary and civil service officials, that there are no women prosecutors and that only one Ambassador in the State party is a woman",
+      "pdf_page": 11,
+      "printed_page": null,
+      "section": "Equal participation in political and public life",
+      "paragraph": "42(a)"
+    },
+    {
+      "id": "tj-f62",
+      "era": "today",
+      "topic": "polygamy",
+      "date": "2024",
+      "claim": "CEDAW noted in 2024 that polygamous marriages were increasing despite being prohibited.",
+      "source_id": "tj-cedaw-co-7",
+      "passage": "The increase in the number of polygamous marriages, despite their prohibition and non-recognition by the State party",
+      "pdf_page": 17,
+      "printed_page": null,
+      "section": "Marriage and family relations",
+      "paragraph": "60(a)"
+    },
+    {
+      "id": "tj-f63",
+      "era": "today",
+      "topic": "civil-society",
+      "date": "2024",
+      "claim": "CEDAW reported in 2024 that three women human rights defenders had to leave Tajikistan because of reprisals by security bodies or to evade arrest.",
+      "source_id": "tj-cedaw-co-7",
+      "passage": "cases in which three women human rights defenders had to leave the State party because of reprisals by security bodies or to evade arrest",
+      "pdf_page": 5,
+      "printed_page": null,
+      "section": "Shrinking civic space",
+      "paragraph": "20(a)"
+    },
+    {
+      "id": "tj-f64",
+      "era": "today",
+      "topic": "polygamy",
+      "date": "2003",
+      "claim": "Criminal cases for polygamy rose from 30 in 2002 to 567 in 2003; experts linked it to male labour migration.",
+      "source_id": "tj-khushkadamova",
+      "passage": "In 2002 criminal proceedings were instituted against 30 persons for plural marriage but in 2003 - 567. According to experts one of the reasons is labor migration of men, especially the young ones.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Family and Marital Relations in the Post-Soviet Tajikistan",
+      "paragraph": "14"
+    },
+    {
+      "id": "tj-f65",
+      "era": "today",
+      "topic": "marriage",
+      "date": null,
+      "claim": "More than 60 percent of Tajik families were formed without civil registration, by religious ceremony only.",
+      "source_id": "tj-khushkadamova",
+      "passage": "More than 60% of the families in Tajikistan are created without a registration in the registry office.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Family and Marital Relations in the Post-Soviet Tajikistan",
+      "paragraph": "7"
+    },
+    {
+      "id": "tj-f66",
+      "era": "today",
+      "topic": "dress",
+      "date": "2007",
+      "claim": "Restrictions on the hijab began in schools in 2007 and in public institutions from 2009.",
+      "source_id": "tj-globalvoices-2024",
+      "passage": "The campaign to restrict what women may wear in public began in 2007 in Tajikistan, when wearing the hijab was banned in schools, and from 2009 in public institutions.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "State regulation of women’s clothing",
+      "paragraph": "1"
+    },
+    {
+      "id": "tj-f67",
+      "era": "today",
+      "topic": "dress",
+      "date": "2017-09-06",
+      "claim": "On 6 September 2017 the government texted millions of phone users urging women to wear Tajik national dress.",
+      "source_id": "tj-rferl-hijab-2024",
+      "passage": "On September 6, 2017, millions of cell phone users received text messages from the government calling for women to wear Tajik national clothes.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajikistan Set To Outlaw Islamic Hijab After Years Of Unofficial Ban",
+      "paragraph": "21"
+    },
+    {
+      "id": "tj-f68",
+      "era": "today",
+      "topic": "dress",
+      "date": "2018",
+      "claim": "In 2018 the Ministry of Culture published a guidebook of recommended outfits for girls and women from age seven.",
+      "source_id": "tj-globalvoices-2024",
+      "passage": "In 2018, the ministry of culture went further and published a 367-page book titled \"The Guidebook To Recommended Outfits In Tajikistan\" aimed at girls and women from age seven.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "State regulation of women’s clothing",
+      "paragraph": "4"
+    },
+    {
+      "id": "tj-f69",
+      "era": "today",
+      "topic": "dress",
+      "date": "2024-06-21",
+      "claim": "President Rahmon signed a law on 21 June 2024 effectively banning clothing seen as inconsistent with Tajik national culture.",
+      "source_id": "tj-globalvoices-2024",
+      "passage": "This trend was intensified when President Emomali Rahmon on June 21, 2024 signed a law effectively banning clothing perceived as \"inconsistent\" with Tajik national culture.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Inside the wardrobe: Women's clothing increasingly policed in Tajikistan",
+      "paragraph": "2"
+    },
+    {
+      "id": "tj-f70",
+      "era": "today",
+      "topic": "dress",
+      "date": "2024-06",
+      "claim": "HRW reports the 2024 amendments to the 'traditions' law ban clothing 'foreign to the national culture' in public, effectively prohibiting the hijab.",
+      "source_id": "tj-hrw-wr2025",
+      "passage": "In June, Tajik president Emomali Rahmon brought into force amendments to the \"traditions\" law, which bans clothing \"foreign to the national culture\" in public spaces, effectively prohibiting hijabs and other religious attire.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Freedom of Belief",
+      "paragraph": "1"
+    },
+    {
+      "id": "tj-f71",
+      "era": "today",
+      "topic": "dress",
+      "date": "2024",
+      "claim": "The draft 2024 penalties ranged from about $740 for individuals to $5,400 for legal entities, with higher fines for officials and religious authorities.",
+      "source_id": "tj-rferl-hijab-2024",
+      "passage": "The penalties for offenders vary from the equivalent of $740 for individuals to $5,400 for legal entities. Government officials and religious authorities face much higher fines of $3,700 and $5,060, respectively, if found guilty.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajikistan Set To Outlaw Islamic Hijab After Years Of Unofficial Ban",
+      "paragraph": "8"
+    },
+    {
+      "id": "tj-f72",
+      "era": "today",
+      "topic": "dress",
+      "date": "2024",
+      "claim": "After the 2024 law, women were reportedly warned they could be fined if not 'correctly' dressed when entering medical facilities.",
+      "source_id": "tj-globalvoices-2024",
+      "passage": "There have also been reports of women being warned of their liability to fines if not correctly dressed when entering medical facilities.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Implementing the new law",
+      "paragraph": "1"
+    },
+    {
+      "id": "tj-f73",
+      "era": "today",
+      "topic": "dress",
+      "date": "2024-06",
+      "claim": "Lawmaker Mavludakhon Mirzoeva told RFE/RL the amended bill 'includes a ban' on clothes deemed foreign to Tajik culture.",
+      "source_id": "tj-rferl-hijab-2024",
+      "passage": "Tajik lawmaker Mavludakhon Mirzoeva told RFE/RL's Tajik Service that the amended version of the draft bill \"includes a ban\" on clothes deemed foreign to Tajik culture.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajikistan Set To Outlaw Islamic Hijab After Years Of Unofficial Ban",
+      "paragraph": "7"
+    },
+    {
+      "id": "tj-f74",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2024",
+      "claim": "In 2024 domestic violence was still not a crime, though studies suggest at least half of women experience abuse in their lifetime.",
+      "source_id": "tj-hrw-wr2025",
+      "passage": "Despite widespread awareness of domestic violence in Tajikistan, with studies suggesting that at least 50 percent of women experience abuse in their lifetime, domestic violence is still not criminalized.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Women’s and Girls’ Rights",
+      "paragraph": "1"
+    },
+    {
+      "id": "tj-f75",
+      "era": "today",
+      "topic": "labor",
+      "date": "2024-01",
+      "claim": "In January 2024 the list of professions closed to women was cut from 334 to 194.",
+      "source_id": "tj-hrw-wr2025",
+      "passage": "In a positive step, Tajik authorities in January reduced the number of professions prohibited to women and girls from 334 to 194 across 22 economic sectors",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Women’s and Girls’ Rights",
+      "paragraph": "3"
+    },
+    {
+      "id": "tj-f76",
+      "era": "today",
+      "topic": "civil-society",
+      "date": "2022",
+      "claim": "Journalist Ulfatkhonim Mamadshoeva was sentenced in 2022 to 21 years in prison on charges HRW calls trumped-up.",
+      "source_id": "tj-hrw-wr2025",
+      "passage": "At time of writing, seven journalists were in prison for their critical reporting, including Ulfatkhonim Mamadshoeva, who, in 2022, was sentenced to 21 years on trumped-up charges of organizing the protests in the GBAO region.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Freedom of Expression",
+      "paragraph": "1"
+    },
+    {
+      "id": "tj-f77",
+      "era": "today",
+      "topic": "dress",
+      "date": "2024-07",
+      "claim": "In July 2024 police detained two young women over Instagram posts showing them in shorter dresses, calling the posts 'offensive to the honor' of Tajik women.",
+      "source_id": "tj-hrw-wr2025",
+      "passage": "In July, Tajik law enforcement detained two young women for Instagram posts in which they pose wearing shorter dresses, claiming it was \"offensive to the honor\" of Tajik women and mothers.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Women’s and Girls’ Rights",
+      "paragraph": "2"
+    },
+    {
+      "id": "tj-f78",
+      "era": "today",
+      "topic": "migration",
+      "date": "2014",
+      "claim": "In 2014 UN Women began its project for abandoned families of labour migrants in Sayohat Tashbekova's village.",
+      "source_id": "tj-unwomen-2016",
+      "passage": "In 2014, when UN Women started the project \"Empowering Abandoned Families of Labour Migrants in Tajikistan\" in Tashbekova's village, she was intrigued by the opportunities it presented.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Abandoned wives of Tajik migrants overcome hurdles through self-help groups",
+      "paragraph": "6"
+    },
+    {
+      "id": "tj-f79",
+      "era": "today",
+      "topic": "migration",
+      "date": null,
+      "claim": "Tashbekova went on to train women in the Rasht Valley as a trainer for the district employment agency.",
+      "source_id": "tj-unwomen-2016",
+      "passage": "Tashbekova now works as a trainer at the Agency for Employment of the Rasht District. She teaches women from the Rasht Valley traditional techniques of sewing, patchwork and knitting.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Abandoned wives of Tajik migrants overcome hurdles through self-help groups",
+      "paragraph": "15"
+    },
+    {
+      "id": "tj-f80",
+      "era": "today",
+      "topic": "law",
+      "date": "2005",
+      "claim": "A 2005 law guarantees equal rights and opportunities for men and women.",
+      "source_id": "tj-hrw-2019",
+      "passage": "In 2005, Tajikistan passed a Law on State Guarantees of Equal Rights and Opportunities for Men and Women and Equal Opportunities in the Exercise of Such Rights",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajik Domestic Legal Framework Prior to the Family Violence Law",
+      "paragraph": "1"
+    },
+    {
+      "id": "tj-f81",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": "2017",
+      "claim": "The 2017 death of 18-year-old Rajabbi Hurshed, 40 days after her wedding, was one of several cases of young brides' suicides linked to abuse that sparked public debate.",
+      "source_id": "tj-hrw-2019",
+      "passage": "One case reported in the media was the death of 18-year-old Rajabbi Hurshed in the summer of 2017. Hurshed poisoned herself just 40 days after her wedding.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Prevalence of Domestic Violence and Limits of Data Collection",
+      "paragraph": "9"
+    },
+    {
+      "id": "tj-f82",
+      "era": "today",
+      "topic": "domestic-violence",
+      "date": null,
+      "claim": "UN Women, using government data, reports that 20 percent of married women have suffered violence from their husbands and only one in five victims reports it.",
+      "source_id": "tj-hrw-2019",
+      "passage": "UN Women, the UN agency that champions gender equality, drawing on statistics from the government of Tajikistan, notes that although 20 percent of married women have experienced emotional, physical or sexual violence by their husbands, only one in five victims files a report.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Prevalence of Domestic Violence and Limits of Data Collection",
+      "paragraph": "2"
+    },
+    {
+      "id": "tj-f83",
+      "era": "today",
+      "topic": "dress",
+      "date": null,
+      "claim": "Beards have also been unofficially banned; thousands of men have reportedly been stopped by police and shaved against their will.",
+      "source_id": "tj-rferl-hijab-2024",
+      "passage": "Tajikistan has also unofficially banned bushy beards. Thousands of men in the past decade have reportedly been stopped by police and had their beards shaved against their will.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajikistan Set To Outlaw Islamic Hijab After Years Of Unofficial Ban",
+      "paragraph": "23"
+    },
+    {
+      "id": "tj-f84",
+      "era": "today",
+      "topic": "dress",
+      "date": null,
+      "claim": "Before the 2024 law, local governments enforced the unofficial hijab ban with special task forces and police raids on markets.",
+      "source_id": "tj-rferl-hijab-2024",
+      "passage": "Local governments set up special task forces to enforce the unofficial ban, while police raided markets to detain \"offenders.\" But authorities reject numerous claims from women who said they were stopped on the street and fined for wearing the hijab.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Tajikistan Set To Outlaw Islamic Hijab After Years Of Unofficial Ban",
+      "paragraph": "19"
+    },
+    {
+      "id": "tj-f85",
+      "era": "today",
+      "topic": "migration",
+      "date": null,
+      "claim": "Abandoned by her migrant-worker husband, Sayohat Tashbekova lost her home and belongings and moved back to her parents, with no education, job or support.",
+      "source_id": "tj-unwomen-2016",
+      "passage": "After being abandoned by her husband, a migrant worker, Tashbekova lost her home and belongings and had to move back into her parents' home. She had no formal education, no job and no support.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Abandoned wives of Tajik migrants overcome hurdles through self-help groups",
+      "paragraph": "4"
+    },
+    {
+      "id": "tj-f86",
+      "era": "today",
+      "topic": "migration",
+      "date": null,
+      "claim": "Tashbekova and a few other women set up a self-help group making socks, clothes and household goods to sell.",
+      "source_id": "tj-unwomen-2016",
+      "passage": "Other women found her skills valuable, so Sayohat, along with a few others, set up a self-help group, to make socks, clothes, tablecloths and other household items that they could sell.",
+      "pdf_page": null,
+      "printed_page": null,
+      "section": "Abandoned wives of Tajik migrants overcome hurdles through self-help groups",
+      "paragraph": "7"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1912",
+      "event": "Bukharan Jadid reformers launch a Tajik-language newspaper",
+      "fact_ids": [
+        "tj-f08"
+      ]
+    },
+    {
+      "date": "1926",
+      "event": "First Soviet census: 0.1 percent of Tajik women literate",
+      "fact_ids": [
+        "tj-f16"
+      ]
+    },
+    {
+      "date": "1927",
+      "event": "Hujum unveiling campaign begins; violent backlash to 1929",
+      "fact_ids": [
+        "tj-f09",
+        "tj-f11",
+        "tj-f12"
+      ]
+    },
+    {
+      "date": "1992",
+      "event": "Civil war (1992-1997) begins; tens of thousands killed, 26,000 women widowed",
+      "fact_ids": [
+        "tj-f29",
+        "tj-f30"
+      ]
+    },
+    {
+      "date": "1994-11",
+      "event": "New Constitution guarantees equal rights for women and men",
+      "fact_ids": [
+        "tj-f38"
+      ]
+    },
+    {
+      "date": "2005",
+      "event": "Law on state guarantees of equal rights and opportunities",
+      "fact_ids": [
+        "tj-f80"
+      ]
+    },
+    {
+      "date": "2007",
+      "event": "Hijab banned in schools (public institutions from 2009)",
+      "fact_ids": [
+        "tj-f66"
+      ]
+    },
+    {
+      "date": "2011",
+      "event": "Minimum marriage age for girls raised from 17 to 18",
+      "fact_ids": [
+        "tj-f57"
+      ]
+    },
+    {
+      "date": "2013-03",
+      "event": "Parliament passes the Law on the Prevention of Violence in the Family",
+      "fact_ids": [
+        "tj-f47",
+        "tj-f48"
+      ]
+    },
+    {
+      "date": "2015-07-02",
+      "event": "Decree No. 448 recognises abandoned wives of migrants as a vulnerable group",
+      "fact_ids": [
+        "tj-f44"
+      ]
+    },
+    {
+      "date": "2016",
+      "event": "Mandatory pre-marriage check-ups added to Family Code",
+      "fact_ids": [
+        "tj-f54"
+      ]
+    },
+    {
+      "date": "2017-09-06",
+      "event": "Government text messages urge women to wear national dress",
+      "fact_ids": [
+        "tj-f67"
+      ]
+    },
+    {
+      "date": "2018",
+      "event": "Ministry of Culture publishes guidebook of recommended outfits for women",
+      "fact_ids": [
+        "tj-f68"
+      ]
+    },
+    {
+      "date": "2022",
+      "event": "Journalist Ulfatkhonim Mamadshoeva sentenced to 21 years",
+      "fact_ids": [
+        "tj-f76"
+      ]
+    },
+    {
+      "date": "2024-01",
+      "event": "List of professions banned to women cut from 334 to 194",
+      "fact_ids": [
+        "tj-f75"
+      ]
+    },
+    {
+      "date": "2024-02-20",
+      "event": "CEDAW's seventh review: child marriage, GBV, shrinking civic space",
+      "fact_ids": [
+        "tj-f58",
+        "tj-f59",
+        "tj-f63"
+      ]
+    },
+    {
+      "date": "2024-06-21",
+      "event": "Law banning clothing 'alien' to national culture signed",
+      "fact_ids": [
+        "tj-f69",
+        "tj-f70"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Ulfatkhonim Mamadshoeva",
+      "dates": "",
+      "fact_ids": [
+        "tj-f76"
+      ],
+      "summary": "Tajik journalist. In 2022 she was sentenced to 21 years in prison on charges of organizing protests in the GBAO region, charges Human Rights Watch calls trumped-up. HRW lists her among seven journalists jailed for critical reporting."
+    },
+    {
+      "name": "Sayohat Tashbekova",
+      "dates": "",
+      "fact_ids": [
+        "tj-f85",
+        "tj-f78",
+        "tj-f86",
+        "tj-f79"
+      ],
+      "summary": "A woman from the Rasht area who was abandoned by her migrant-worker husband and lost her home. After a UN Women project for abandoned families reached her village in 2014, she and other women set up a self-help group making clothes and household goods. She later became a trainer for the Rasht District employment agency."
+    },
+    {
+      "name": "Mavludakhon Mirzoeva",
+      "dates": "",
+      "fact_ids": [
+        "tj-f73",
+        "tj-f70"
+      ],
+      "summary": "Member of Tajikistan's parliament. In June 2024 she told RFE/RL's Tajik Service that the amended draft law 'includes a ban' on clothes deemed foreign to Tajik culture, the measure that effectively outlawed the hijab."
+    }
+  ],
+  "then_and_now": [
+    {
+      "theme": "girls' education",
+      "then_fact_ids": [
+        "tj-f16",
+        "tj-f28"
+      ],
+      "now_fact_ids": [
+        "tj-f33",
+        "tj-f34",
+        "tj-f31"
+      ],
+      "note": "Female literacy rose from 0.1 percent in 1926 to near-universal under Soviet rule; after independence girls' share of higher education fell."
+    },
+    {
+      "theme": "the state and women's dress",
+      "then_fact_ids": [
+        "tj-f09",
+        "tj-f11",
+        "tj-f15"
+      ],
+      "now_fact_ids": [
+        "tj-f66",
+        "tj-f69",
+        "tj-f70"
+      ],
+      "note": "In 1927 the state pushed women to unveil; since 2007, and by law since 2024, the state restricts the hijab. In both eras the state, not women, decides what they wear."
+    },
+    {
+      "theme": "polygamy and bride-price",
+      "then_fact_ids": [
+        "tj-f03",
+        "tj-f26"
+      ],
+      "now_fact_ids": [
+        "tj-f62",
+        "tj-f64",
+        "tj-f30"
+      ],
+      "note": "Banned in the Soviet era but never fully gone; polygamy revived after the civil war and with male migration."
+    },
+    {
+      "theme": "women in power",
+      "then_fact_ids": [
+        "tj-f24"
+      ],
+      "now_fact_ids": [
+        "tj-f61",
+        "tj-f56"
+      ],
+      "note": "Men ran the Soviet party and state; in 2024 women hold about a quarter of parliamentary seats but none are prosecutors."
+    }
+  ],
+  "data_points": [
+    {
+      "indicator": "Literacy rate, Tajik women (first Soviet census)",
+      "year": 1926,
+      "value": 0.1,
+      "unit": "percent",
+      "fact_id": "tj-f16"
+    },
+    {
+      "indicator": "Literacy rate, Tajik men (first Soviet census)",
+      "year": 1926,
+      "value": 4,
+      "unit": "percent",
+      "fact_id": "tj-f16"
+    },
+    {
+      "indicator": "Women's share of the workforce",
+      "year": 1991,
+      "value": 40,
+      "unit": "percent (approx.)",
+      "fact_id": "tj-f25"
+    },
+    {
+      "indicator": "Girls' share of university students (1991-1992)",
+      "year": 1991,
+      "value": 34,
+      "unit": "percent",
+      "fact_id": "tj-f33"
+    },
+    {
+      "indicator": "Girls' share of university students (2003-2004)",
+      "year": 2003,
+      "value": 25,
+      "unit": "percent",
+      "fact_id": "tj-f33"
+    },
+    {
+      "indicator": "Women widowed by the 1992-1997 civil war",
+      "year": 1997,
+      "value": 26000,
+      "unit": "women",
+      "fact_id": "tj-f29"
+    },
+    {
+      "indicator": "Domestic abuse complaints to police, 2013-2017",
+      "year": 2017,
+      "value": 1296,
+      "unit": "complaints",
+      "fact_id": "tj-f50"
+    },
+    {
+      "indicator": "Criminal prosecutions from those complaints, 2013-2017",
+      "year": 2017,
+      "value": 65,
+      "unit": "prosecutions",
+      "fact_id": "tj-f50"
+    },
+    {
+      "indicator": "Domestic violence shelters in the country",
+      "year": 2019,
+      "value": 4,
+      "unit": "shelters",
+      "fact_id": "tj-f51"
+    },
+    {
+      "indicator": "Men who say a woman must tolerate violence to keep the family together (as reported by CEDAW)",
+      "year": 2018,
+      "value": 97,
+      "unit": "percent",
+      "fact_id": "tj-f53"
+    },
+    {
+      "indicator": "Women who say a woman must tolerate violence to keep the family together (as reported by CEDAW)",
+      "year": 2018,
+      "value": 72,
+      "unit": "percent",
+      "fact_id": "tj-f53"
+    },
+    {
+      "indicator": "Tajik men among labour migrants to Russia (of about 531,000)",
+      "year": 2019,
+      "value": 454000,
+      "unit": "people",
+      "fact_id": "tj-f45"
+    },
+    {
+      "indicator": "Girls married, divorced or in an informal union (child marriage)",
+      "year": 2024,
+      "value": 14.3,
+      "unit": "percent",
+      "fact_id": "tj-f58"
+    },
+    {
+      "indicator": "Women in lower house of parliament",
+      "year": 2024,
+      "value": 24,
+      "unit": "percent",
+      "fact_id": "tj-f61"
+    },
+    {
+      "indicator": "Women in upper house of parliament",
+      "year": 2024,
+      "value": 26,
+      "unit": "percent",
+      "fact_id": "tj-f61"
+    },
+    {
+      "indicator": "Professions closed to women",
+      "year": 2024,
+      "value": 194,
+      "unit": "professions (down from 334)",
+      "fact_id": "tj-f75"
+    }
+  ],
+  "disagreements": [
+    {
+      "note": "Civil war deaths: Amnesty (2009) says more than 60,000; HRW (2019) says a minimum of 50,000. Widows: Amnesty and JICA give 26,000 for the whole war; Khushkadamova gives more than 24,000 for 1991-1992 alone. All are estimates.",
+      "fact_ids": [
+        "tj-f29",
+        "tj-f30",
+        "tj-f35"
+      ]
+    },
+    {
+      "note": "Women in higher education: JICA says girls' share of university students fell from 34% (1991-92) to 25% (2003-04); HRW says women were 51% of higher-education students in 1991 and under 37% by 2016. The 1991 baselines conflict, probably because of different definitions.",
+      "fact_ids": [
+        "tj-f33",
+        "tj-f34"
+      ]
+    },
+    {
+      "note": "Women in parliament: CEDAW's 2018 figure of 6.3% for the Majlisi Oli is far below its 2024 figures (24% lower house, 26% upper house) and Amnesty's 2009 figure of 17.5% for the lower house; the 2018 number may measure something different and should be used with caution.",
+      "fact_ids": [
+        "tj-f56",
+        "tj-f61"
+      ]
+    },
+    {
+      "note": "Prevalence of domestic violence: UN Women (via HRW 2019) reports 20% of married women abused by husbands; HRW's World Report 2025 cites studies suggesting at least 50% of women experience abuse in their lifetime. Activists told HRW official figures are far too low.",
+      "fact_ids": [
+        "tj-f82",
+        "tj-f74"
+      ]
+    },
+    {
+      "note": "2024 clothing fines: RFE/RL (draft bill, June 2024) gives about $740 for individuals and $5,400 for legal entities, more for officials; Global Voices (October 2024) gives USD 750 to 6,000. The 2018 dress guidebook is 376 pages in RFE/RL but 367 pages in Global Voices.",
+      "fact_ids": [
+        "tj-f71",
+        "tj-f68"
+      ]
+    },
+    {
+      "note": "Number of labour migrants: Amnesty estimates 700,000 to one million a year until 2008; the government counted about 531,000 going to Russia in 2019; Russian officials estimate 1.2 million Tajiks live in Russia (Asia-Plus). Estimates vary by source and year.",
+      "fact_ids": [
+        "tj-f40",
+        "tj-f45"
+      ]
+    },
+    {
+      "note": "Share of unregistered (religious-only) marriages: Khushkadamova says more than 60% of families are created without civil registration; this is an expert estimate, not an official statistic.",
+      "fact_ids": [
+        "tj-f65"
+      ]
+    }
+  ],
+  "dropped_leads": [
+    {
+      "lead": "ADB Country Gender Assessment for Tajikistan (2016) and ADB 'Women and Gender Relations in Tajikistan' briefing paper (2000)",
+      "why": "adb.org returned 403 to both plain and browser fetches; could not save text."
+    },
+    {
+      "lead": "Library of Congress country study on countrystudies.us / loc.gov",
+      "why": "Both sites timed out or returned 403; the same text was taken from the country-studies.com mirror and checked against the LOC catalog record."
+    },
+    {
+      "lead": "Pre-Soviet Bukhara emirate specifics: paranja and chachvon, kalym amounts, adat versus sharia courts",
+      "why": "No fetchable scholarly source specific to Tajiks in the emirate was found (Iranica's Tajik clothing entry has no paranja material); pre-Soviet coverage relies on regional sources (Keller, Fane, Iranica on Jadids, LOC)."
+    },
+    {
+      "lead": "How the 1927 hujum played out specifically among Tajiks (dates and places of unveilings, Zhenotdel in the Tajik ASSR)",
+      "why": "Yusufjonova-Abman's dissertation and 'Coerced Liberation' are behind login or 403 blocks; only general and one Tajik-specific (veiling into the 1950s, daycare protest) facts could be verified."
+    },
+    {
+      "lead": "Colette Harris, articles on gender in Tajikistan (CORE PDF)",
+      "why": "core.ac.uk returned 403."
+    },
+    {
+      "lead": "Eurasianet original story on Sitora and abandoned wives",
+      "why": "Original URL not found; used the Asia-Plus reprint that credits Eurasianet."
+    },
+    {
+      "lead": "IPU Parline data on women in parliament",
+      "why": "Not fetched; CEDAW 2024 figures used instead."
+    },
+    {
+      "lead": "OSCE/ODIHR 2012 assessment 'Social and Economic Inclusion of Women from Migrant Households in Tajikistan'",
+      "why": "Fetched and verified but left out to keep the source list near target; Amnesty and UN Women cover the same migration figures."
+    },
+    {
+      "lead": "HRW claim, citing a 2007 study, that over 90 percent of marriages included more than one wife",
+      "why": "Single, implausibly high estimate that HRW itself says cannot be updated; not used."
+    },
+    {
+      "lead": "The Diplomat, UNDP and Amnesty's later reporting on the 2024 clothing law and civil society",
+      "why": "Not pursued; HRW World Report 2025, CEDAW 2024, RFE/RL and Global Voices cover these topics."
+    }
+  ]
+}

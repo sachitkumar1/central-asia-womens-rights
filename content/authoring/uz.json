@@ -1,0 +1,659 @@
+{
+  "path": "/uzbekistan",
+  "title": "Uzbekistan",
+  "country": "uz",
+  "description": "From the paranji and the 1927 unveiling campaign to the 2023 law that made domestic violence a crime: the history of women's rights in Uzbekistan, fully sourced.",
+  "sections": [
+    {
+      "id": "hero",
+      "kind": "hero",
+      "title": "Uzbekistan",
+      "content_note": "This chapter describes violence against women, including murder, and reports of forced sterilization.",
+      "blocks": [
+        {
+          "type": "lede",
+          "text": "In 1927, Uzbek cities were the stage for the Soviet campaign to unveil women, and for violence against the women who did. Nearly a century later, Uzbekistan made domestic violence a crime.",
+          "facts": [
+            "uz-f12",
+            "uz-f19",
+            "uz-f56"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "before-1917",
+      "kind": "era",
+      "era": "pre-soviet",
+      "dateline": "Before 1917",
+      "title": "Behind the paranji",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In the early 1900s, Uzbek and Tajik women in the towns wore the paranji and chachvon, a robe and veil that covered the whole body, head and face, even the eyes. Polygyny and child marriage were common. So were illiteracy and poor health.",
+          "facts": [
+            "uz-f01",
+            "uz-f02"
+          ]
+        },
+        {
+          "type": "image",
+          "image": "prokudin-gorskii-samarkand-paranja",
+          "layout": "wide"
+        },
+        {
+          "type": "p",
+          "text": "Poverty could decide a girl's future. A family in trouble might marry a young daughter to a wealthy older man as his second or third wife, in return for a bride price.",
+          "facts": [
+            "uz-f03"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "uz-q01",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "Muslim reformers known as the Jadids pushed back. They argued that women needed equality and secular schooling if the nation was to move forward. They were up against conservatives who, after the Russian conquest of the 1860s and 1870s, had tightened the seclusion and veiling of women.",
+          "facts": [
+            "uz-f05",
+            "uz-f04"
+          ]
+        },
+        {
+          "type": "image",
+          "image": "met-ikat-robe-uzbekistan",
+          "layout": "inset"
+        },
+        {
+          "type": "p",
+          "text": "Between 1905 and 1917, Muslim women in the Russian Empire formed councils to discuss women's rights. Change was uneven. Saodat Shamsieva later remembered that in her town, Uzbek girls put on the paranji at 11 or 12 and left school, while Tatar girls kept studying.",
+          "facts": [
+            "uz-f06",
+            "uz-f07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "early-soviet",
+      "kind": "era",
+      "era": "early-soviet",
+      "dateline": "1917-1930s",
+      "title": "The hujum",
+      "content_note": "This section describes attacks on women who unveiled, including murder.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After 1919 the Communist Party set up women's departments, the Zhenotdel, to spread new rules about women's lives. Some women did not wait. Saodat Shamsieva moved to Fergana and took off her paranji in 1924, by her own choice.",
+          "facts": [
+            "uz-f08",
+            "uz-f10"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "On 8 March 1927, International Women's Day, women at public meetings in Tashkent, Samarkand, Kokand and Andijan threw off their paranji. It was the start of the hujum, a campaign whose main goal was to end the veil.",
+          "facts": [
+            "uz-f12",
+            "uz-f13"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The campaign also took aim at bride price, bride abduction, child marriage, polygyny and keeping women out of public life. The state printed school readers about the value of girls' education and made it a crime to stop a woman from going to school.",
+          "facts": [
+            "uz-f14",
+            "uz-f24"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "uz-q04"
+        },
+        {
+          "type": "p",
+          "text": "Pressure fell on men as well. In Asaka village, union workers were told they would lose their jobs if they could not get their wives to unveil.",
+          "facts": [
+            "uz-f15"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The backlash was brutal. Men destroyed schools rather than let their daughters attend, and attacked and murdered women who unveiled or asked for a divorce. Violent incidents almost doubled between 1926 and 1928. In October 1928 the authorities declared the killing of unveiled women an act of terrorism.",
+          "facts": [
+            "uz-f20",
+            "uz-f16",
+            "uz-f17"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "No one knows exactly how many women died, and the sources differ. A 2025 study gives a figure of at least 2,000 women murdered. An exhibit at Harvard's Davis Center says thousands were attacked or raped in the first years, and hundreds were killed, often by male relatives.",
+          "facts": [
+            "uz-f18",
+            "uz-f19"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Tursunoy Saidazimova, a stage actress born in 1911, was one of them. Her husband killed her in 1928, when she was 17, because she had taken off her paranji.",
+          "facts": [
+            "uz-f21"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "uz-q07",
+          "size": "medium"
+        },
+        {
+          "type": "quote",
+          "quote": "uz-q05",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "Historians read these years differently. Douglas Northrop sees a colonial power meeting local resistance. Marianne Kamp sees a conflict among Uzbeks themselves, between those who wanted to keep male control and those who wanted reform.",
+          "facts": [
+            "uz-f22"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Schools could not keep up. In 1926 the academy that trained women teachers in Tashkent graduated 14 of its 600 students.",
+          "facts": [
+            "uz-f23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "late-soviet",
+      "kind": "era",
+      "era": "late-soviet",
+      "dateline": "1940s-1991",
+      "title": "Unveiled, not unburdened",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "By the end of World War II, veiled women were a rare sight, though some older women still wore the veil. By the 1970s, women in the cities lived much like Russian women, and some held real political power. In the countryside, where most women lived, change came slower, and customs like polygyny lasted on the collective farms.",
+          "facts": [
+            "uz-f25",
+            "uz-f26"
+          ]
+        },
+        {
+          "type": "image",
+          "image": "tereshkova-akhunova-abdullayeva-1968",
+          "layout": "wide"
+        },
+        {
+          "type": "p",
+          "text": "Women's employment was high compared with other countries. By 1991 women were 41 percent of students in higher education. Families stayed large: in the early 1980s, Uzbek families hoped for 5.58 children on average.",
+          "facts": [
+            "uz-f29",
+            "uz-f39",
+            "uz-f28"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "uz-q08",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "Women held about 35 percent of the seats in the Uzbek Supreme Soviet. When the quota for women was dropped in the 1980s, their numbers fell sharply.",
+          "facts": [
+            "uz-f33"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "When Mikhail Gorbachev's reforms allowed more open debate, Uzbek critics spoke out against women's \"double burden\" of a paid job plus all the housework. Female suicide was one of the first problems discussed in public. In 1989 the filmmaker Roza Mergenbaeva made a documentary about women who set themselves on fire. She later claimed there were 300 cases in 1990, a number she reported herself.",
+          "facts": [
+            "uz-f30",
+            "uz-f31",
+            "uz-f32"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "independence",
+      "kind": "era",
+      "era": "independence",
+      "dateline": "The 1990s",
+      "title": "A new national story",
+      "content_note": "This section mentions domestic violence and forced sterilization.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The new state's ideology looked back to an imagined past in which keeping women at home was said to enrich the whole nation. Women's share of parliament fell to 9.9 percent by 2002.",
+          "facts": [
+            "uz-f35",
+            "uz-f34"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A 1995 decree gave the national Women's Committee official posts, and its chair became a deputy prime minister. In 1998 a Law on Religion restricted religious practice outside state control and banned \"religious dress\" in public.",
+          "facts": [
+            "uz-f36",
+            "uz-f37"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Girls began to marry younger, even though the law set the minimum age at 17 for girls and 18 for boys. Women's share of university students dropped from 41 percent in 1991 to 37 percent in 1997. Women made up 63 percent of the unemployed.",
+          "facts": [
+            "uz-f38",
+            "uz-f39",
+            "uz-f40"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In 2001 Human Rights Watch looked at what happened when women reported violence at home. Local officials, acting on government orders, tried to reconcile the couple. They often did so at the cost of the woman's safety.",
+          "facts": [
+            "uz-f41"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "uz-q09"
+        },
+        {
+          "type": "p",
+          "text": "Reports also surfaced of forced sterilization. The journalist Natalia Antelava estimated that tens of thousands of women had been affected since 1999, with poorer women and ethnic minorities most at risk. That number is her estimate, not an official count. In 2015 a UN committee noted a sharp rise in sterilization and \"allegations of forced sterilization.\"",
+          "facts": [
+            "uz-f42",
+            "uz-f43",
+            "uz-f44"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "uz-q11",
+          "size": "medium"
+        }
+      ]
+    },
+    {
+      "id": "then-now",
+      "kind": "then-now",
+      "dateline": "Then and now",
+      "title": "One law, two eras",
+      "blocks": [
+        {
+          "type": "then-now",
+          "theme": "The age of marriage",
+          "then": {
+            "label": "1990s",
+            "text": "The law set the minimum age of marriage at 17 for girls, and the average age at marriage was falling.",
+            "facts": [
+              "uz-f38"
+            ]
+          },
+          "now": {
+            "label": "2019",
+            "text": "The minimum age became 18 for women and men alike, though local officials can still allow marriage at 17 in some cases.",
+            "facts": [
+              "uz-f51",
+              "uz-f52"
+            ]
+          }
+        },
+        {
+          "type": "then-now",
+          "theme": "The state and women's dress",
+          "then": {
+            "label": "1927",
+            "text": "The state campaigned to make women take off the paranji.",
+            "facts": [
+              "uz-f12",
+              "uz-f13"
+            ]
+          },
+          "now": {
+            "label": "1998",
+            "text": "A Law on Religion banned \"religious dress\" in public.",
+            "facts": [
+              "uz-f37"
+            ]
+          }
+        },
+        {
+          "type": "then-now",
+          "theme": "Women in the legislature",
+          "then": {
+            "label": "Soviet era",
+            "text": "Women held about 35 percent of the seats in the Uzbek Supreme Soviet.",
+            "facts": [
+              "uz-f33"
+            ]
+          },
+          "now": {
+            "label": "2024",
+            "text": "Women won 57 of the 150 seats in the lower house of parliament.",
+            "facts": [
+              "uz-f62"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "today",
+      "kind": "era",
+      "era": "today",
+      "dateline": "2000-now",
+      "title": "New laws, old pressures",
+      "content_note": "This section describes domestic violence and forced labor.",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For years the state forced people to pick cotton. In the fall of 2015, officials made Firuza, a 47-year-old grandmother, harvest cotton in Karakalpakstan. Pregnant women were not excused. Elena Urlaeva, who monitored forced labor, was watched, harassed and detained. In 2022 a UN committee still had reports of women forced to work in the cotton harvest.",
+          "facts": [
+            "uz-f45",
+            "uz-f46",
+            "uz-f47",
+            "uz-f48"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "uz-q12",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "In 2019 a new law set out to protect women from harassment and violence. Police can issue a protection order within 24 hours, for up to 30 days. That same year, the minimum age of marriage rose to 18 for both women and men.",
+          "facts": [
+            "uz-f49",
+            "uz-f50",
+            "uz-f51"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A 2019 electoral code required at least 30 percent women among candidates for parliament. In 2024 the quota rose to 40 percent, and women won 57 of the 150 seats in the lower house. Every regional governor is still a man.",
+          "facts": [
+            "uz-f53",
+            "uz-f61",
+            "uz-f62"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The 2019 law did not make domestic violence itself a crime, a gap the UN committee pointed out. On 6 April 2023, the Senate passed amendments that did.",
+          "facts": [
+            "uz-f55",
+            "uz-f56"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "uz-q13",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "From January to November 2021, almost 36,000 cases of violence against women were reported. Many cases still end in \"reconciliation.\" Of 882 criminal domestic violence cases heard in court in 2023 and 2024, 56.8 percent were dismissed after the couple reconciled.",
+          "facts": [
+            "uz-f57",
+            "uz-f58"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "uz-q16"
+        },
+        {
+          "type": "p",
+          "text": "The government says 133,769 women and children received protection orders in the first nine months of 2026, most in cases of family violence. The country has 14 state shelters with 400 beds.",
+          "facts": [
+            "uz-f59",
+            "uz-f60"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "uz-q14",
+          "size": "medium"
+        },
+        {
+          "type": "p",
+          "text": "Early marriage is rising again. One study counted 1,496 births to girls under 18 in 2021, up 56 percent from 2020. In a survey of 250 girls who married or gave birth young, 70 percent said their parents were responsible for the marriage.",
+          "facts": [
+            "uz-f64",
+            "uz-f65"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "uz-q19"
+        },
+        {
+          "type": "quote",
+          "quote": "uz-q20",
+          "size": "medium"
+        }
+      ]
+    },
+    {
+      "id": "in-numbers",
+      "kind": "data",
+      "dateline": "In numbers",
+      "title": "Seats and classrooms",
+      "blocks": [
+        {
+          "type": "chart",
+          "chart": "parliament",
+          "focus": "uz",
+          "sources": [
+            "wb-parliament"
+          ],
+          "note": {
+            "text": "Women's share of parliament fell to 9.9 percent in 2002. After the 2024 election, with a 40 percent candidate quota, women held 57 of 150 seats in the lower house.",
+            "facts": [
+              "uz-f34",
+              "uz-f62",
+              "wb-parliament-def"
+            ]
+          }
+        },
+        {
+          "type": "chart",
+          "chart": "tertiary",
+          "focus": "uz",
+          "sources": [
+            "wb-ter-f",
+            "wb-ter-m"
+          ],
+          "note": {
+            "text": "Women were 41 percent of university students in 1991 and 37 percent by 1997. The World Bank series measures enrollment against the size of the age group, which is a different measure from women's share of students.",
+            "facts": [
+              "uz-f39",
+              "wb-ter-f-def"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "kind": "timeline",
+      "dateline": "Key moments",
+      "title": "Uzbekistan on one thread",
+      "blocks": [
+        {
+          "type": "event",
+          "date": "1905",
+          "text": "Muslim women in the Russian Empire begin forming councils on women's rights.",
+          "facts": [
+            "uz-f06"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1919",
+          "text": "The party sets up women's departments, the Zhenotdel.",
+          "facts": [
+            "uz-f08"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1924",
+          "text": "Saodat Shamsieva takes off her paranji in Fergana.",
+          "facts": [
+            "uz-f10"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1927",
+          "text": "On 8 March, women throw off the paranji in four cities. The hujum begins.",
+          "facts": [
+            "uz-f12"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1928",
+          "text": "Killing unveiled women is declared terrorism. Tursunoy Saidazimova is killed.",
+          "facts": [
+            "uz-f17",
+            "uz-f21"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1945",
+          "text": "By the end of World War II, veiled women are a rare sight.",
+          "facts": [
+            "uz-f25"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1989",
+          "text": "A documentary breaks the silence on women's self-immolation.",
+          "facts": [
+            "uz-f32"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1995",
+          "text": "A decree gives the Women's Committee official posts.",
+          "facts": [
+            "uz-f36"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "1998",
+          "text": "A Law on Religion bans \"religious dress\" in public.",
+          "facts": [
+            "uz-f37"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2015",
+          "text": "A UN committee notes allegations of forced sterilization.",
+          "facts": [
+            "uz-f44"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2019",
+          "text": "A law on harassment and violence. Marriage age rises to 18.",
+          "facts": [
+            "uz-f49",
+            "uz-f51"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2023",
+          "text": "The Senate votes to make domestic violence a crime.",
+          "facts": [
+            "uz-f56"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2024",
+          "text": "Women win 57 of 150 seats under a 40 percent quota.",
+          "facts": [
+            "uz-f61",
+            "uz-f62"
+          ]
+        },
+        {
+          "type": "event",
+          "date": "2026",
+          "text": "133,769 protection orders in nine months, the government says.",
+          "facts": [
+            "uz-f59"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "kind": "profiles",
+      "dateline": "People",
+      "title": "Women who shaped the story",
+      "blocks": [
+        {
+          "type": "profile",
+          "name": "Tursunoy Saidazimova",
+          "role": "Stage actress",
+          "dates": "1911-1928",
+          "text": "A professional stage actress, Tursunoy took off her paranji. In 1928, when she was 17, her husband killed her for it.",
+          "facts": [
+            "uz-f21"
+          ]
+        },
+        {
+          "type": "profile",
+          "name": "Saodat Shamsieva",
+          "role": "Witness to the hujum",
+          "dates": null,
+          "text": "Shamsieva remembered Uzbek girls leaving school once they put on the paranji. After moving to Fergana, she took off her own paranji in 1924, saying no one there knew her and so no one could force her to wear it.",
+          "facts": [
+            "uz-f07",
+            "uz-f10"
+          ]
+        },
+        {
+          "type": "profile",
+          "name": "Bashorat Jalilova",
+          "role": "Activist",
+          "dates": null,
+          "text": "On 8 March 1926, a year before the hujum, Jalilova urged women to throw off their paranji, calling for \"an end to slavery.\"",
+          "facts": [
+            "uz-f09"
+          ]
+        },
+        {
+          "type": "profile",
+          "name": "Elena Urlaeva",
+          "role": "Human rights defender",
+          "dates": null,
+          "text": "By 2016 Urlaeva was the only Uzbek-German Forum monitor still working openly on forced labor in the cotton fields. She faced surveillance, harassment and detention, and police detained her again on 1 March 2017.",
+          "facts": [
+            "uz-f47"
+          ]
+        }
+      ]
+    }
+  ]
+}
