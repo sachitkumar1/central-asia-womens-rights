@@ -644,3 +644,6 @@ h1, h2, h3 { text-wrap: balance; }
 
 /* skip rendering work for sections far below the fold until they approach the viewport */
 .mapidx, .archive, .site-footer, .credits { content-visibility: auto; contain-intrinsic-size: auto 1000px; }
+
+/* source buttons: comfortable when a long citation wraps onto two lines */
+.cite-btn { line-height: 1.75; padding: 0.12em 0.6em 0.16em; border-radius: 0.7em; }

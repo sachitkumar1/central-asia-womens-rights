@@ -36,9 +36,6 @@ export function SiteFooter() {
           </ul>
         </nav>
       </div>
-      <div className="wrap footer-base meta">
-        <span>Patterns on this site are drawn by code, after ikat and suzani textiles. Photographs are credited where they appear and on the Sources page.</span>
-      </div>
     </footer>
   );
 }

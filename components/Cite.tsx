@@ -11,11 +11,29 @@ export function Mla({ text }: { text: string }) {
   );
 }
 
+/**
+ * MLA parenthetical for one or more citations. Citations of the same work are merged, as MLA does:
+ * (Reconciled to Violence 119, 89) rather than repeating the title.
+ */
 function label(items: Locator[], max: number) {
-  const inner = items.map((c) => c.intext.replace(/^\(|\)$/g, ""));
-  const uniq = [...new Set(inner)];
-  const shown = uniq.slice(0, max).join("; ");
-  return uniq.length > max ? `(${shown}; +${uniq.length - max} more)` : `(${shown})`;
+  const groups = new Map<string, { base: string; locs: string[] }>();
+  for (const c of items) {
+    const base = getSource(c.source_id).intext.replace(/^\(|\)$/g, "");
+    const full = c.intext.replace(/^\(|\)$/g, "");
+    const loc = full.startsWith(base) ? full.slice(base.length).replace(/^,?\s*/, "") : "";
+    const g = groups.get(c.source_id) ?? { base, locs: [] };
+    if (loc && !g.locs.includes(loc)) g.locs.push(loc);
+    groups.set(c.source_id, g);
+  }
+  const parts = [...groups.values()].map((g) => {
+    if (!g.locs.length) return g.base;
+    const sep = g.base.includes(", ") || g.locs[0].startsWith("par.") ? ", " : " ";
+    const pars = g.locs.every((l) => l.startsWith("par. "));
+    const locs = pars && g.locs.length > 1 ? `pars. ${g.locs.map((l) => l.slice(5)).join(", ")}` : g.locs.join(", ");
+    return `${g.base}${sep}${locs}`;
+  });
+  const shown = parts.slice(0, max).join("; ");
+  return parts.length > max ? `(${shown}; +${parts.length - max} more)` : `(${shown})`;
 }
 
 /**
