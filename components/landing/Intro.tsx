@@ -32,7 +32,7 @@ export function Intro({ quote, speaker, cite }: { quote: string; speaker: string
               {COUNTRIES.map((c, i) => (
                 <li key={c.code} style={{ ["--i" as string]: i }}>
                   <Link href={`/${c.slug}`} className="intro__shape" data-country={c.code}>
-                    <CountryShape code={c.code} width={150} height={110} tile={30} idSuffix="-intro" />
+                    <CountryShape code={c.code} width={150} height={110} tile={16} idSuffix="-intro" />
                     <span>{c.name}</span>
                   </Link>
                 </li>

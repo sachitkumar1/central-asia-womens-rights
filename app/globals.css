@@ -692,3 +692,9 @@ h1, h2, h3 { text-wrap: balance; }
 .intro__h1 { font-size: clamp(54px, 8.4vw, 150px); }
 .intro__shapes li { width: clamp(80px, 10vw, 168px); }
 .intro__shape { font-size: 15px; }
+/* home silhouettes: a compositor-only fade (opacity and transform) instead of drawing strokes */
+@media (prefers-reduced-motion: no-preference) {
+  .intro__shape .cshape__line, .intro__shape .cshape__fill { animation: none; }
+  .intro__shape .cshape { animation: cshape-rise 1.2s var(--ease-out) both; animation-delay: calc(0.5s + var(--i) * 0.14s); will-change: opacity, transform; }
+}
+@keyframes cshape-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }

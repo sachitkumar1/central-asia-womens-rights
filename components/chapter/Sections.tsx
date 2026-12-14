@@ -38,7 +38,7 @@ export function ChapterHero({ country, dek, contentNote, sections }: { country: 
             {dek ? <ClaimText id={dek} className="lede ch-hero__dek" /> : null}
           </div>
           <div className="ch-hero__shape" data-fx="parallax" data-speed="8">
-            <CountryShape code={country} width={640} height={480} tile={72} className="cshape--hero" />
+            <CountryShape code={country} width={640} height={480} tile={34} className="cshape--hero" />
           </div>
         </div>
         {contentNote ? (

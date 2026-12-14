@@ -27,6 +27,9 @@ export function IntroMotion({ children }: { children: ReactNode }) {
           start: "top top",
           end: () => `+=${Math.round(window.innerHeight * 3.2)}`,
           pin: true,
+          // Use the server-rendered wrapper as the pin spacer, so GSAP does not re-insert the
+          // section (which would repaint the headline and delay Largest Contentful Paint).
+          pinSpacer: q(".intro-spacer")[0] as HTMLElement,
           scrub: 0.9,
           anticipatePin: 1,
           invalidateOnRefresh: true,
@@ -65,7 +68,7 @@ export function IntroMotion({ children }: { children: ReactNode }) {
 
   return (
     <div ref={ref} className="intro-motion" data-motion="pending">
-      {children}
+      <div className="intro-spacer">{children}</div>
     </div>
   );
 }

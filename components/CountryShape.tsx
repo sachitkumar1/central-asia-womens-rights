@@ -1,5 +1,5 @@
 import { getCountryShape } from "@/lib/geo";
-import { ikatTile } from "@/lib/ikat";
+import { suzaniRings } from "@/lib/ikat";
 import type { CountryCode } from "@/lib/countries";
 
 /** Ikat colors per country: its accent first, then felt, saffron or madder, and indigo. */
@@ -12,14 +12,15 @@ export const SHAPE_PALETTE: Record<CountryCode, string[]> = {
 };
 
 /**
- * A country's silhouette filled with a generated ikat in its own colors, with an outline that
- * draws itself in (pure CSS, still with reduced motion). Decorative: hidden from screen readers.
+ * A country's silhouette filled with a quiet lattice in its own color: a diagonal grid like
+ * Samarkand tilework with a small suzani rosette in each cell. The outline draws itself in
+ * (pure CSS, still with reduced motion). Decorative: hidden from screen readers.
  */
 export function CountryShape({
   code,
   width,
   height,
-  tile = 64,
+  tile = 28,
   className,
   idSuffix = "",
 }: {
@@ -31,31 +32,27 @@ export function CountryShape({
   idSuffix?: string;
 }) {
   const d = getCountryShape(code, width, height);
-  const colors = SHAPE_PALETTE[code];
-  const tw = tile;
-  const th = Math.round(tile * 2.3);
-  const a = ikatTile({ width: tw, height: th, colors, seed: code.charCodeAt(0) + code.charCodeAt(1), thread: Math.max(2, Math.round(tile / 22)), jitter: 5 });
-  const b = ikatTile({ width: tw, height: th, colors: [colors[2], colors[0], colors[3]], seed: code.charCodeAt(1) * 3, thread: Math.max(2, Math.round(tile / 22)), jitter: 5 });
-  const pid = `shape-ikat-${code}${idSuffix}`;
+  const accent = SHAPE_PALETTE[code][0];
+  const t = tile;
+  const h = t / 2;
+  const petals = suzaniRings(t * 0.26, [8])[0].d;
+  const pid = `shape-pat-${code}${idSuffix}`;
   const cid = `shape-clip-${code}${idSuffix}`;
   return (
     <svg className={`cshape ${className ?? ""}`} viewBox={`0 0 ${width} ${height}`} aria-hidden="true" focusable="false">
       <defs>
-        <pattern id={pid} width={tw * 2} height={th} patternUnits="userSpaceOnUse">
-          <rect width={tw * 2} height={th} fill={colors[3] === "#121a33" ? "#1a2445" : "#121a33"} />
-          {a.map((r, i) => (
-            <rect key={`a${i}`} x={r.x} y={r.y} width={r.w} height={r.h} fill={r.c} />
-          ))}
-          <g transform={`translate(${tw} ${-th / 2})`}>
-            {b.map((r, i) => (
-              <rect key={`b${i}`} x={r.x} y={r.y} width={r.w} height={r.h} fill={r.c} />
-            ))}
+        <pattern id={pid} width={t} height={t} patternUnits="userSpaceOnUse">
+          <rect width={t} height={t} fill="#121a33" />
+          <rect width={t} height={t} fill={accent} fillOpacity={0.18} />
+          <path d={`M0 ${h}L${h} 0L${t} ${h}L${h} ${t}Z`} fill="none" stroke={accent} strokeOpacity={0.45} strokeWidth={Math.max(0.6, t / 40)} />
+          <g transform={`translate(${h} ${h})`}>
+            <path d={petals} fill={accent} fillOpacity={0.55} />
+            <circle r={t * 0.06} fill="#ede6d7" fillOpacity={0.7} />
           </g>
-          <g transform={`translate(${tw} ${th / 2})`}>
-            {b.map((r, i) => (
-              <rect key={`c${i}`} x={r.x} y={r.y} width={r.w} height={r.h} fill={r.c} />
-            ))}
-          </g>
+          <circle cx={0} cy={0} r={t * 0.05} fill="#ede6d7" fillOpacity={0.45} />
+          <circle cx={t} cy={0} r={t * 0.05} fill="#ede6d7" fillOpacity={0.45} />
+          <circle cx={0} cy={t} r={t * 0.05} fill="#ede6d7" fillOpacity={0.45} />
+          <circle cx={t} cy={t} r={t * 0.05} fill="#ede6d7" fillOpacity={0.45} />
         </pattern>
         <clipPath id={cid}>
           <path d={d} />
