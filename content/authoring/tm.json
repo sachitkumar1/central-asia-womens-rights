@@ -8,7 +8,6 @@
       "id": "hero",
       "kind": "hero",
       "title": "Turkmenistan",
-      "content_note": "This chapter mentions domestic violence and forced medical examinations.",
       "blocks": [
         {
           "type": "lede",
@@ -267,7 +266,6 @@
       "era": "today",
       "dateline": "2000-now",
       "title": "Rules no one writes down",
-      "content_note": "This section mentions domestic violence and forced virginity examinations.",
       "blocks": [
         {
           "type": "p",

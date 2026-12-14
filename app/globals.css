@@ -621,3 +621,23 @@ h1, h2, h3 { text-wrap: balance; }
 @media (min-width: 900px) { .fig--inset { float: none; } }
 
 .mapidx .ca-map { max-height: min(56vh, 560px); width: 100%; margin-top: 12px; }
+@media (max-width: 760px) {
+  .issues__tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-top: 14px; padding-bottom: 14px; }
+  .issues__tabs::-webkit-scrollbar { display: none; }
+  .issues__tab { flex: none; }
+}
+
+/* landing title: centered composition */
+.intro__title { text-align: center; }
+.intro__h1-2 { padding-left: 0; }
+.intro__lede { margin-inline: auto; max-width: 34ch; }
+.intro__hint { justify-content: center; }
+@media (prefers-reduced-motion: no-preference) {
+  html.js .intro-motion:not([data-motion="still"]) .intro__title { top: 50%; translate: 0 -50%; }
+}
+/* index map: clip the neighbouring land so it can never sit over the country list and catch clicks */
+.ca-map--index { overflow: hidden; }
+.ca-map--index .ca-map__context { pointer-events: none; }
+.mapidx__mapcol { position: relative; z-index: 0; }
+.mapidx__list { position: relative; z-index: 1; }
+.intro__field::after { background: radial-gradient(ellipse 60% 55% at 50% 50%, color-mix(in oklab, var(--night) 88%, transparent) 0%, color-mix(in oklab, var(--night) 55%, transparent) 60%, transparent 100%); }

@@ -88,21 +88,6 @@
           "layout": "full"
         }
       ]
-    },
-    {
-      "id": "how-to-read",
-      "kind": "text",
-      "title": "Every line has a source",
-      "blocks": [
-        {
-          "type": "plain",
-          "text": "Each paragraph ends with a small source button in MLA style. Press it to see the full citation, the exact page and paragraph, the words the source uses, and a link that opens the source at that spot."
-        },
-        {
-          "type": "plain",
-          "text": "Where sources disagree, or a number is only an estimate, the text says so."
-        }
-      ]
     }
   ]
 }

@@ -26,7 +26,6 @@ export default function SourcesPage() {
         <div className="wrap">
           <p className="dateline">Works Cited</p>
           <h1 className="h1">Sources</h1>
-          <p className="lede">{sources.length} sources, in MLA style. Each one links to every part of the site that uses it.</p>
         </div>
       </header>
       <div className="felt felt-grain srcpage__body" data-theme="felt">

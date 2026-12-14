@@ -8,7 +8,6 @@ import { COUNTRIES } from "@/lib/countries";
 const MORE = [
   { href: "/compare", label: "Compare" },
   { href: "/sources", label: "Sources" },
-  { href: "/about", label: "About" },
 ];
 
 /**
@@ -30,11 +29,19 @@ export function SiteHeader() {
     const update = () => {
       raf = 0;
       const y = window.scrollY;
-      el.dataset.hidden = String(y > 140 && y > last + 2);
-      if (y < last - 2 || y <= 140) el.dataset.hidden = "false";
+      const probe = document.elementsFromPoint(24, 32).find((n) => !el.contains(n));
+      // In "strict" sections (the landing intro) the header stays hidden while scrolling down and
+      // after the scroll comes to rest; only a deliberate scroll up brings it back.
+      const strict = !!probe?.closest("[data-header='strict']");
+      if (strict) {
+        if (y > last + 0.5) el.dataset.hidden = "true";
+        else if (y < last - 4) el.dataset.hidden = "false";
+      } else {
+        el.dataset.hidden = String(y > 140 && y > last + 2);
+        if (y < last - 2 || y <= 140) el.dataset.hidden = "false";
+      }
       el.dataset.solid = String(y > 40);
       last = y;
-      const probe = document.elementsFromPoint(24, 32).find((n) => !el.contains(n));
       const themed = probe?.closest<HTMLElement>("[data-theme]");
       const night = themed?.dataset.theme === "night";
       el.style.setProperty("--header-fg", night ? "var(--on-night)" : "var(--ink)");

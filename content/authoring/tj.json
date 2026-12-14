@@ -8,7 +8,6 @@
       "id": "hero",
       "kind": "hero",
       "title": "Tajikistan",
-      "content_note": "This chapter describes domestic violence, violence in war and the suicide of a young bride.",
       "blocks": [
         {
           "type": "lede",
@@ -81,7 +80,6 @@
       "era": "early-soviet",
       "dateline": "1917-1930s",
       "title": "The veil comes off, and goes back on",
-      "content_note": "This section describes the killing of women who unveiled.",
       "blocks": [
         {
           "type": "p",
@@ -169,7 +167,6 @@
       "era": "independence",
       "dateline": "The 1990s",
       "title": "War, widows and empty classrooms",
-      "content_note": "This section mentions rape and other violence during the civil war.",
       "blocks": [
         {
           "type": "p",
@@ -283,7 +280,6 @@
       "era": "today",
       "dateline": "2000-now",
       "title": "Waiting for a crime to be named",
-      "content_note": "This section describes domestic violence and the suicide of a young bride.",
       "blocks": [
         {
           "type": "p",

@@ -8,7 +8,6 @@
       "id": "hero",
       "kind": "hero",
       "title": "Uzbekistan",
-      "content_note": "This chapter describes violence against women, including murder, and reports of forced sterilization.",
       "blocks": [
         {
           "type": "lede",
@@ -82,7 +81,6 @@
       "era": "early-soviet",
       "dateline": "1917-1930s",
       "title": "The hujum",
-      "content_note": "This section describes attacks on women who unveiled, including murder.",
       "blocks": [
         {
           "type": "p",
@@ -227,7 +225,6 @@
       "era": "independence",
       "dateline": "The 1990s",
       "title": "A new national story",
-      "content_note": "This section mentions domestic violence and forced sterilization.",
       "blocks": [
         {
           "type": "p",
@@ -351,7 +348,6 @@
       "era": "today",
       "dateline": "2000-now",
       "title": "New laws, old pressures",
-      "content_note": "This section describes domestic violence and forced labor.",
       "blocks": [
         {
           "type": "p",

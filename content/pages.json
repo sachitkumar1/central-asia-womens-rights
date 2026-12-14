@@ -72,21 +72,6 @@
       "layout": "full"
      }
     ]
-   },
-   {
-    "id": "how-to-read",
-    "kind": "text",
-    "title": "Every line has a source",
-    "blocks": [
-     {
-      "type": "plain",
-      "text": "Each paragraph ends with a small source button in MLA style. Press it to see the full citation, the exact page and paragraph, the words the source uses, and a link that opens the source at that spot."
-     },
-     {
-      "type": "plain",
-      "text": "Where sources disagree, or a number is only an estimate, the text says so."
-     }
-    ]
    }
   ],
   "id": "home"
@@ -101,7 +86,6 @@
     "id": "hero",
     "kind": "hero",
     "title": "Kazakhstan",
-    "content_note": "This chapter describes domestic violence, a killing and a famine.",
     "blocks": [
      {
       "type": "lede",
@@ -145,7 +129,6 @@
     "era": "early-soviet",
     "dateline": "1917-1930s",
     "title": "Red yurts and a famine",
-    "content_note": "This section mentions the famine of 1930 to 1933.",
     "blocks": [
      {
       "type": "p",
@@ -251,7 +234,6 @@
     "era": "today",
     "dateline": "2000-now",
     "title": "Saltanat's Law",
-    "content_note": "This section describes domestic violence and a killing.",
     "blocks": [
      {
       "type": "p",
@@ -468,7 +450,6 @@
     "id": "hero",
     "kind": "hero",
     "title": "Kyrgyzstan",
-    "content_note": "This chapter describes bride kidnapping, rape and the killing of women.",
     "blocks": [
      {
       "type": "lede",
@@ -635,7 +616,6 @@
     "era": "today",
     "dateline": "2000-now",
     "title": "Strong laws, weak enforcement",
-    "content_note": "This section describes the killing of two young women after they were abducted.",
     "blocks": [
      {
       "type": "p",
@@ -847,7 +827,6 @@
     "id": "hero",
     "kind": "hero",
     "title": "Tajikistan",
-    "content_note": "This chapter describes domestic violence, violence in war and the suicide of a young bride.",
     "blocks": [
      {
       "type": "lede",
@@ -902,7 +881,6 @@
     "era": "early-soviet",
     "dateline": "1917-1930s",
     "title": "The veil comes off, and goes back on",
-    "content_note": "This section describes the killing of women who unveiled.",
     "blocks": [
      {
       "type": "p",
@@ -959,7 +937,6 @@
     "era": "independence",
     "dateline": "The 1990s",
     "title": "War, widows and empty classrooms",
-    "content_note": "This section mentions rape and other violence during the civil war.",
     "blocks": [
      {
       "type": "p",
@@ -1028,7 +1005,6 @@
     "era": "today",
     "dateline": "2000-now",
     "title": "Waiting for a crime to be named",
-    "content_note": "This section describes domestic violence and the suicide of a young bride.",
     "blocks": [
      {
       "type": "p",
@@ -1229,7 +1205,6 @@
     "id": "hero",
     "kind": "hero",
     "title": "Turkmenistan",
-    "content_note": "This chapter mentions domestic violence and forced medical examinations.",
     "blocks": [
      {
       "type": "lede",
@@ -1389,7 +1364,6 @@
     "era": "today",
     "dateline": "2000-now",
     "title": "Rules no one writes down",
-    "content_note": "This section mentions domestic violence and forced virginity examinations.",
     "blocks": [
      {
       "type": "p",
@@ -1619,7 +1593,6 @@
     "id": "hero",
     "kind": "hero",
     "title": "Uzbekistan",
-    "content_note": "This chapter describes violence against women, including murder, and reports of forced sterilization.",
     "blocks": [
      {
       "type": "lede",
@@ -1673,7 +1646,6 @@
     "era": "early-soviet",
     "dateline": "1917-1930s",
     "title": "The hujum",
-    "content_note": "This section describes attacks on women who unveiled, including murder.",
     "blocks": [
      {
       "type": "p",
@@ -1769,7 +1741,6 @@
     "era": "independence",
     "dateline": "The 1990s",
     "title": "A new national story",
-    "content_note": "This section mentions domestic violence and forced sterilization.",
     "blocks": [
      {
       "type": "p",
@@ -1841,7 +1812,6 @@
     "era": "today",
     "dateline": "2000-now",
     "title": "New laws, old pressures",
-    "content_note": "This section describes domestic violence and forced labor.",
     "blocks": [
      {
       "type": "p",
@@ -2340,78 +2310,5 @@
    }
   ],
   "id": "compare"
- },
- {
-  "path": "/about",
-  "title": "About",
-  "description": "How this history was researched, how every quote was checked against its source, and how to read the citations.",
-  "sections": [
-   {
-    "id": "method",
-    "kind": "text",
-    "title": "How we did the research",
-    "blocks": [
-     {
-      "type": "plain",
-      "text": "We started with sources we could open and read in full. They include reports by the UN Committee on the Elimination of Discrimination against Women, Human Rights Watch, Amnesty International, UN agencies and the OSCE. We also used the Library of Congress country studies, open-access research, national laws, and regional news outlets such as RFE/RL, Eurasianet and The Diplomat."
-     },
-     {
-      "type": "plain",
-      "text": "We saved a plain-text copy of every source. Each fact on this site rests on a passage copied word for word from one of those copies, with its page, section and paragraph recorded. Academic books we could not open, such as Douglas Northrop's Veiled Empire and Marianne Kamp's The New Woman in Uzbekistan, appear only through scholars and reports that discuss them."
-     },
-     {
-      "type": "plain",
-      "text": "A small program checks every quote and every supporting passage against the saved copy of its source before the site is built. If a single word does not match, the build fails. It ignores only spacing and the difference between curly and straight quotation marks."
-     },
-     {
-      "type": "plain",
-      "text": "Where sources disagree, we say so in the text and show both. Where a number is an estimate, we say whose estimate it is. When we could not confirm something, we left it out."
-     }
-    ]
-   },
-   {
-    "id": "citations",
-    "kind": "text",
-    "title": "How to read the citations",
-    "blocks": [
-     {
-      "type": "plain",
-      "text": "Citations follow MLA style, ninth edition. The small button after a paragraph shows the in-text citation, usually the author's last name and a page number. Press it to open a card with the full Works Cited entry."
-     },
-     {
-      "type": "plain",
-      "text": "The card also shows exactly where the fact comes from. A note such as \"p. 14 (PDF p. 16), section 'Violence against women', paragraph 3\" means page 14 as printed in the document, which is page 16 of the PDF file. The card quotes the source's own words, and its link opens the source at that spot: PDFs open at the right page, and web pages jump to the highlighted passage in browsers that support text links."
-     },
-     {
-      "type": "plain",
-      "text": "UN committee documents are cited by their official symbol, such as CEDAW/C/KGZ/CO/5, with the committee's numbered paragraph. \"UN CEDAW Committee\" is short for the United Nations Committee on the Elimination of Discrimination against Women."
-     },
-     {
-      "type": "plain",
-      "text": "A few supporting passages from a Kazakh-language journal article are in Kazakh. The English text on the site gives their meaning."
-     },
-     {
-      "type": "plain",
-      "text": "Charts use World Bank data, which draws on the Inter-Parliamentary Union, the International Labour Organization and UNESCO. Labor figures are modeled estimates. Each chart lists its source and the date the data were last updated, and every chart has a table of the numbers."
-     }
-    ]
-   },
-   {
-    "id": "care",
-    "kind": "text",
-    "title": "A note on care",
-    "blocks": [
-     {
-      "type": "plain",
-      "text": "This history includes violence against women: killings, abduction, rape, domestic abuse and forced sterilization. Chapters carry short content notes where these appear. We tried to let Central Asian women speak in their own words, and to describe customs without treating any culture as backward."
-     },
-     {
-      "type": "plain",
-      "text": "Information about Turkmenistan is especially scarce. The country is closed to independent scrutiny, so its chapter relies more on international reports. It also relies on women who spoke to journalists without giving their names."
-     }
-    ]
-   }
-  ],
-  "id": "about"
  }
 ]

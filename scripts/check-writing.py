@@ -103,7 +103,8 @@ for extra in sys.argv[1:]:
             problems.append(f"DASH  {extra}:{i}: {line[:90]}")
         for pat in BANNED:
             m = re.search(pat, line, re.I)
-            if m and not line.lstrip().startswith(">"):
+            # verbatim material (passages, direct quotes, the quote index table) is exempt from word rules
+            if m and not line.lstrip().startswith((">", "|")) and "Direct quote:" not in line:
                 problems.append(f"WORD  {extra}:{i}: '{m.group(0)}'")
 
 # Readability

@@ -8,7 +8,6 @@
       "id": "hero",
       "kind": "hero",
       "title": "Kazakhstan",
-      "content_note": "This chapter describes domestic violence, a killing and a famine.",
       "blocks": [
         {
           "type": "lede",
@@ -71,7 +70,6 @@
       "era": "early-soviet",
       "dateline": "1917-1930s",
       "title": "Red yurts and a famine",
-      "content_note": "This section mentions the famine of 1930 to 1933.",
       "blocks": [
         {
           "type": "p",
@@ -245,7 +243,6 @@
       "era": "today",
       "dateline": "2000-now",
       "title": "Saltanat's Law",
-      "content_note": "This section describes domestic violence and a killing.",
       "blocks": [
         {
           "type": "p",

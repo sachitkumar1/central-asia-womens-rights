@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { COUNTRIES } from "@/lib/countries";
-import { SITE } from "@/lib/site";
 import { IkatField } from "./patterns";
 
 export function SiteFooter() {
@@ -13,10 +12,6 @@ export function SiteFooter() {
         <div>
           <p className="h3" style={{ maxWidth: "18ch" }}>
             Women&rsquo;s Rights in Central Asia
-          </p>
-          <p className="meta" style={{ marginTop: 14, maxWidth: "46ch" }}>
-            Every fact on this site links to the source it came from, down to the page and paragraph. Start with any chapter, or check our
-            method on the About page.
           </p>
         </div>
         <nav aria-label="Chapters">
@@ -37,12 +32,6 @@ export function SiteFooter() {
             </li>
             <li>
               <Link href="/sources">All sources</Link>
-            </li>
-            <li>
-              <Link href="/about">How we did the research</Link>
-            </li>
-            <li>
-              <a href={SITE.repo}>Code and data on GitHub</a>
             </li>
           </ul>
         </nav>

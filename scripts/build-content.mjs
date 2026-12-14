@@ -179,8 +179,13 @@ function textFragment(passage) {
   if (ei <= si + 3) return `#:~:text=${frag(w.slice(si, si + 6).map((t, i, a) => (i === a.length - 1 ? t.replace(/[.,;:]$/, "") : t)))}`;
   return `#:~:text=${frag(start)},${frag(endW)}`;
 }
+const linkReportPath = join(ROOT, "research", "link-report.json");
+const linkReport = existsSync(linkReportPath) ? readJson(linkReportPath) : { fragments: {} };
+const NO_FRAGMENT = new Set(Object.entries(linkReport.fragments).filter(([, v]) => v === "NO MATCH on live page").map(([k]) => k.split("#")[0]));
 function deepLink(s, passage, pdfPage) {
   if (!s.url) return null;
+  // Pages whose live layout cannot match a text fragment (for example data tables) link to the page itself.
+  if (s.kind === "html" && NO_FRAGMENT.has(s.url)) return s.url;
   if (s.kind === "pdf") return pdfPage ? `${s.url}#page=${pdfPage}` : s.url;
   if (s.kind === "data") return s.url;
   return `${s.url}${textFragment(passage)}`;
@@ -374,7 +379,7 @@ for (const [id, where] of usedSources) {
     type: s.type,
     kind: s.kind,
     url: s.url,
-    archive_url: archive[s.url] ?? null,
+    archive_url: s.archive_url ?? archive[s.url] ?? null,
     accessed,
     country: s.country,
     notes: s.notes ?? "",

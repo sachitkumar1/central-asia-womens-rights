@@ -86,9 +86,10 @@
       "container": "Kazakstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan: Country Studies (text on countrystudies.us, via Internet Archive)",
       "publisher": "Library of Congress",
       "date": "1996",
-      "url": "http://web.archive.org/web/20241105163253id_/https://countrystudies.us/turkmenistan/11.htm",
+      "url": "https://countrystudies.us/turkmenistan/11.htm",
       "type": "country study",
-      "notes": "Public-domain LOC country study (research completed 1996): kinship, family, brideprice, role of women. Fetched via Wayback because countrystudies.us timed out."
+      "notes": "Public-domain LOC country study (research completed 1996): kinship, family, brideprice, role of women. Fetched via Wayback because countrystudies.us timed out.",
+      "archive_url": "https://web.archive.org/web/20241105163253/https://countrystudies.us/turkmenistan/11.htm"
     },
     {
       "id": "tm-loc-cs-16",
@@ -99,9 +100,10 @@
       "container": "Kazakstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan: Country Studies (text on countrystudies.us, via Internet Archive)",
       "publisher": "Library of Congress",
       "date": "1996",
-      "url": "http://web.archive.org/web/20250227171831id_/https://countrystudies.us/turkmenistan/16.htm",
+      "url": "https://countrystudies.us/turkmenistan/16.htm",
       "type": "country study",
-      "notes": "Late-Soviet literacy and education statistics (1979, 1989, 1991)."
+      "notes": "Late-Soviet literacy and education statistics (1979, 1989, 1991).",
+      "archive_url": "https://web.archive.org/web/20250227171831/https://countrystudies.us/turkmenistan/16.htm"
     },
     {
       "id": "tm-loc-cs-23",
@@ -112,9 +114,10 @@
       "container": "Kazakstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan: Country Studies (text on countrystudies.us, via Internet Archive)",
       "publisher": "Library of Congress",
       "date": "1996",
-      "url": "http://web.archive.org/web/20241105151645id_/https://countrystudies.us/turkmenistan/23.htm",
+      "url": "https://countrystudies.us/turkmenistan/23.htm",
       "type": "country study",
-      "notes": "Soviet statistics on women's share of the workforce, 1970 and 1989."
+      "notes": "Soviet statistics on women's share of the workforce, 1970 and 1989.",
+      "archive_url": "https://web.archive.org/web/20241105151645/https://countrystudies.us/turkmenistan/23.htm"
     },
     {
       "id": "tm-iwraw-2006",

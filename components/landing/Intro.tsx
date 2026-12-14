@@ -12,7 +12,7 @@ import { Words } from "@/components/Words";
 export function Intro({ quote, speaker, cite }: { quote: string; speaker: string; cite: ReactNode }) {
   return (
     <IntroMotion>
-      <section className="intro night" data-theme="night" aria-labelledby="intro-title">
+      <section className="intro night" data-theme="night" data-header="strict" aria-labelledby="intro-title">
         <div className="intro__field" aria-hidden="true">
           <IkatField id="intro-ikat" tileW={120} tileH={280} seed={41} />
         </div>

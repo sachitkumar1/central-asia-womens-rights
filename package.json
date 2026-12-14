@@ -12,7 +12,7 @@
     "content": "node scripts/build-content.mjs",
     "verify": "node scripts/verify-quotes.mjs",
     "check:writing": ".venv/bin/python scripts/check-writing.py",
-    "guide": ".venv/bin/python scripts/build-guide.py"
+    "guide": "node scripts/build-guide.mjs"
   },
   "dependencies": {
     "d3-array": "^3.2.5",
@@ -40,6 +40,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/topojson-client": "^3.1.5",
+    "docx": "^9.16.2",
     "eslint": "^10",
     "eslint-config-next": "16.5.1",
     "linkinator": "^8.1.0",

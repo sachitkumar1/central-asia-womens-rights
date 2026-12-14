@@ -1,0 +1,963 @@
+{
+ "urls": {
+  "http://web.archive.org/web/20241105151645id_/https://countrystudies.us/turkmenistan/23.htm": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "http://web.archive.org/web/20241105163253id_/https://countrystudies.us/turkmenistan/11.htm": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "http://web.archive.org/web/20250227171831id_/https://countrystudies.us/turkmenistan/16.htm": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://adilet.zan.kz/eng/docs/Z090000214_": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://adilet.zan.kz/eng/docs/Z090000223_": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://asiaplus.news/en/2020/08/21/small-scale-entrepreneurship-is-a-lifeline-for-tajik-women-abandoned-by-their-migrant-husbands/": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://bulletin-history.kaznu.kz/index.php/1-history/en/article/download/1655/944/4005": {
+   "status": 302,
+   "verdict": "ok"
+  },
+  "https://cdn.osce.org/sites/default/files/f/documents/c/2/586212.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://country-studies.com/tajikistan/education.html": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://country-studies.com/tajikistan/gender-and-family-structure.html": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://countrystudies.us/kazakstan/15.htm": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://countrystudies.us/kyrgyzstan/11.htm": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://cyberleninka.ru/article/n/family-and-marital-relations-in-the-post-soviet-tajikistan": {
+   "status": 403,
+   "verdict": "blocks automated clients"
+  },
+  "https://data.ipu.org/parliament/TM/TM-LC01/": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://data.worldbank.org/indicator/SE.TER.ENRR.FE?locations=KZ-KG-TJ-TM-UZ": {
+   "status": 429,
+   "verdict": "blocks automated clients"
+  },
+  "https://data.worldbank.org/indicator/SE.TER.ENRR.MA?locations=KZ-KG-TJ-TM-UZ": {
+   "status": 429,
+   "verdict": "blocks automated clients"
+  },
+  "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=KZ-KG-TJ-TM-UZ": {
+   "status": 429,
+   "verdict": "blocks automated clients"
+  },
+  "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=KZ-KG-TJ-TM-UZ": {
+   "status": 429,
+   "verdict": "blocks automated clients"
+  },
+  "https://data.worldbank.org/indicator/SL.TLF.CACT.MA.ZS?locations=KZ-KG-TJ-TM-UZ": {
+   "status": 429,
+   "verdict": "blocks automated clients"
+  },
+  "https://daviscenter.fas.harvard.edu/insights/thorny-road-emancipation-women-soviet-central-asia": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://dergipark.org.tr/en/download/article-file/4396321": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://dialnet.unirioja.es/descarga/articulo/7361118.pdf": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://documents.un.org/doc/undoc/gen/g12/474/36/pdf/g1247436.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://documents.un.org/doc/undoc/gen/n00/686/09/pdf/n0068609.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://documents.un.org/doc/undoc/gen/n15/387/76/pdf/n1538776.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://documents.un.org/doc/undoc/gen/n18/237/94/pdf/n1823794.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://documents.un.org/doc/undoc/gen/n18/294/30/pdf/n1829430.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://documents.un.org/doc/undoc/gen/n18/378/38/pdf/n1837838.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://documents.un.org/doc/undoc/gen/n19/363/18/pdf/n1936318.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://documents.un.org/doc/undoc/gen/n21/351/71/pdf/n2135171.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://documents.un.org/doc/undoc/gen/n22/274/25/pdf/n2227425.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://documents.un.org/doc/undoc/gen/n24/045/46/pdf/n2404546.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://documents.un.org/doc/undoc/gen/n24/045/64/pdf/n2404564.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://documents.un.org/doc/undoc/gen/n26/290/16/pdf/n2629016.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://e-history.kz/storage/upload/library_en_files/iblock/c44/c449bb3e422c799d3e2e724125e1c7eb.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://en.turkmen.news/2020/09/21/human-rights/ashgabat-women-exasperated-at-tacit-ban-on-driving/": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eurasianet.org/turkmenistan-stand-by-your-man": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://globalvoices.org/2024/10/06/inside-the-wardrobe-womens-clothing-increasingly-policed-in-tajikistan/": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://hrlibrary.umn.edu/cedaw/kazakhstan2001.html": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://hrlibrary.umn.edu/iwraw/publications/countries/turkmenistan.htm": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://kyrgyzstan.un.org/sites/default/files/2021-08/UN%20Brief_Special%20Measures%20to%20Ensure%20Gender%20Quotas%20Bring%20More%20Women%20into%20Local%20Politics.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://lex.uz/en/docs/5147718": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://link.springer.com/chapter/10.1007/978-3-031-75301-5_2": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://novastan.org/en/kazakhstan/islands-of-soviet-power-on-the-steppes/": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://thediplomat.com/2022/05/turkmenistan-takes-policing-womens-bodies-to-the-next-level/": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://thediplomat.com/2024/07/brides-too-soon-the-rising-trend-of-early-marriages-in-uzbekistan/": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://thediplomat.com/2025/03/in-the-face-of-oppression-feminist-resistance-in-kazakhstan-persists/": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://timesca.com/stealing-brides-ignoring-justice-the-battle-against-forced-marriage-in-central-asia/": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://turkmenistan.unfpa.org/sites/default/files/pub-pdf/snapshot_eng_22.08.2022_0.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://web.archive.org/web/20240901091229/https://e-history.kz/storage/upload/library_en_files/iblock/c44/c449bb3e422c799d3e2e724125e1c7eb.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://web.archive.org/web/20240925101030/https://turkmenistan.unfpa.org/sites/default/files/pub-pdf/snapshot_eng_22.08.2022_0.pdf": {
+   "status": 429,
+   "verdict": "blocks automated clients"
+  },
+  "https://web.archive.org/web/20250324032337/https://country-studies.com/tajikistan/education.html": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://web.archive.org/web/20250331083424/https://documents.un.org/doc/undoc/gen/n22/274/25/pdf/n2227425.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://web.archive.org/web/20250419204003/https://country-studies.com/tajikistan/gender-and-family-structure.html": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://web.archive.org/web/20250422150535/https://lex.uz/en/docs/5147718": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://web.archive.org/web/20250612114824/https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://web.archive.org/web/20250614115427/https://adilet.zan.kz/eng/docs/Z090000223_": {
+   "status": 429,
+   "verdict": "blocks automated clients"
+  },
+  "https://web.archive.org/web/20250806052957/https://documents.un.org/doc/undoc/gen/n00/686/09/pdf/n0068609.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://web.archive.org/web/20250808133149/https://hrlibrary.umn.edu/cedaw/kazakhstan2001.html": {
+   "status": 429,
+   "verdict": "blocks automated clients"
+  },
+  "https://web.archive.org/web/20250908035044/https://thediplomat.com/2024/07/brides-too-soon-the-rising-trend-of-early-marriages-in-uzbekistan/": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://web.archive.org/web/20251007064757/https://thediplomat.com/2025/03/in-the-face-of-oppression-feminist-resistance-in-kazakhstan-persists/": {
+   "status": 429,
+   "verdict": "blocks automated clients"
+  },
+  "https://web.archive.org/web/20251206194640/https://kyrgyzstan.un.org/sites/default/files/2021-08/UN%20Brief_Special%20Measures%20to%20Ensure%20Gender%20Quotas%20Bring%20More%20Women%20into%20Local%20Politics.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://web.archive.org/web/20260108121850/https://dialnet.unirioja.es/descarga/articulo/7361118.pdf": {
+   "status": 429,
+   "verdict": "blocks automated clients"
+  },
+  "https://web.archive.org/web/20260117093203/https://www.unwomen.org/en/news/stories/2017/10/in-the-words-of-ainuru-altybaeva": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://web.archive.org/web/20260124083707/https://documents.un.org/doc/undoc/gen/n18/378/38/pdf/n1837838.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://web.archive.org/web/20260124103744/https://documents.un.org/doc/undoc/gen/n19/363/18/pdf/n1936318.pdf": {
+   "status": 429,
+   "verdict": "blocks automated clients"
+  },
+  "https://web.archive.org/web/20260124120501/https://documents.un.org/doc/undoc/gen/n21/351/71/pdf/n2135171.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://web.archive.org/web/20260124121805/https://documents.un.org/doc/undoc/gen/n18/237/94/pdf/n1823794.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://web.archive.org/web/20260317151720/https://www.rferl.org/a/qishloq-ovozi-who-was-kurmanjan-datka/26770979.html": {
+   "status": 429,
+   "verdict": "blocks automated clients"
+  },
+  "https://web.archive.org/web/20260411110300/https://www.rferl.org/a/kyrgyzstan_president_roza_otunbaeva_stepping_/24247889.html": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260418201642/https://www.rferl.org/a/1104623.html": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260509162117/https://countrystudies.us/kazakstan/15.htm": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260510044738/https://timesca.com/stealing-brides-ignoring-justice-the-battle-against-forced-marriage-in-central-asia/": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260608151534/https://novastan.org/en/kazakhstan/islands-of-soviet-power-on-the-steppes/": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260614131735/https://www.hrw.org/news/2026/04/06/kazakhstan-feminist-activist-facing-criminal-charges": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260707121941/https://www.hrw.org/news/2024/09/16/kyrgyz-police-go-unpunished-failing-protect-women": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260711113149/https://adilet.zan.kz/eng/docs/Z090000214_": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260711120253/https://countrystudies.us/kyrgyzstan/11.htm": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260712024417/https://hrlibrary.umn.edu/iwraw/publications/countries/turkmenistan.htm": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260718155843/https://www.rferl.org/a/kazakh-minister-prison--murder-wife-bishimbaev/32944393.html": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260725190951/https://www.amnesty.org/en/wp-content/uploads/2021/06/eur600012009en.pdf": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260808195212/https://www.hrw.org/news/2021/04/09/another-woman-killed-scourge-kyrgyzstan-bride-kidnappings": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260811012300/https://en.turkmen.news/2020/09/21/human-rights/ashgabat-women-exasperated-at-tacit-ban-on-driving/": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260812085746/https://www.unwomen.org/en/news/stories/2016/9/feature-story-abandoned-wives-of-tajik-migrants-overcome-hurdles": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260814091847/https://www.amnesty.org/fr/wp-content/uploads/2021/05/EUR6184742018ENGLISH.pdf": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260815183609/https://globalvoices.org/2024/10/06/inside-the-wardrobe-womens-clothing-increasingly-policed-in-tajikistan/": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260911044534/https://www.iranicaonline.org/articles/jadidism/": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260914063013/https://academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260915032557/https://data.ipu.org/parliament/TM/TM-LC01/": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260921094848/https://www.hrw.org/world-report/2025/country-chapters/turkmenistan": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260921124003/https://www.hrw.org/world-report/2025/country-chapters/tajikistan": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260922131301/https://www.hrw.org/report/2017/06/27/we-cant-refuse-pick-cotton/forced-and-child-labor-linked-world-bank-group": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260922183101/https://www.rferl.org/a/tajikistan-islamic-hijab-ban-head-scarf/32979116.html": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260924235115/https://www.rferl.org/a/turkmenistan-quietly-removes-curbs-women-driver-s-licenses/30983967.html": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260925125957/https://www.unwomen.org/en/news-stories/feature-story/2025/07/ending-domestic-violence-in-kazakhstan-stories-from-survivors-and-allies": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260926001507/https://www.rferl.org/a/kyrgyz-bride-kidnapping-ends-in-brutal-stabbing-prompting-outrage/29257873.html": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260926022933/https://www.rferl.org/a/turkmenistan-women-no-celebration/32307424.html": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260926035458/https://thediplomat.com/2022/05/turkmenistan-takes-policing-womens-bodies-to-the-next-level/": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20260926215940/https://www.hrw.org/news/2019/09/13/kazakhstan-feminist-group-denied-registration": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20261001075812/https://eurasianet.org/turkmenistan-stand-by-your-man": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20261001150950/https://www.hrw.org/report/2019/09/19/violence-every-step/weak-state-response-domestic-violence-tajikistan": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20261005153236/https://www.rferl.org/a/turkmenistan-restrictions-women-appearance-travel/31834476.html": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20261005153245/https://www.hrw.org/news/2021/12/10/kazakhstan-protect-womens-rights": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20261005171958/https://documents.un.org/doc/undoc/gen/n24/045/64/pdf/n2404564.pdf": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20261017172856/https://www.amnesty.org/en/latest/news/2023/04/uzbekistan-parliament-passes-long-overdue-legislation-criminalizing-domestic-violence/": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20261020235435/https://www.rferl.org/a/turkmenistan-color-clothing-women-rules-repression/33349460.html": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20261021161332/https://www.hrw.org/reports/2001/uzbekistan/uzbek0701.pdf": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20261021180008/https://www.hrw.org/world-report/2026/country-chapters/turkmenistan": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20261111103751/https://www.rferl.org/a/uzbekistan-forced-sterilization-widespread/25200182.html": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20261114125926/https://www.hrw.org/news/2026/10/14/kazakhstan-women-need-action-on-domestic-violence": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20261119155817/https://daviscenter.fas.harvard.edu/insights/thorny-road-emancipation-women-soviet-central-asia": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20261121171244/https://www.hrw.org/news/2024/04/23/kazakhstan-new-law-protect-women-improved-incomplete": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20261124014057/https://www.unwomen.org/en/news/stories/2013/2/new-law-in-kyrgyzstan-toughens-penalties-for-bride-kidnapping": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20261129072652/https://documents.un.org/doc/undoc/gen/n24/045/46/pdf/n2404546.pdf": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20261208131825/https://www.wilsoncenter.org/publication/the-kazakh-famine-1930-33-and-the-politics-history-the-post-soviet-space": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://web.archive.org/web/20261211054424/https://www.hrw.org/news/2026/12/02/uzbekistan-is-not-enforcing-domestic-violence-laws": {
+   "status": "error: URLError",
+   "verdict": "broken"
+  },
+  "https://www.amnesty.org/en/latest/news/2023/04/uzbekistan-parliament-passes-long-overdue-legislation-criminalizing-domestic-violence/": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.amnesty.org/en/wp-content/uploads/2021/06/eur600012009en.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.amnesty.org/fr/wp-content/uploads/2021/05/EUR6184742018ENGLISH.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.arabnews.com/world/driving-ban-puts-brakes-on-young-women-in-turkmenistan-2593568": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.hrw.org/news/2019/09/13/kazakhstan-feminist-group-denied-registration": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.hrw.org/news/2021/04/09/another-woman-killed-scourge-kyrgyzstan-bride-kidnappings": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.hrw.org/news/2021/12/10/kazakhstan-protect-womens-rights": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.hrw.org/news/2024/04/23/kazakhstan-new-law-protect-women-improved-incomplete": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.hrw.org/news/2024/09/16/kyrgyz-police-go-unpunished-failing-protect-women": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.hrw.org/news/2026/04/06/kazakhstan-feminist-activist-facing-criminal-charges": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.hrw.org/news/2026/10/14/kazakhstan-women-need-action-on-domestic-violence": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.hrw.org/news/2026/12/02/uzbekistan-is-not-enforcing-domestic-violence-laws": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.hrw.org/report/2017/06/27/we-cant-refuse-pick-cotton/forced-and-child-labor-linked-world-bank-group": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.hrw.org/report/2019/09/19/violence-every-step/weak-state-response-domestic-violence-tajikistan": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.hrw.org/reports/2001/uzbekistan/uzbek0701.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.hrw.org/reports/2006/kyrgyzstan0906/kyrgyzstan0906web.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.hrw.org/world-report/2025/country-chapters/tajikistan": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.hrw.org/world-report/2025/country-chapters/turkmenistan": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.hrw.org/world-report/2026/country-chapters/turkmenistan": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.iranicaonline.org/articles/jadidism/": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.jica.go.jp/english/activities/issues/gender/background/n_files/e05uzb.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.jica.go.jp/english/activities/issues/gender/background/n_files/e08taj.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.rferl.org/a/1104623.html": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.rferl.org/a/kazakh-minister-prison--murder-wife-bishimbaev/32944393.html": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.rferl.org/a/kyrgyz-bride-kidnapping-ends-in-brutal-stabbing-prompting-outrage/29257873.html": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.rferl.org/a/kyrgyzstan_president_roza_otunbaeva_stepping_/24247889.html": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.rferl.org/a/qishloq-ovozi-who-was-kurmanjan-datka/26770979.html": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.rferl.org/a/tajikistan-islamic-hijab-ban-head-scarf/32979116.html": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.rferl.org/a/turkmenistan-color-clothing-women-rules-repression/33349460.html": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.rferl.org/a/turkmenistan-quietly-removes-curbs-women-driver-s-licenses/30983967.html": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.rferl.org/a/turkmenistan-restrictions-women-appearance-travel/31834476.html": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.rferl.org/a/turkmenistan-women-no-celebration/32307424.html": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.rferl.org/a/uzbekistan-forced-sterilization-widespread/25200182.html": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.un.org/womenwatch/daw/cedaw/cedaw35/pdf/TKM0634525E.pdf": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.unwomen.org/en/news-stories/feature-story/2025/07/ending-domestic-violence-in-kazakhstan-stories-from-survivors-and-allies": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.unwomen.org/en/news/stories/2013/2/new-law-in-kyrgyzstan-toughens-penalties-for-bride-kidnapping": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.unwomen.org/en/news/stories/2016/9/feature-story-abandoned-wives-of-tajik-migrants-overcome-hurdles": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.unwomen.org/en/news/stories/2017/10/in-the-words-of-ainuru-altybaeva": {
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.wilsoncenter.org/publication/the-kazakh-famine-1930-33-and-the-politics-history-the-post-soviet-space": {
+   "status": 200,
+   "verdict": "ok"
+  }
+ },
+ "fragments": {
+  "https://link.springer.com/chapter/10.1007/978-3-031-75301-5_2#:~:text=Historically%2C%20Kazakhstani%20nomadic%20women,nominal%20household%20leadership%20roles": "matches",
+  "https://link.springer.com/chapter/10.1007/978-3-031-75301-5_2#:~:text=In%20Kazakhstan%2C%20Ybyrai%20Altynsarin,children%2C%20and%20establish%20a": "matches",
+  "https://link.springer.com/chapter/10.1007/978-3-031-75301-5_2#:~:text=During%20the%20Soviet%20period,politics%2C%20and%20the%20economy": "matches",
+  "https://link.springer.com/chapter/10.1007/978-3-031-75301-5_2#:~:text=In%201970%2C%20Kazakh%20women,Asia%2C%20followed%20by%20Uzbeks": "matches",
+  "https://link.springer.com/chapter/10.1007/978-3-031-75301-5_2#:~:text=In%20the%20late%201980s,and%2039%25%20for%20Tajik": "matches",
+  "https://thediplomat.com/2025/03/in-the-face-of-oppression-feminist-resistance-in-kazakhstan-persists/#:~:text=domestic%20violence%20was%20decriminalized,after%20public%20outrage%20over": "matches",
+  "https://thediplomat.com/2025/03/in-the-face-of-oppression-feminist-resistance-in-kazakhstan-persists/#:~:text=The%20first%20feminist%20march,domestic%20violence%2C%20bride%20kidnapping": "matches",
+  "https://thediplomat.com/2025/03/in-the-face-of-oppression-feminist-resistance-in-kazakhstan-persists/#:~:text=feminist%20organization%20Feminita%2C%20was,Economy%20Minister%20Kuandyk%20Bishimbayev": "matches",
+  "https://www.rferl.org/a/kyrgyzstan_president_roza_otunbaeva_stepping_/24247889.html#:~:text=It%20was%20one%20year,country%20in%20Central%20Asia": "matches",
+  "https://www.rferl.org/a/kyrgyzstan_president_roza_otunbaeva_stepping_/24247889.html#:~:text=Otunbaeva%20was%20chosen%20for,London%2C%20among%20other%20places": "matches",
+  "https://www.rferl.org/a/kyrgyzstan_president_roza_otunbaeva_stepping_/24247889.html#:~:text=She%20has%20said%20she,will%20leave%20office%20voluntarily": "matches",
+  "https://www.rferl.org/a/kyrgyzstan_president_roza_otunbaeva_stepping_/24247889.html#:~:text=This%20time%2C%20I%20want,step%20away%20from%20power": "matches",
+  "https://country-studies.com/tajikistan/education.html#:~:text=According%20to%20the%20first,the%20Republic%20of%20Uzbekistan": "matches",
+  "https://country-studies.com/tajikistan/education.html#:~:text=During%20the%20late%201930s,some%20teachers%20were%20killed": "matches",
+  "https://globalvoices.org/2024/10/06/inside-the-wardrobe-womens-clothing-increasingly-policed-in-tajikistan/#:~:text=This%20trend%20was%20intensified,with%20Tajik%20national%20culture": "matches",
+  "https://globalvoices.org/2024/10/06/inside-the-wardrobe-womens-clothing-increasingly-policed-in-tajikistan/#:~:text=The%20campaign%20to%20restrict,2009%20in%20public%20institutions": "matches",
+  "https://globalvoices.org/2024/10/06/inside-the-wardrobe-womens-clothing-increasingly-policed-in-tajikistan/#:~:text=In%202018%2C%20the%20ministry,women%20from%20age%20seven": "matches",
+  "http://web.archive.org/web/20241105163253id_/https://countrystudies.us/turkmenistan/11.htm#:~:text=Although%20a%20division%20of,or%20practiced%20strict%20seclusion": "matches",
+  "http://web.archive.org/web/20241105163253id_/https://countrystudies.us/turkmenistan/11.htm#:~:text=They%20generally%20possessed%20a,household%20and%20its%20maintenance": "matches",
+  "http://web.archive.org/web/20241105163253id_/https://countrystudies.us/turkmenistan/11.htm#:~:text=Although%20women%20rarely%20assumed,in%20the%20nineteenth%20century": "matches",
+  "http://web.archive.org/web/20241105163253id_/https://countrystudies.us/turkmenistan/11.htm#:~:text=During%20the%20Soviet%20period,professional%20services%20and%20careers": "matches",
+  "http://web.archive.org/web/20241105163253id_/https://countrystudies.us/turkmenistan/11.htm#:~:text=Depending%20on%20region%20and,in%20return%20for%20the": "matches",
+  "https://daviscenter.fas.harvard.edu/insights/thorny-road-emancipation-women-soviet-central-asia#:~:text=During%20the%20first%20years,by%20their%20male%20relatives": "matches",
+  "https://daviscenter.fas.harvard.edu/insights/thorny-road-emancipation-women-soviet-central-asia#:~:text=The%20new%20norms%20were,Communist%20Party%20after%201919": "matches",
+  "https://daviscenter.fas.harvard.edu/insights/thorny-road-emancipation-women-soviet-central-asia#:~:text=main%20goals%20was%20to,presence%20of%20male%20nonrelatives": "matches",
+  "https://www.amnesty.org/en/latest/news/2023/04/uzbekistan-parliament-passes-long-overdue-legislation-criminalizing-domestic-violence/#:~:text=On%206%20April%2C%20the,with%20additional%20protection%20mechanisms": "matches",
+  "https://www.amnesty.org/en/latest/news/2023/04/uzbekistan-parliament-passes-long-overdue-legislation-criminalizing-domestic-violence/#:~:text=From%20January%20to%20November,cases%20of%20physical%20violence": "matches",
+  "https://www.amnesty.org/en/latest/news/2023/04/uzbekistan-parliament-passes-long-overdue-legislation-criminalizing-domestic-violence/#:~:text=Women%20rights%20activists%20and,protection%20from%20domestic%20violence": "matches",
+  "https://novastan.org/en/kazakhstan/islands-of-soviet-power-on-the-steppes/#:~:text=The%20red%20yurt%20staff,women%2C%20their%20new%20rights": "matches",
+  "https://novastan.org/en/kazakhstan/islands-of-soviet-power-on-the-steppes/#:~:text=In%201926%2C%20the%20authorities,in%20all%20of%20Kazakhstan": "matches",
+  "https://novastan.org/en/kazakhstan/islands-of-soviet-power-on-the-steppes/#:~:text=Soviet%20researcher%20Kapira%20Sadvakasova,there%20were%20about%2080": "matches",
+  "https://novastan.org/en/kazakhstan/islands-of-soviet-power-on-the-steppes/#:~:text=Michaels%20also%20notes%20that,100%20were%20exclusively%20female": "matches",
+  "https://novastan.org/en/kazakhstan/islands-of-soviet-power-on-the-steppes/#:~:text=Although%20the%201920s%20saw,still%20practised%20seasonal%20nomadism": "matches",
+  "https://novastan.org/en/kazakhstan/islands-of-soviet-power-on-the-steppes/#:~:text=The%20council%20of%20the,and%20an%20official%20commission": "matches",
+  "https://www.wilsoncenter.org/publication/the-kazakh-famine-1930-33-and-the-politics-history-the-post-soviet-space#:~:text=collectivization%20policies%20not%20only,famine%20in%20the%20republic": "matches",
+  "https://www.wilsoncenter.org/publication/the-kazakh-famine-1930-33-and-the-politics-history-the-post-soviet-space#:~:text=The%20famine%20rendered%20Kazakhs,within%20their%20own%20country": "matches",
+  "https://www.wilsoncenter.org/publication/the-kazakh-famine-1930-33-and-the-politics-history-the-post-soviet-space#:~:text=famine%20in%20Kazakhstan%20claimed,disaster%20remain%20largely%20unexamined": "matches",
+  "https://hrlibrary.umn.edu/cedaw/kazakhstan2001.html#:~:text=The%20changes%20currently%20taking,thirds%20of%20the%20unemployed": "matches",
+  "https://hrlibrary.umn.edu/cedaw/kazakhstan2001.html#:~:text=It%20also%20expresses%20its,the%20seats%20in%20Parliament": "matches",
+  "https://countrystudies.us/kazakstan/15.htm#:~:text=The%20early%201990s%20saw,of%20children%20to%20mothers": "page did not load (Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://countr)",
+  "https://countrystudies.us/kazakstan/15.htm#:~:text=In%20April%201995%2C%20President,home%2C%20raising%20her%20children": "page did not load (Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://countr)",
+  "https://countrystudies.us/kazakstan/15.htm#:~:text=This%20general%20opinion%20has,government%20or%20in%20business": "page did not load (Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://countr)",
+  "https://countrystudies.us/kazakstan/15.htm#:~:text=With%20demographic%20statistics%20in,have%20children%20outside%20marriage": "page did not load (Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://countr)",
+  "https://www.hrw.org/news/2024/04/23/kazakhstan-new-law-protect-women-improved-incomplete#:~:text=The%20law%20reimposes%20criminal,been%20decriminalized%20in%202017": "matches",
+  "https://www.hrw.org/news/2024/04/23/kazakhstan-new-law-protect-women-improved-incomplete#:~:text=According%20to%20the%20Ministry,people%20with%20administrative%20sanctions": "matches",
+  "https://www.hrw.org/news/2024/04/23/kazakhstan-new-law-protect-women-improved-incomplete#:~:text=Tokayev%20signed%20a%20new,Rights%20Watch%20said%20today": "matches",
+  "https://www.hrw.org/news/2024/04/23/kazakhstan-new-law-protect-women-improved-incomplete#:~:text=In%20addition%2C%20the%20law,or%20on%20social%20media": "matches",
+  "https://adilet.zan.kz/eng/docs/Z090000214_#:~:text=domestic%20violence%20shall%20mean,cause%20any%20physical%20and": "matches",
+  "https://adilet.zan.kz/eng/docs/Z090000223_#:~:text=This%20Law%20shall%20regulate,state%20and%20social%20life": "matches",
+  "https://www.rferl.org/a/kazakh-minister-prison--murder-wife-bishimbaev/32944393.html#:~:text=Around%20400%20women%20die,the%20empowerment%20of%20women": "matches",
+  "https://www.rferl.org/a/kazakh-minister-prison--murder-wife-bishimbaev/32944393.html#:~:text=Former%20Kazakh%20Economy%20Minister,with%20a%20life%20sentence": "matches",
+  "https://www.rferl.org/a/kazakh-minister-prison--murder-wife-bishimbaev/32944393.html#:~:text=The%20jury%20found%20Bishimbaev,repeatedly%20committing%20serious%20crimes": "matches",
+  "https://www.rferl.org/a/kazakh-minister-prison--murder-wife-bishimbaev/32944393.html#:~:text=For%20millions%20of%20Kazakhs,if%20often%20harrowing%2C%20viewing": "matches",
+  "https://www.rferl.org/a/kazakh-minister-prison--murder-wife-bishimbaev/32944393.html#:~:text=Shortly%20after%20the%20judge,harsher%20sentence%20for%20Bishimbaev": "matches",
+  "https://www.rferl.org/a/kazakh-minister-prison--murder-wife-bishimbaev/32944393.html#:~:text=any%20ruling%20other%20than,as%20unjust%20by%20us": "matches",
+  "https://timesca.com/stealing-brides-ignoring-justice-the-battle-against-forced-marriage-in-central-asia/#:~:text=In%20June%202024%2C%20Kazakhstan,named%20after%20Saltanat%20Nukenova": "matches",
+  "https://timesca.com/stealing-brides-ignoring-justice-the-battle-against-forced-marriage-in-central-asia/#:~:text=Over%20the%20past%20three,of%20them%20reached%20court": "matches",
+  "https://timesca.com/stealing-brides-ignoring-justice-the-battle-against-forced-marriage-in-central-asia/#:~:text=The%20practice%20of%20kidnapping,liberty%2C%20and%20even%20suicide": "matches",
+  "https://www.unwomen.org/en/news-stories/feature-story/2025/07/ending-domestic-violence-in-kazakhstan-stories-from-survivors-and-allies#:~:text=In%20April%202024%2C%20the,acts%20of%20domestic%20violence": "matches",
+  "https://www.unwomen.org/en/news-stories/feature-story/2025/07/ending-domestic-violence-in-kazakhstan-stories-from-survivors-and-allies#:~:text=In%20another%20major%20step,stalking%20and%20forced%20marriage": "matches",
+  "https://www.unwomen.org/en/news-stories/feature-story/2025/07/ending-domestic-violence-in-kazakhstan-stories-from-survivors-and-allies#:~:text=My%20husband%20abused%20me,a%20statement%2C%20so%20I": "matches",
+  "https://www.unwomen.org/en/news-stories/feature-story/2025/07/ending-domestic-violence-in-kazakhstan-stories-from-survivors-and-allies#:~:text=The%20law%20gives%20us,But%20implementation%20is%20everything": "matches",
+  "https://www.hrw.org/news/2026/10/14/kazakhstan-women-need-action-on-domestic-violence#:~:text=During%20its%20October%206,violence%20a%20standalone%20crime": "matches",
+  "https://www.hrw.org/news/2021/12/10/kazakhstan-protect-womens-rights#:~:text=In%20March%2C%20Almaty%20had,criminalization%20of%20domestic%20violence": "matches",
+  "https://www.hrw.org/news/2021/12/10/kazakhstan-protect-womens-rights#:~:text=The%20Almaty%20city%20administration,same%20location%20and%20time": "matches",
+  "https://www.hrw.org/news/2019/09/13/kazakhstan-feminist-group-denied-registration#:~:text=An%20appeals%20court%20in,as%20a%20nongovernmental%20organization": "matches",
+  "https://www.hrw.org/news/2019/09/13/kazakhstan-feminist-group-denied-registration#:~:text=It%20feels%20like%20they,to%20stop%20our%20work": "matches",
+  "https://www.hrw.org/news/2026/04/06/kazakhstan-feminist-activist-facing-criminal-charges#:~:text=The%20charges%2C%20brought%20on,gay%2C%20bisexual%2C%20and%20transgender": "matches",
+  "https://www.hrw.org/news/2026/04/06/kazakhstan-feminist-activist-facing-criminal-charges#:~:text=propaganda%20of%20nontraditional%20sexual,of%20harassment%20and%20prosecution": "matches",
+  "https://countrystudies.us/kyrgyzstan/11.htm#:~:text=In%20traditional%20Kyrgyz%20society,and%20storage%20of%20food": "page did not load (Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://countr)",
+  "https://countrystudies.us/kyrgyzstan/11.htm#:~:text=The%20majority%20of%20Kyrgyz,farms%20in%20the%201930s": "page did not load (Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://countr)",
+  "https://countrystudies.us/kyrgyzstan/11.htm#:~:text=Kyrgyz%20oral%20literature%20includes,tribe%20could%20do%20so": "page did not load (Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://countr)",
+  "https://countrystudies.us/kyrgyzstan/11.htm#:~:text=In%20modern%20times%2C%20especially,minister%20of%20foreign%20affairs": "page did not load (Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://countr)",
+  "https://www.rferl.org/a/qishloq-ovozi-who-was-kurmanjan-datka/26770979.html#:~:text=She%20was%20given%20in,parts%20of%20Central%20Asia": "matches",
+  "https://www.rferl.org/a/qishloq-ovozi-who-was-kurmanjan-datka/26770979.html#:~:text=decision%20to%20marry%20a,she%20married%20in%201832": "matches",
+  "https://www.rferl.org/a/qishloq-ovozi-who-was-kurmanjan-datka/26770979.html#:~:text=assassination%2C%20Kurmanjan%20became%20datka,the%20emir%20of%20Bukhara": "matches",
+  "https://www.rferl.org/a/qishloq-ovozi-who-was-kurmanjan-datka/26770979.html#:~:text=Tynch%20notes%20that%20while,the%20framework%20of%20colonial": "matches",
+  "https://www.rferl.org/a/qishloq-ovozi-who-was-kurmanjan-datka/26770979.html#:~:text=It%20is%20interesting%20to,anniversary%20of%20her%20birth": "matches",
+  "https://www.rferl.org/a/qishloq-ovozi-who-was-kurmanjan-datka/26770979.html#:~:text=in%20the%20case%20of,could%20lead%20her%20nation": "matches",
+  "https://www.unwomen.org/en/news/stories/2013/2/new-law-in-kyrgyzstan-toughens-penalties-for-bride-kidnapping#:~:text=In%20a%20step%20in,the%20penalty%20for%20the": "matches",
+  "https://www.unwomen.org/en/news/stories/2013/2/new-law-in-kyrgyzstan-toughens-penalties-for-bride-kidnapping#:~:text=The%20President%20of%20Kyrgyzstan,on%2026%20January%202013": "matches",
+  "https://www.unwomen.org/en/news/stories/2013/2/new-law-in-kyrgyzstan-toughens-penalties-for-bride-kidnapping#:~:text=Once%20published%20in%20early,punishable%20by%20a%20maximum": "matches",
+  "https://www.unwomen.org/en/news/stories/2013/2/new-law-in-kyrgyzstan-toughens-penalties-for-bride-kidnapping#:~:text=According%20to%20data%20by,being%20raped%20as%20well": "matches",
+  "https://www.rferl.org/a/kyrgyz-bride-kidnapping-ends-in-brutal-stabbing-prompting-outrage/29257873.html#:~:text=Relatives%20said%20Turdaaly%20Kyzy,was%20set%20for%20August": "matches",
+  "https://www.rferl.org/a/kyrgyz-bride-kidnapping-ends-in-brutal-stabbing-prompting-outrage/29257873.html#:~:text=When%20her%20father%20arrived,together%2C%20for%20unknown%20reasons": "matches",
+  "https://www.hrw.org/news/2021/04/09/another-woman-killed-scourge-kyrgyzstan-bride-kidnappings#:~:text=The%20case%20is%20similar,at%20the%20police%20station": "matches",
+  "https://www.hrw.org/news/2021/04/09/another-woman-killed-scourge-kyrgyzstan-bride-kidnappings#:~:text=On%20April%205%2C%20several,was%20strangled%20to%20death": "matches",
+  "https://www.hrw.org/news/2021/04/09/another-woman-killed-scourge-kyrgyzstan-bride-kidnappings#:~:text=People%20in%20Bishkek%20and,headquarters%20in%20each%20city": "matches",
+  "https://www.hrw.org/news/2021/04/09/another-woman-killed-scourge-kyrgyzstan-bride-kidnappings#:~:text=stop%20thinking%20how%20it,the%20street%20that%20morning": "matches",
+  "https://www.hrw.org/news/2024/09/16/kyrgyz-police-go-unpunished-failing-protect-women#:~:text=On%20September%2013%2C%20the,of%20negligence%20charges%20in": "matches",
+  "https://www.unwomen.org/en/news/stories/2017/10/in-the-words-of-ainuru-altybaeva#:~:text=Now%2C%20a%20witness%20or,victim%20could%20report%20it": "matches",
+  "https://www.unwomen.org/en/news/stories/2017/10/in-the-words-of-ainuru-altybaeva#:~:text=The%20law%20was%20adopted,reduced%20by%2010%20times": "matches",
+  "https://www.unwomen.org/en/news/stories/2017/10/in-the-words-of-ainuru-altybaeva#:~:text=The%20penalty%20for%20stealing,or%20just%20a%20fine": "matches",
+  "https://www.hrw.org/world-report/2025/country-chapters/tajikistan#:~:text=In%20June%2C%20Tajik%20president,and%20other%20religious%20attire": "matches",
+  "https://www.hrw.org/world-report/2025/country-chapters/tajikistan#:~:text=Despite%20widespread%20awareness%20of,is%20still%20not%20criminalized": "matches",
+  "https://www.hrw.org/world-report/2025/country-chapters/tajikistan#:~:text=In%20July%2C%20Tajik%20law,Tajik%20women%20and%20mothers": "matches",
+  "https://www.hrw.org/world-report/2025/country-chapters/tajikistan#:~:text=In%20a%20positive%20step,across%2022%20economic%20sectors": "matches",
+  "https://www.hrw.org/world-report/2025/country-chapters/tajikistan#:~:text=At%20time%20of%20writing,in%20the%20GBAO%20region": "matches",
+  "https://country-studies.com/tajikistan/gender-and-family-structure.html#:~:text=The%20core%20of%20the,their%20wives%20and%20children": "matches",
+  "https://country-studies.com/tajikistan/gender-and-family-structure.html#:~:text=Although%20Islam%20permits%20polygamy,traditionally%20required%20of%20suitors": "matches",
+  "https://country-studies.com/tajikistan/gender-and-family-structure.html#:~:text=For%20example%2C%20women%20who,was%20considered%20unchaste%20behavior": "matches",
+  "https://country-studies.com/tajikistan/gender-and-family-structure.html#:~:text=During%20the%201930s%2C%20the,provoked%20intense%20public%20opposition": "matches",
+  "https://country-studies.com/tajikistan/gender-and-family-structure.html#:~:text=In%20the%20early%201980s,percent%20of%20civil%20servants": "matches",
+  "https://country-studies.com/tajikistan/gender-and-family-structure.html#:~:text=Despite%20all%20this%2C%20women,some%20fruits%20and%20vegetables": "matches",
+  "https://country-studies.com/tajikistan/gender-and-family-structure.html#:~:text=By%20the%20end%20of,of%20the%20rural%20children": "matches",
+  "https://country-studies.com/tajikistan/gender-and-family-structure.html#:~:text=Women%20were%20underrepresented%20in,largely%20directed%20by%20men": "matches",
+  "https://country-studies.com/tajikistan/gender-and-family-structure.html#:~:text=In%20the%20late%20Soviet,a%20remnant%20of%20the": "matches",
+  "https://www.rferl.org/a/1104623.html#:~:text=Daria%20Fane%20is%20a,norm%20for%20women%20in": "matches",
+  "https://www.rferl.org/a/1104623.html#:~:text=The%20Soviets%20saw%20these,veils%2C%20followed%20by%20another": "matches",
+  "https://www.rferl.org/a/1104623.html#:~:text=But%20a%20backlash%20soon,between%201927%20and%201929": "matches",
+  "https://www.rferl.org/a/1104623.html#:~:text=At%20one%20point%2C%20up,continued%20into%20the%201950s": "matches",
+  "https://www.rferl.org/a/1104623.html#:~:text=The%20wearing%20of%20the,participation%20in%20public%20affairs": "matches",
+  "https://academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3#:~:text=In%20the%201920s%20Russian,poor%20health%20were%20everywhere": "matches",
+  "https://academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3#:~:text=In%20the%20spring%20of,the%20paranji%2C%20appropriately%20called": "matches",
+  "https://academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3#:~:text=The%20unveiling%20campaign%20was,public%20life%2C%20and%20polygyny": "matches",
+  "https://academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3#:~:text=In%20Tajikistan%20women%20protested,was%20indeed%20the%20point": "matches",
+  "https://academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3#:~:text=were%20completely%20hidden%20by,poor%20health%20were%20everywhere": "matches",
+  "https://academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3#:~:text=If%20one%20family%20fell,brideprice%20might%20ease%20the": "matches",
+  "https://academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3#:~:text=The%20state%20printed%20large,woman%20from%20attending%20school": "matches",
+  "https://academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3#:~:text=The%20campaigns%20led%20to,divorce%20or%20unveiled%20themselves": "matches",
+  "https://academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3#:~:text=Of%20the%20roughly%202000,enrolled%20students%20in%201926": "matches",
+  "https://academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3#:~:text=Urban%20women%20by%20the,on%20the%20collective%20farms": "matches",
+  "https://academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3#:~:text=Marriage%20was%20a%20crucial,nomadic%20and%20settled%20groups": "matches",
+  "https://www.iranicaonline.org/articles/jadidism/#:~:text=a%20movement%20of%20reform,century%20to%20the%201920s": "matches",
+  "https://www.iranicaonline.org/articles/jadidism/#:~:text=The%20Jadids%20regarded%20women,particular%3A%20education%20and%20marriage": "matches",
+  "https://www.iranicaonline.org/articles/jadidism/#:~:text=In%201912%2C%20after%20a,agent%2C%20to%20publish%20a": "matches",
+  "https://www.iranicaonline.org/articles/jadidism/#:~:text=Yet%2C%20on%20the%20whole,a%20conservative%20approach%20to": "matches",
+  "https://cyberleninka.ru/article/n/family-and-marital-relations-in-the-post-soviet-tajikistan#:~:text=In%20the%20public%20health,of%20the%20working%20force": "matches",
+  "https://cyberleninka.ru/article/n/family-and-marital-relations-in-the-post-soviet-tajikistan#:~:text=During%20the%20soviet%20period,was%20prohibited%20to%20officiate": "matches",
+  "https://cyberleninka.ru/article/n/family-and-marital-relations-in-the-post-soviet-tajikistan#:~:text=During%20this%20period%20the,save%20the%20family%20honor": "matches",
+  "https://cyberleninka.ru/article/n/family-and-marital-relations-in-the-post-soviet-tajikistan#:~:text=Plural%20marriage%20distribution%20in,thousands%20women%20became%20widows": "matches",
+  "https://cyberleninka.ru/article/n/family-and-marital-relations-in-the-post-soviet-tajikistan#:~:text=According%20to%20experts%20the,and%20emancipation%20of%20women": "matches",
+  "https://www.hrw.org/report/2019/09/19/violence-every-step/weak-state-response-domestic-violence-tajikistan#:~:text=Male%20labor%20migration%20and,males%20in%20the%20country": "matches",
+  "https://www.hrw.org/report/2019/09/19/violence-every-step/weak-state-response-domestic-violence-tajikistan#:~:text=Constitution%2C%20adopted%20in%20November,the%20case%20of%20divorce": "matches",
+  "https://www.hrw.org/report/2019/09/19/violence-every-step/weak-state-response-domestic-violence-tajikistan#:~:text=In%202003%2C%20activists%20formed,resistance%20from%20government%20officials": "matches",
+  "https://www.hrw.org/report/2019/09/19/violence-every-step/weak-state-response-domestic-violence-tajikistan#:~:text=Activists%20won%20a%20major,the%20Family%20Violence%20Law": "matches",
+  "https://www.hrw.org/report/2019/09/19/violence-every-step/weak-state-response-domestic-violence-tajikistan#:~:text=As%20is%20clear%20from,not%20criminalize%20domestic%20violence": "matches",
+  "https://www.hrw.org/report/2019/09/19/violence-every-step/weak-state-response-domestic-violence-tajikistan#:~:text=The%20law%20provides%20that,than%20protection%20for%20victims": "matches",
+  "https://www.hrw.org/report/2019/09/19/violence-every-step/weak-state-response-domestic-violence-tajikistan#:~:text=complaints%20of%20domestic%20abuse,of%20the%20Criminal%20Code": "matches",
+  "https://www.hrw.org/report/2019/09/19/violence-every-step/weak-state-response-domestic-violence-tajikistan#:~:text=found%20a%20shelter%20for,nearly%20nine%20million%20people": "matches",
+  "https://www.hrw.org/report/2019/09/19/violence-every-step/weak-state-response-domestic-violence-tajikistan#:~:text=One%20case%20reported%20in,days%20after%20her%20wedding": "matches",
+  "https://www.hrw.org/report/2019/09/19/violence-every-step/weak-state-response-domestic-violence-tajikistan#:~:text=UN%20Women%2C%20the%20UN,victims%20files%20a%20report": "matches",
+  "https://www.hrw.org/report/2019/09/19/violence-every-step/weak-state-response-domestic-violence-tajikistan#:~:text=In%202005%2C%20Tajikistan%20passed,Exercise%20of%20Such%20Rights": "matches",
+  "https://www.hrw.org/report/2019/09/19/violence-every-step/weak-state-response-domestic-violence-tajikistan#:~:text=The%20past%20quarter%20century,from%20seventeen%20to%20eighteen": "matches",
+  "https://www.hrw.org/report/2019/09/19/violence-every-step/weak-state-response-domestic-violence-tajikistan#:~:text=Women%20made%20up%20fully,lower%20than%2037%20percent": "matches",
+  "https://www.hrw.org/report/2019/09/19/violence-every-step/weak-state-response-domestic-violence-tajikistan#:~:text=In%20Tajikistan%2C%20you%20find,in%20nearly%20every%20family": "matches",
+  "https://www.hrw.org/report/2019/09/19/violence-every-step/weak-state-response-domestic-violence-tajikistan#:~:text=After%20he%20beat%20me,office%20covered%20in%20blood": "matches",
+  "https://www.unwomen.org/en/news/stories/2016/9/feature-story-abandoned-wives-of-tajik-migrants-overcome-hurdles#:~:text=A%202009%20study%20by,below%20the%20poverty%20level": "matches",
+  "https://www.unwomen.org/en/news/stories/2016/9/feature-story-abandoned-wives-of-tajik-migrants-overcome-hurdles#:~:text=The%20project%20contributed%20towards,free%20legal%2C%20economic%20and": "matches",
+  "https://www.unwomen.org/en/news/stories/2016/9/feature-story-abandoned-wives-of-tajik-migrants-overcome-hurdles#:~:text=After%20being%20abandoned%20by,job%20and%20no%20support": "matches",
+  "https://www.unwomen.org/en/news/stories/2016/9/feature-story-abandoned-wives-of-tajik-migrants-overcome-hurdles#:~:text=In%202014%2C%20when%20UN,the%20opportunities%20it%20presented": "matches",
+  "https://www.unwomen.org/en/news/stories/2016/9/feature-story-abandoned-wives-of-tajik-migrants-overcome-hurdles#:~:text=Other%20women%20found%20her,that%20they%20could%20sell": "matches",
+  "https://www.unwomen.org/en/news/stories/2016/9/feature-story-abandoned-wives-of-tajik-migrants-overcome-hurdles#:~:text=Tashbekova%20now%20works%20as,sewing%2C%20patchwork%20and%20knitting": "matches",
+  "https://www.rferl.org/a/tajikistan-islamic-hijab-ban-head-scarf/32979116.html#:~:text=On%20September%206%2C%202017,wear%20Tajik%20national%20clothes": "matches",
+  "https://www.rferl.org/a/tajikistan-islamic-hijab-ban-head-scarf/32979116.html#:~:text=The%20penalties%20for%20offenders,respectively%2C%20if%20found%20guilty": "matches",
+  "https://www.rferl.org/a/tajikistan-islamic-hijab-ban-head-scarf/32979116.html#:~:text=important%20to%20have%20the,us%20what%20to%20wear": "matches",
+  "https://www.rferl.org/a/tajikistan-islamic-hijab-ban-head-scarf/32979116.html#:~:text=I%20had%20to%20choose,I%20chose%20the%20latter": "matches",
+  "https://asiaplus.news/en/2020/08/21/small-scale-entrepreneurship-is-a-lifeline-for-tajik-women-abandoned-by-their-migrant-husbands/#:~:text=Tajik%20nationals%20that%20the,work%20in%202019%2C%20around": "matches",
+  "https://asiaplus.news/en/2020/08/21/small-scale-entrepreneurship-is-a-lifeline-for-tajik-women-abandoned-by-their-migrant-husbands/#:~:text=All%20the%20men%20in,nothing%20strange%20in%20that": "matches",
+  "https://www.hrw.org/world-report/2026/country-chapters/turkmenistan#:~:text=Turkmenistan%20has%20no%20law,adequate%20protections%20for%20survivors": "matches",
+  "https://www.rferl.org/a/turkmenistan-restrictions-women-appearance-travel/31834476.html#:~:text=are%20largely%20prohibited%20from,being%20behind%20the%20wheel": "matches",
+  "https://www.rferl.org/a/turkmenistan-restrictions-women-appearance-travel/31834476.html#:~:text=The%20women%20were%20told,among%20other%20numerous%20restrictions": "matches",
+  "https://www.rferl.org/a/turkmenistan-restrictions-women-appearance-travel/31834476.html#:~:text=ban%2C%20traffic%20police%20in,next%20to%20the%20driver": "matches",
+  "https://www.rferl.org/a/turkmenistan-restrictions-women-appearance-travel/31834476.html#:~:text=According%20to%20several%20sources,Botox%20and%20lip%20enhancement": "matches",
+  "https://www.rferl.org/a/turkmenistan-restrictions-women-appearance-travel/31834476.html#:~:text=women%20are%20extremely%20unhappy,activist%20who%20lives%20in": "matches",
+  "https://www.rferl.org/a/turkmenistan-restrictions-women-appearance-travel/31834476.html#:~:text=In%20Turkmenistan%2C%20women%20are,false%20nails%20or%20eyelashes": "matches",
+  "https://www.rferl.org/a/turkmenistan-restrictions-women-appearance-travel/31834476.html#:~:text=Every%20morning%2C%20officials%20in,to%20correct%20the%20wrongdoing": "matches",
+  "http://web.archive.org/web/20250227171831id_/https://countrystudies.us/turkmenistan/16.htm#:~:text=According%20to%20Soviet%20government,for%20the%20Soviet%20republics": "NO MATCH on live page",
+  "http://web.archive.org/web/20250227171831id_/https://countrystudies.us/turkmenistan/16.htm#:~:text=According%20to%20the%201989,45.6%20percent%20in%201979": "NO MATCH on live page",
+  "http://web.archive.org/web/20241105151645id_/https://countrystudies.us/turkmenistan/23.htm#:~:text=The%20percentage%20of%20women,near%20constant%20since%201970": "NO MATCH on live page",
+  "http://web.archive.org/web/20241105151645id_/https://countrystudies.us/turkmenistan/23.htm#:~:text=The%20percentage%20of%20women,to%2049.4%20in%201989": "NO MATCH on live page",
+  "https://hrlibrary.umn.edu/iwraw/publications/countries/turkmenistan.htm#:~:text=Like%20many%20former%20Soviet,gaining%20independence%20in%201991": "matches",
+  "https://hrlibrary.umn.edu/iwraw/publications/countries/turkmenistan.htm#:~:text=For%20example%2C%20whereas%20many,for%20admission%20to%20universities": "matches",
+  "https://hrlibrary.umn.edu/iwraw/publications/countries/turkmenistan.htm#:~:text=Since%20the%20government%20reduced,opportunity%20for%20personal%20advancement": "matches",
+  "https://hrlibrary.umn.edu/iwraw/publications/countries/turkmenistan.htm#:~:text=Massive%20government%20cuts%20in,thousands%20of%20women%20jobless": "matches",
+  "https://hrlibrary.umn.edu/iwraw/publications/countries/turkmenistan.htm#:~:text=highlighted%20in%20the%20government,ties%20to%20the%20government": "matches",
+  "https://hrlibrary.umn.edu/iwraw/publications/countries/turkmenistan.htm#:~:text=In%20October%202003%2C%20a,activities%20in%20the%20country": "matches",
+  "https://www.arabnews.com/world/driving-ban-puts-brakes-on-young-women-in-turkmenistan-2593568#:~:text=There%20is%20no%20legislation,indeed%20against%20the%20law": "matches",
+  "https://www.arabnews.com/world/driving-ban-puts-brakes-on-young-women-in-turkmenistan-2593568#:~:text=just%20turned%2019%20and,boys%20can%20and%20I": "matches",
+  "https://thediplomat.com/2022/05/turkmenistan-takes-policing-womens-bodies-to-the-next-level/#:~:text=Later%20in%201997%2C%20Turkmenistan,Optional%20Protocol%20in%202009": "page returned little text (likely a bot check)",
+  "https://thediplomat.com/2022/05/turkmenistan-takes-policing-womens-bodies-to-the-next-level/#:~:text=of%20August%2018%2C%202015,for%20men%20and%20women": "page returned little text (likely a bot check)",
+  "https://thediplomat.com/2022/05/turkmenistan-takes-policing-womens-bodies-to-the-next-level/#:~:text=On%20April%2012%2C%202022,crack%20down%20on%20salons": "page returned little text (likely a bot check)",
+  "https://www.rferl.org/a/turkmenistan-women-no-celebration/32307424.html#:~:text=Yet%20Aynabat%20Yaylymova%2C%20the,covered%20by%20the%20survey": "matches",
+  "https://www.rferl.org/a/turkmenistan-women-no-celebration/32307424.html#:~:text=Some%20of%20these%20policies,women%20themselves%2C%20according%20to": "matches",
+  "https://www.rferl.org/a/turkmenistan-women-no-celebration/32307424.html#:~:text=We%20have%20a%20new,narrative%20about%20women%20and": "matches",
+  "https://eurasianet.org/turkmenistan-stand-by-your-man#:~:text=survey%20from%202019%20found,without%20telling%20their%20husband": "matches",
+  "https://eurasianet.org/turkmenistan-stand-by-your-man#:~:text=As%20Open%20Democracy%20reported,public%20only%20in%20April": "matches",
+  "https://en.turkmen.news/2020/09/21/human-rights/ashgabat-women-exasperated-at-tacit-ban-on-driving/#:~:text=It%20emerged%20at%20the,women%20in%20large%20numbers": "matches",
+  "https://en.turkmen.news/2020/09/21/human-rights/ashgabat-women-exasperated-at-tacit-ban-on-driving/#:~:text=According%20to%20turkmen.news%20information,of%20the%20traffic%20police": "matches",
+  "https://www.rferl.org/a/turkmenistan-quietly-removes-curbs-women-driver-s-licenses/30983967.html#:~:text=Women%20in%20Turkmenistan%20have,began%20in%20early%202019": "matches",
+  "https://www.rferl.org/a/turkmenistan-quietly-removes-curbs-women-driver-s-licenses/30983967.html#:~:text=In%20October%2C%20around%20100,Lebap%2C%20demanding%20that%20their": "matches",
+  "https://www.rferl.org/a/turkmenistan-quietly-removes-curbs-women-driver-s-licenses/30983967.html#:~:text=correspondents%20reported%20from%20the,started%20with%20arbitrary%20stops": "matches",
+  "https://www.hrw.org/world-report/2025/country-chapters/turkmenistan#:~:text=This%20includes%20arbitrary%20requirements,girls%20to%20verify%20their": "matches",
+  "https://www.rferl.org/a/turkmenistan-color-clothing-women-rules-repression/33349460.html#:~:text=The%20directive%20for%20young,they%20can%20be%20fired": "matches",
+  "https://data.ipu.org/parliament/TM/TM-LC01/#:~:text=Date%20of%20birth%3A%2014,dictionary%2006%20Apr%202023": "NO MATCH on live page",
+  "https://data.ipu.org/parliament/TM/TM-LC01/#:~:text=Women%20The%20number%20of,the%20data%20dictionary%2025.4%25": "NO MATCH on live page",
+  "https://data.ipu.org/parliament/TM/TM-LC01/#:~:text=Electoral%20quota%20for%20women,the%20data%20dictionary%20No": "NO MATCH on live page",
+  "https://www.rferl.org/a/uzbekistan-forced-sterilization-widespread/25200182.html#:~:text=program%20has%20affected%20tens,of%20women%2C%20Antelava%20added": "matches",
+  "https://www.rferl.org/a/uzbekistan-forced-sterilization-widespread/25200182.html#:~:text=She%20said%20that%20women,likely%20to%20be%20sterilized": "matches",
+  "https://www.rferl.org/a/uzbekistan-forced-sterilization-widespread/25200182.html#:~:text=The%20typical%20story%20is,she%20has%20been%20sterilized": "matches",
+  "https://www.hrw.org/report/2017/06/27/we-cant-refuse-pick-cotton/forced-and-child-labor-linked-world-bank-group#:~:text=For%20several%20weeks%20in,autonomous%20Republic%20of%20Karakalpakstan": "matches",
+  "https://www.hrw.org/report/2017/06/27/we-cant-refuse-pick-cotton/forced-and-child-labor-linked-world-bank-group#:~:text=Several%20people%20emphasized%20that,exempted%20from%20cotton%20picking": "matches",
+  "https://www.hrw.org/report/2017/06/27/we-cant-refuse-pick-cotton/forced-and-child-labor-linked-world-bank-group#:~:text=In%202016%20only%20one,police%20again%20detained%20Urlaeva": "matches",
+  "https://www.hrw.org/report/2017/06/27/we-cant-refuse-pick-cotton/forced-and-child-labor-linked-world-bank-group#:~:text=Whoever%20is%20sent%20for,peeling%20off%20the%20walls": "matches",
+  "https://lex.uz/en/docs/5147718#:~:text=The%20purpose%20of%20this,of%20harassment%20and%20abuse": "matches",
+  "https://lex.uz/en/docs/5147718#:~:text=A%20protection%20order%20shall,moment%20of%20its%20issuance": "matches",
+  "https://www.hrw.org/news/2026/12/02/uzbekistan-is-not-enforcing-domestic-violence-laws#:~:text=According%20to%20a%20March,were%20dismissed%20following%20reconciliation": "matches",
+  "https://www.hrw.org/news/2026/12/02/uzbekistan-is-not-enforcing-domestic-violence-laws#:~:text=In%20its%20letter%2C%20the,cases%20of%20family%20violence": "matches",
+  "https://www.hrw.org/news/2026/12/02/uzbekistan-is-not-enforcing-domestic-violence-laws#:~:text=data%2C%20Uzbekistan%20has%2014,and%20208%20Inson%20Centers": "matches",
+  "https://www.hrw.org/news/2026/12/02/uzbekistan-is-not-enforcing-domestic-violence-laws#:~:text=Live%20with%20this%20marriage,kids%20will%20become%20orphans": "matches",
+  "https://www.hrw.org/news/2026/12/02/uzbekistan-is-not-enforcing-domestic-violence-laws#:~:text=While%20Uzbekistan%20has%20taken,trapped%20in%20violent%20households": "matches",
+  "https://thediplomat.com/2024/07/brides-too-soon-the-rising-trend-of-early-marriages-in-uzbekistan/#:~:text=Liliya%20Achilova%20and%20Khurshida,increase%20compared%20to%202020": "page returned little text (likely a bot check)",
+  "https://thediplomat.com/2024/07/brides-too-soon-the-rising-trend-of-early-marriages-in-uzbekistan/#:~:text=A%202021%20study%20by,quarter%20married%20for%20love": "page returned little text (likely a bot check)",
+  "https://thediplomat.com/2024/07/brides-too-soon-the-rising-trend-of-early-marriages-in-uzbekistan/#:~:text=I%20very%20much%20regret,in%20her%20eyes%20anymore": "page returned little text (likely a bot check)"
+ },
+ "pdf_links": [
+  "https://bulletin-history.kaznu.kz/index.php/1-history/en/article/download/1655/944/4005#page=1",
+  "https://bulletin-history.kaznu.kz/index.php/1-history/en/article/download/1655/944/4005#page=2",
+  "https://bulletin-history.kaznu.kz/index.php/1-history/en/article/download/1655/944/4005#page=5",
+  "https://bulletin-history.kaznu.kz/index.php/1-history/en/article/download/1655/944/4005#page=7",
+  "https://bulletin-history.kaznu.kz/index.php/1-history/en/article/download/1655/944/4005#page=8",
+  "https://cdn.osce.org/sites/default/files/f/documents/c/2/586212.pdf#page=8",
+  "https://cdn.osce.org/sites/default/files/f/documents/c/2/586212.pdf#page=9",
+  "https://dergipark.org.tr/en/download/article-file/4396321#page=12",
+  "https://dergipark.org.tr/en/download/article-file/4396321#page=13",
+  "https://dergipark.org.tr/en/download/article-file/4396321#page=14",
+  "https://dergipark.org.tr/en/download/article-file/4396321#page=15",
+  "https://dergipark.org.tr/en/download/article-file/4396321#page=3",
+  "https://dergipark.org.tr/en/download/article-file/4396321#page=5",
+  "https://dergipark.org.tr/en/download/article-file/4396321#page=6",
+  "https://dergipark.org.tr/en/download/article-file/4396321#page=7",
+  "https://dergipark.org.tr/en/download/article-file/4396321#page=8",
+  "https://dialnet.unirioja.es/descarga/articulo/7361118.pdf#page=12",
+  "https://dialnet.unirioja.es/descarga/articulo/7361118.pdf#page=2",
+  "https://dialnet.unirioja.es/descarga/articulo/7361118.pdf#page=3",
+  "https://dialnet.unirioja.es/descarga/articulo/7361118.pdf#page=5",
+  "https://dialnet.unirioja.es/descarga/articulo/7361118.pdf#page=6",
+  "https://documents.un.org/doc/undoc/gen/g12/474/36/pdf/g1247436.pdf#page=5",
+  "https://documents.un.org/doc/undoc/gen/g12/474/36/pdf/g1247436.pdf#page=7",
+  "https://documents.un.org/doc/undoc/gen/g12/474/36/pdf/g1247436.pdf#page=9",
+  "https://documents.un.org/doc/undoc/gen/n00/686/09/pdf/n0068609.pdf#page=19",
+  "https://documents.un.org/doc/undoc/gen/n00/686/09/pdf/n0068609.pdf#page=41",
+  "https://documents.un.org/doc/undoc/gen/n00/686/09/pdf/n0068609.pdf#page=69",
+  "https://documents.un.org/doc/undoc/gen/n15/387/76/pdf/n1538776.pdf#page=8",
+  "https://documents.un.org/doc/undoc/gen/n18/237/94/pdf/n1823794.pdf#page=5",
+  "https://documents.un.org/doc/undoc/gen/n18/237/94/pdf/n1823794.pdf#page=6",
+  "https://documents.un.org/doc/undoc/gen/n18/294/30/pdf/n1829430.pdf#page=10",
+  "https://documents.un.org/doc/undoc/gen/n18/294/30/pdf/n1829430.pdf#page=14",
+  "https://documents.un.org/doc/undoc/gen/n18/294/30/pdf/n1829430.pdf#page=3",
+  "https://documents.un.org/doc/undoc/gen/n18/294/30/pdf/n1829430.pdf#page=4",
+  "https://documents.un.org/doc/undoc/gen/n18/294/30/pdf/n1829430.pdf#page=7",
+  "https://documents.un.org/doc/undoc/gen/n18/378/38/pdf/n1837838.pdf#page=10",
+  "https://documents.un.org/doc/undoc/gen/n18/378/38/pdf/n1837838.pdf#page=7",
+  "https://documents.un.org/doc/undoc/gen/n19/363/18/pdf/n1936318.pdf#page=7",
+  "https://documents.un.org/doc/undoc/gen/n21/351/71/pdf/n2135171.pdf#page=10",
+  "https://documents.un.org/doc/undoc/gen/n21/351/71/pdf/n2135171.pdf#page=16",
+  "https://documents.un.org/doc/undoc/gen/n21/351/71/pdf/n2135171.pdf#page=5",
+  "https://documents.un.org/doc/undoc/gen/n21/351/71/pdf/n2135171.pdf#page=8",
+  "https://documents.un.org/doc/undoc/gen/n22/274/25/pdf/n2227425.pdf#page=15",
+  "https://documents.un.org/doc/undoc/gen/n22/274/25/pdf/n2227425.pdf#page=2",
+  "https://documents.un.org/doc/undoc/gen/n22/274/25/pdf/n2227425.pdf#page=6",
+  "https://documents.un.org/doc/undoc/gen/n22/274/25/pdf/n2227425.pdf#page=8",
+  "https://documents.un.org/doc/undoc/gen/n24/045/46/pdf/n2404546.pdf#page=14",
+  "https://documents.un.org/doc/undoc/gen/n24/045/46/pdf/n2404546.pdf#page=4",
+  "https://documents.un.org/doc/undoc/gen/n24/045/46/pdf/n2404546.pdf#page=6",
+  "https://documents.un.org/doc/undoc/gen/n24/045/46/pdf/n2404546.pdf#page=7",
+  "https://documents.un.org/doc/undoc/gen/n24/045/46/pdf/n2404546.pdf#page=9",
+  "https://documents.un.org/doc/undoc/gen/n24/045/64/pdf/n2404564.pdf#page=11",
+  "https://documents.un.org/doc/undoc/gen/n24/045/64/pdf/n2404564.pdf#page=17",
+  "https://documents.un.org/doc/undoc/gen/n24/045/64/pdf/n2404564.pdf#page=5",
+  "https://documents.un.org/doc/undoc/gen/n24/045/64/pdf/n2404564.pdf#page=8",
+  "https://documents.un.org/doc/undoc/gen/n24/045/64/pdf/n2404564.pdf#page=9",
+  "https://documents.un.org/doc/undoc/gen/n26/290/16/pdf/n2629016.pdf#page=6",
+  "https://documents.un.org/doc/undoc/gen/n26/290/16/pdf/n2629016.pdf#page=7",
+  "https://documents.un.org/doc/undoc/gen/n26/290/16/pdf/n2629016.pdf#page=9",
+  "https://e-history.kz/storage/upload/library_en_files/iblock/c44/c449bb3e422c799d3e2e724125e1c7eb.pdf#page=2",
+  "https://e-history.kz/storage/upload/library_en_files/iblock/c44/c449bb3e422c799d3e2e724125e1c7eb.pdf#page=3",
+  "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf#page=10",
+  "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf#page=11",
+  "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf#page=12",
+  "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf#page=13",
+  "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf#page=14",
+  "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf#page=15",
+  "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf#page=16",
+  "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf#page=17",
+  "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf#page=18",
+  "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf#page=3",
+  "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf#page=5",
+  "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf#page=6",
+  "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf#page=7",
+  "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf#page=8",
+  "https://islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf#page=9",
+  "https://kyrgyzstan.un.org/sites/default/files/2021-08/UN%20Brief_Special%20Measures%20to%20Ensure%20Gender%20Quotas%20Bring%20More%20Women%20into%20Local%20Politics.pdf#page=3",
+  "https://kyrgyzstan.un.org/sites/default/files/2021-08/UN%20Brief_Special%20Measures%20to%20Ensure%20Gender%20Quotas%20Bring%20More%20Women%20into%20Local%20Politics.pdf#page=4",
+  "https://turkmenistan.unfpa.org/sites/default/files/pub-pdf/snapshot_eng_22.08.2022_0.pdf#page=1",
+  "https://www.amnesty.org/en/wp-content/uploads/2021/06/eur600012009en.pdf#page=10",
+  "https://www.amnesty.org/en/wp-content/uploads/2021/06/eur600012009en.pdf#page=11",
+  "https://www.amnesty.org/en/wp-content/uploads/2021/06/eur600012009en.pdf#page=18",
+  "https://www.amnesty.org/en/wp-content/uploads/2021/06/eur600012009en.pdf#page=19",
+  "https://www.amnesty.org/en/wp-content/uploads/2021/06/eur600012009en.pdf#page=20",
+  "https://www.amnesty.org/fr/wp-content/uploads/2021/05/EUR6184742018ENGLISH.pdf#page=1",
+  "https://www.amnesty.org/fr/wp-content/uploads/2021/05/EUR6184742018ENGLISH.pdf#page=2",
+  "https://www.amnesty.org/fr/wp-content/uploads/2021/05/EUR6184742018ENGLISH.pdf#page=3",
+  "https://www.hrw.org/reports/2001/uzbekistan/uzbek0701.pdf#page=10",
+  "https://www.hrw.org/reports/2001/uzbekistan/uzbek0701.pdf#page=14",
+  "https://www.hrw.org/reports/2001/uzbekistan/uzbek0701.pdf#page=3",
+  "https://www.hrw.org/reports/2001/uzbekistan/uzbek0701.pdf#page=41",
+  "https://www.hrw.org/reports/2001/uzbekistan/uzbek0701.pdf#page=6",
+  "https://www.hrw.org/reports/2001/uzbekistan/uzbek0701.pdf#page=7",
+  "https://www.hrw.org/reports/2001/uzbekistan/uzbek0701.pdf#page=8",
+  "https://www.hrw.org/reports/2001/uzbekistan/uzbek0701.pdf#page=9",
+  "https://www.hrw.org/reports/2006/kyrgyzstan0906/kyrgyzstan0906web.pdf#page=11",
+  "https://www.hrw.org/reports/2006/kyrgyzstan0906/kyrgyzstan0906web.pdf#page=119",
+  "https://www.hrw.org/reports/2006/kyrgyzstan0906/kyrgyzstan0906web.pdf#page=123",
+  "https://www.hrw.org/reports/2006/kyrgyzstan0906/kyrgyzstan0906web.pdf#page=124",
+  "https://www.hrw.org/reports/2006/kyrgyzstan0906/kyrgyzstan0906web.pdf#page=14",
+  "https://www.hrw.org/reports/2006/kyrgyzstan0906/kyrgyzstan0906web.pdf#page=15",
+  "https://www.hrw.org/reports/2006/kyrgyzstan0906/kyrgyzstan0906web.pdf#page=40",
+  "https://www.hrw.org/reports/2006/kyrgyzstan0906/kyrgyzstan0906web.pdf#page=8",
+  "https://www.hrw.org/reports/2006/kyrgyzstan0906/kyrgyzstan0906web.pdf#page=91",
+  "https://www.hrw.org/reports/2006/kyrgyzstan0906/kyrgyzstan0906web.pdf#page=93",
+  "https://www.hrw.org/reports/2006/kyrgyzstan0906/kyrgyzstan0906web.pdf#page=94",
+  "https://www.jica.go.jp/english/activities/issues/gender/background/n_files/e05uzb.pdf#page=32",
+  "https://www.jica.go.jp/english/activities/issues/gender/background/n_files/e05uzb.pdf#page=38",
+  "https://www.jica.go.jp/english/activities/issues/gender/background/n_files/e05uzb.pdf#page=4",
+  "https://www.jica.go.jp/english/activities/issues/gender/background/n_files/e08taj.pdf#page=13",
+  "https://www.jica.go.jp/english/activities/issues/gender/background/n_files/e08taj.pdf#page=14",
+  "https://www.un.org/womenwatch/daw/cedaw/cedaw35/pdf/TKM0634525E.pdf#page=17",
+  "https://www.un.org/womenwatch/daw/cedaw/cedaw35/pdf/TKM0634525E.pdf#page=2"
+ ]
+}

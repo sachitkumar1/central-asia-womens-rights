@@ -8,7 +8,6 @@
       "id": "hero",
       "kind": "hero",
       "title": "Kyrgyzstan",
-      "content_note": "This chapter describes bride kidnapping, rape and the killing of women.",
       "blocks": [
         {
           "type": "lede",
@@ -266,7 +265,6 @@
       "era": "today",
       "dateline": "2000-now",
       "title": "Strong laws, weak enforcement",
-      "content_note": "This section describes the killing of two young women after they were abducted.",
       "blocks": [
         {
           "type": "p",
