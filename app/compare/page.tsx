@@ -20,7 +20,6 @@ export default function ComparePage() {
     <article className="compare">
       <header className="compare__head night" data-theme="night">
         <div className="wrap">
-          <p className="dateline">Side by side</p>
           <h1 className="h1">Compare the five</h1>
           <p className="lede compare__lede">Choose an issue to see where each country stands, and what the sources say.</p>
         </div>

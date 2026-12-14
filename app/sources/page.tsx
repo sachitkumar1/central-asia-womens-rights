@@ -24,7 +24,6 @@ export default function SourcesPage() {
     <article className="srcpage">
       <header className="night srcpage__head" data-theme="night">
         <div className="wrap">
-          <p className="dateline">Works Cited</p>
           <h1 className="h1">Sources</h1>
         </div>
       </header>

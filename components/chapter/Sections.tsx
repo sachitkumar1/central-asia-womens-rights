@@ -29,7 +29,6 @@ export function ChapterHero({ country, dek, contentNote, sections }: { country: 
         {meta.native}
       </p>
       <div className="wrap ch-hero__inner">
-        <p className="dateline">A chapter in five eras</p>
         <ViewTransition name={`country-${country}`} share="country-title">
           <h1 className="display ch-hero__title">{meta.name}</h1>
         </ViewTransition>
@@ -146,7 +145,6 @@ export function TimelineSection({ s, country }: { s: Section; country: CountryCo
   return (
     <section id={s.id} className="tl night" data-theme="night" data-fx="pin-x" aria-labelledby={`${s.id}-h`}>
       <div className="wrap tl__head">
-        <p className="dateline">{s.dateline ?? "Key moments"}</p>
         <h2 className="h2" id={`${s.id}-h`}>
           {s.title}
         </h2>
@@ -182,7 +180,6 @@ export function ThenNowSection({ s }: { s: Section }) {
   return (
     <section id={s.id} className="tn felt felt-grain" data-theme="felt" aria-labelledby={`${s.id}-h`}>
       <div className="wrap">
-        <p className="dateline">{s.dateline ?? "Then and now"}</p>
         <h2 className="h2 tn__title" id={`${s.id}-h`}>
           {s.title}
         </h2>
@@ -215,7 +212,6 @@ export function ProfilesSection({ s, country }: { s: Section; country: CountryCo
   return (
     <section id={s.id} className="people felt-2 felt-grain" data-theme="felt" aria-labelledby={`${s.id}-h`}>
       <div className="wrap">
-        <p className="dateline">{s.dateline ?? "People"}</p>
         <h2 className="h2" id={`${s.id}-h`}>
           {s.title}
         </h2>
@@ -244,7 +240,6 @@ export function DataSection({ s, country }: { s: Section; country: CountryCode }
     <section id={s.id} className="data felt felt-grain" data-theme="felt" aria-labelledby={`${s.id}-h`}>
       <div className="wrap data__grid">
         <div className="data__head">
-          <p className="dateline">{s.dateline ?? "In numbers"}</p>
           <h2 className="h2" id={`${s.id}-h`}>
             {s.title}
           </h2>
