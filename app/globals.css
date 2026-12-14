@@ -232,7 +232,7 @@ h1, h2, h3 { text-wrap: balance; }
 .cite-card .cc-mla { font-family: var(--font-serif); font-size: 17px; line-height: 1.45; padding-left: 1.4em; text-indent: -1.4em; overflow-wrap: anywhere; }
 .cite-card .cc-mla { text-wrap: pretty; }
 .cite-card .cc-loc { margin-top: 10px; font-size: 14.5px; color: var(--ink-soft); }
-.cite-card .cc-quote { margin: 12px 0 0; padding: 10px 14px; border-left: 3px solid var(--accent); background: var(--felt-2); font-size: 15px; line-height: 1.5; }
+.cite-card .cc-quote { margin: 12px 0 0; padding: 10px 0 0; border-top: 1px solid var(--rule); font-family: var(--font-serif); font-style: italic; font-size: 15.5px; line-height: 1.55; color: var(--ink); }
 .cite-card .cc-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 12px; font-size: 15px; }
 .cite-card .cc-links a { color: var(--accent-ink); }
 
