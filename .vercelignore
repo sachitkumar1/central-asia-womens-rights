@@ -1,0 +1,8 @@
+.venv
+.tmp
+research/sources
+research/raw
+research/shots
+.impeccable
+node_modules
+.next
