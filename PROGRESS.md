@@ -84,3 +84,4 @@ as the persistent "scene"; real archival photographs instead of 3D renders.
 - Link check final (research/link-report.json): 114 ok; 7 block bots (World Bank data pages, CyberLeninka); 8 sites down at check time (countrystudies.us x5, adilet.zan.kz x2, dialnet); 31 Wayback links not retestable (archive.org refused our checker after many requests). Fragments: 188 confirmed; rest blocked/timed out.
 - Guide regenerated (90 sources, 288 paragraphs, 51 quotes, 12 images); validates; no dashes.
 - DONE except final report.
+- Visuals: country silhouettes (components/CountryShape.tsx, lattice + suzani rosette fill) beside each chapter title and as chapter links on the home title. Intro uses a server-rendered pin spacer (stable LCP). Live home Lighthouse 100/100/100/100.
