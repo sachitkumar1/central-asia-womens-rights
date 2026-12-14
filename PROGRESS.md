@@ -65,3 +65,11 @@ as the persistent "scene"; real archival photographs instead of 3D renders.
 - Kyrgyzstan research done (14 sources, 18 quotes, 72 facts). Others running.
 - Built: tokens/CSS, layout+fonts (Spectral + Ysabeau Office), header/footer, Lenis, map (server SVG), ikat/suzani generators, landing intro (pinned GSAP timeline). Intro screenshot-checked.
 - Next: chapter components, citations popover, charts (load dataviz skill), compare/sources/about, then author prose.
+
+## Status (2026-12-13, evening)
+- Research DONE: kz 23 src/19 q/78 f, kg 14/18/72, tj 16/26/84, tm 24/23/111, uz 14/20/66; images 18 (12 used; 6 unused moved to research/raw/unused-images: 2 Mazhilis photos with unconfirmable CC BY, Bukhara 1928 weak provenance, others unplaced).
+- Content DONE: content/authoring/{home,kz,kg,tj,tm,uz,compare,about}.json. Built: 288 claims, 51 quotes, 91 sources (90 URLs; 67 with Wayback snapshot), 12 images.
+- verify-quotes OK (51 quotes, 572 passages). check-writing: no dashes/banned words; FK grade overall 7.7 (pages 7.1-9.3). All 13 'unveil' uses are literal.
+- GitHub: https://github.com/sachitkumar1/central-asia-womens-rights (public). Vercel project central-asia-womens-rights (scope sachit-kumar-s-projects), git-connected; pushes to main auto-deploy.
+- LIVE: https://central-asia-womens-rights.vercel.app (all pages 200, public). Vercel build uses lock-file path of verify-quotes.
+- NEXT: QA screenshots 390/768/1440 + fixes; link checker incl. text fragments; Lighthouse; OG share image; source guide docx+md (scripts/build-guide.py) to ~/Downloads; README URL + repo website field; final report.
