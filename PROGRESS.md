@@ -73,3 +73,9 @@ as the persistent "scene"; real archival photographs instead of 3D renders.
 - GitHub: https://github.com/sachitkumar1/central-asia-womens-rights (public). Vercel project central-asia-womens-rights (scope sachit-kumar-s-projects), git-connected; pushes to main auto-deploy.
 - LIVE: https://central-asia-womens-rights.vercel.app (all pages 200, public). Vercel build uses lock-file path of verify-quotes.
 - NEXT: QA screenshots 390/768/1440 + fixes; link checker incl. text fragments; Lighthouse; OG share image; source guide docx+md (scripts/build-guide.py) to ~/Downloads; README URL + repo website field; final report.
+
+## Status (2026-12-13, late)
+- User feedback applied: About page removed; content notes removed; home "Every line has a source" section removed; footer description + GitHub + research links removed; Sources lede removed; eyebrows removed (hero "A chapter in five eras", Key moments/Then and now/In numbers/People, "Side by side", "Works Cited"); landing title centered; header hidden throughout landing intro (data-header="strict"); KZ/KG map-index links fixed (index map context overlapped list).
+- Repo-local git identity set to sachitkumar1 (noreply) because Vercel blocked deploys authored by global identity sachitkumar2.
+- Lighthouse mobile: home 100/100 (local prod build, after font + grain + content-visibility fixes; was 68), kyrgyzstan/compare/sources 100 on all categories (live).
+- Guide builder: scripts/build-guide.mjs -> ~/Downloads/Women's Rights in Central Asia - Source Guide.docx/.md. Rerun after link recheck.

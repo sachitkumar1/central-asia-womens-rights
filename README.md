@@ -3,7 +3,7 @@
 An interactive, fully sourced history of women's rights in Kazakhstan, Kyrgyzstan, Tajikistan,
 Turkmenistan and Uzbekistan, from customary law before 1917 to the laws of today.
 
-**Live site:** _added after the first deploy_
+**Live site:** https://central-asia-womens-rights.vercel.app
 
 Every factual paragraph on the site links to the source it rests on, in MLA style, down to the page,
 section and paragraph, with the supporting passage quoted word for word and a deep link to that spot.
