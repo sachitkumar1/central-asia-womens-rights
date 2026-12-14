@@ -66,3 +66,28 @@ export function getMap(): MapData {
   cached = { width: W, height: H, countries, context };
   return cached;
 }
+
+const shapeCache = new Map<string, string>();
+/** One country's outline, projected on its own and fitted to a w x h box (for silhouettes). */
+export function getCountryShape(code: CountryCode, w: number, h: number, pad = 6): string {
+  const key = `${code}-${w}-${h}-${pad}`;
+  const hit = shapeCache.get(key);
+  if (hit) return hit;
+  const topo = world as unknown as Topology<{ countries: GeometryCollection }>;
+  const fc = feature(topo, topo.objects.countries) as unknown as FeatureCollection<Geometry, { name: string }>;
+  const iso = COUNTRIES.find((c) => c.code === code)!.isoNum;
+  const f = fc.features.find((x) => String(x.id) === iso)!;
+  const projection = geoConicEqualArea()
+    .parallels([38, 50])
+    .rotate([-66, 0])
+    .fitExtent(
+      [
+        [pad, pad],
+        [w - pad, h - pad],
+      ],
+      f,
+    );
+  const d = geoPath(projection).digits(1)(f) ?? "";
+  shapeCache.set(key, d);
+  return d;
+}

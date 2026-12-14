@@ -7,6 +7,7 @@ import { ClaimText, CiteButton } from "@/components/Cite";
 import { PullQuote } from "@/components/PullQuote";
 import { ChartBlock } from "@/components/charts/ChartBlock";
 import { IkatField, IkatMotif, Suzani, Warp } from "@/components/patterns";
+import { CountryShape } from "@/components/CountryShape";
 
 const ACCENTS: Record<CountryCode, string[]> = {
   kz: ["#b88415", "#ede6d7", "#a8322a", "#121a33"],
@@ -29,10 +30,17 @@ export function ChapterHero({ country, dek, contentNote, sections }: { country: 
         {meta.native}
       </p>
       <div className="wrap ch-hero__inner">
-        <ViewTransition name={`country-${country}`} share="country-title">
-          <h1 className="display ch-hero__title">{meta.name}</h1>
-        </ViewTransition>
-        {dek ? <ClaimText id={dek} className="lede ch-hero__dek" /> : null}
+        <div className="ch-hero__top">
+          <div className="ch-hero__lead">
+            <ViewTransition name={`country-${country}`} share="country-title">
+              <h1 className="display ch-hero__title">{meta.name}</h1>
+            </ViewTransition>
+            {dek ? <ClaimText id={dek} className="lede ch-hero__dek" /> : null}
+          </div>
+          <div className="ch-hero__shape" data-fx="parallax" data-speed="8">
+            <CountryShape code={country} width={640} height={480} tile={72} className="cshape--hero" />
+          </div>
+        </div>
         {contentNote ? (
           <p className="content-note">
             <span className="content-note__label">Content note.</span> {contentNote}

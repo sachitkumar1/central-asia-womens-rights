@@ -3,6 +3,9 @@ import { MapSvg } from "@/components/MapSvg";
 import { IkatField } from "@/components/patterns";
 import { IntroMotion } from "./IntroMotion";
 import { Words } from "@/components/Words";
+import Link from "next/link";
+import { COUNTRIES } from "@/lib/countries";
+import { CountryShape } from "@/components/CountryShape";
 
 /**
  * The cinematic opening. Server-rendered in its final, readable state; IntroMotion
@@ -25,6 +28,16 @@ export function Intro({ quote, speaker, cite }: { quote: string; speaker: string
               How laws, customs and the women who pushed against them changed life in Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and
               Uzbekistan.
             </p>
+            <ul className="intro__shapes" aria-label="Chapters">
+              {COUNTRIES.map((c, i) => (
+                <li key={c.code} style={{ ["--i" as string]: i }}>
+                  <Link href={`/${c.slug}`} className="intro__shape" data-country={c.code}>
+                    <CountryShape code={c.code} width={150} height={110} tile={30} idSuffix="-intro" />
+                    <span>{c.name}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
             <p className="intro__hint meta">
               <span className="intro__thread" aria-hidden="true" />
               Scroll to begin
