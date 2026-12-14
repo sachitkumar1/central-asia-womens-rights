@@ -30,12 +30,11 @@ export function SiteHeader() {
       raf = 0;
       const y = window.scrollY;
       const probe = document.elementsFromPoint(24, 32).find((n) => !el.contains(n));
-      // In "strict" sections (the landing intro) the header stays hidden while scrolling down and
-      // after the scroll comes to rest; only a deliberate scroll up brings it back.
+      // In "strict" sections (the landing intro) the header never shows once the reader has started
+      // scrolling, in either direction; it is visible only at the very top of the page.
       const strict = !!probe?.closest("[data-header='strict']");
       if (strict) {
-        if (y > last + 0.5) el.dataset.hidden = "true";
-        else if (y < last - 4) el.dataset.hidden = "false";
+        el.dataset.hidden = String(y > 24);
       } else {
         el.dataset.hidden = String(y > 140 && y > last + 2);
         if (y < last - 2 || y <= 140) el.dataset.hidden = "false";
