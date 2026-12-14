@@ -255,10 +255,21 @@ notes.push(["Library of Congress country studies", "Text for some country study 
 notes.push(["World Bank data", "Labor force figures are ILO modeled estimates, not counts. Parliament figures come from the Inter-Parliamentary Union through the World Bank and may differ from counts in UN committee reports taken on other dates; the site notes each difference."]);
 notes.push(["Images", "The 2023 photographs from Kazakhstan's parliament website and a 1928 photograph of the Bukhara women's division were found but not used, because their licenses could not be confirmed at the original source. For four Library of Congress images, the rights statement was read on the Wikimedia Commons copy because loc.gov was rate-limiting requests; all four are nineteenth or early twentieth century photographs in the public domain."]);
 if (linkReport) {
-  const blocked = Object.entries(linkReport.urls).filter(([, v]) => v.verdict === "blocks automated clients").map(([u]) => u);
-  const broken = Object.entries(linkReport.urls).filter(([, v]) => v.verdict === "broken").map(([u, v]) => `${u} (${v.status})`);
-  const noFrag = Object.entries(linkReport.fragments).filter(([, v]) => v !== "matches");
-  notes.push(["Link check", `Every source URL, archive URL and deep link was tested on ${fmtDate(new Date().toISOString().slice(0, 10))}. ${Object.keys(linkReport.urls).length} URLs checked; ${blocked.length} refused automated requests (they open normally in a browser)${blocked.length ? `: ${blocked.join(", ")}` : ""}. ${broken.length ? `${broken.length} did not respond during the check: ${broken.join(", ")}.` : "None were broken."} ${Object.keys(linkReport.fragments).length - noFrag.length} of ${Object.keys(linkReport.fragments).length} web deep links were confirmed to match the live page; the rest could not be confirmed because the site blocked or timed out the check, or the page is a data table, in which case the link opens the page itself.`]);
+  const by = (verdict) => Object.entries(linkReport.urls).filter(([, v]) => v.verdict === verdict).map(([u]) => u);
+  const blocked = by("blocks automated clients");
+  const down = by("site did not respond during the check");
+  const archived = by("archive.org refused the checker");
+  const frags = Object.values(linkReport.fragments);
+  const matched = frags.filter((v) => v === "matches").length;
+  const total = Object.keys(linkReport.urls).length;
+  notes.push([
+    "Link check",
+    `Every source URL, archive URL and deep link was tested on ${fmtDate(new Date().toISOString().slice(0, 10))}. Of ${total} URLs, ${total - blocked.length - down.length - archived.length} loaded normally. ` +
+      `${blocked.length} refused automated requests but open in a browser: ${blocked.join(", ")}. ` +
+      `${down.length} did not respond at the time of the check, most likely because the sites were down or slow: ${down.join(", ")}. Archived copies of these pages are listed in the bibliography where they exist. ` +
+      `${archived.length} Wayback Machine snapshot links could not be retested because archive.org stopped accepting connections from our checker after many requests; each of these addresses was returned by the Wayback Machine's own availability service. ` +
+      `${matched} of ${frags.length} web deep links were confirmed to highlight their passage on the live page. The rest could not be confirmed because the site blocked or timed out the check. Links to data tables (the Inter-Parliamentary Union page) open the page itself.`,
+  ]);
 }
 const noteSection = [h("6. Notes on uncertainty", HeadingLevel.HEADING_1)];
 md.push("## 6. Notes on uncertainty", "");

@@ -6,11 +6,11 @@
   },
   "https://adilet.zan.kz/eng/docs/Z090000214_": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "site did not respond during the check"
   },
   "https://adilet.zan.kz/eng/docs/Z090000223_": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "site did not respond during the check"
   },
   "https://asiaplus.news/en/2020/08/21/small-scale-entrepreneurship-is-a-lifeline-for-tajik-women-abandoned-by-their-migrant-husbands/": {
    "status": 200,
@@ -34,23 +34,23 @@
   },
   "https://countrystudies.us/kazakstan/15.htm": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "site did not respond during the check"
   },
   "https://countrystudies.us/kyrgyzstan/11.htm": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "site did not respond during the check"
   },
   "https://countrystudies.us/turkmenistan/11.htm": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "site did not respond during the check"
   },
   "https://countrystudies.us/turkmenistan/16.htm": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "site did not respond during the check"
   },
   "https://countrystudies.us/turkmenistan/23.htm": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "site did not respond during the check"
   },
   "https://cyberleninka.ru/article/n/family-and-marital-relations-in-the-post-soviet-tajikistan": {
    "status": 403,
@@ -90,7 +90,7 @@
   },
   "https://dialnet.unirioja.es/descarga/articulo/7361118.pdf": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "site did not respond during the check"
   },
   "https://documents.un.org/doc/undoc/gen/g12/474/36/pdf/g1247436.pdf": {
    "status": 200,
@@ -277,212 +277,212 @@
    "verdict": "ok"
   },
   "https://web.archive.org/web/20260124083707/https://documents.un.org/doc/undoc/gen/n18/378/38/pdf/n1837838.pdf": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260124103744/https://documents.un.org/doc/undoc/gen/n19/363/18/pdf/n1936318.pdf": {
    "status": 200,
    "verdict": "ok"
   },
   "https://web.archive.org/web/20260124120501/https://documents.un.org/doc/undoc/gen/n21/351/71/pdf/n2135171.pdf": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260124121805/https://documents.un.org/doc/undoc/gen/n18/237/94/pdf/n1823794.pdf": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260317151720/https://www.rferl.org/a/qishloq-ovozi-who-was-kurmanjan-datka/26770979.html": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260411110300/https://www.rferl.org/a/kyrgyzstan_president_roza_otunbaeva_stepping_/24247889.html": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260418201642/https://www.rferl.org/a/1104623.html": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260509162117/https://countrystudies.us/kazakstan/15.htm": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260510044738/https://timesca.com/stealing-brides-ignoring-justice-the-battle-against-forced-marriage-in-central-asia/": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260608151534/https://novastan.org/en/kazakhstan/islands-of-soviet-power-on-the-steppes/": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260614131735/https://www.hrw.org/news/2026/04/06/kazakhstan-feminist-activist-facing-criminal-charges": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260707121941/https://www.hrw.org/news/2024/09/16/kyrgyz-police-go-unpunished-failing-protect-women": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260711113149/https://adilet.zan.kz/eng/docs/Z090000214_": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260711120253/https://countrystudies.us/kyrgyzstan/11.htm": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260712024417/https://hrlibrary.umn.edu/iwraw/publications/countries/turkmenistan.htm": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260718155843/https://www.rferl.org/a/kazakh-minister-prison--murder-wife-bishimbaev/32944393.html": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260725190951/https://www.amnesty.org/en/wp-content/uploads/2021/06/eur600012009en.pdf": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260808195212/https://www.hrw.org/news/2021/04/09/another-woman-killed-scourge-kyrgyzstan-bride-kidnappings": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260811012300/https://en.turkmen.news/2020/09/21/human-rights/ashgabat-women-exasperated-at-tacit-ban-on-driving/": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260812085746/https://www.unwomen.org/en/news/stories/2016/9/feature-story-abandoned-wives-of-tajik-migrants-overcome-hurdles": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260814091847/https://www.amnesty.org/fr/wp-content/uploads/2021/05/EUR6184742018ENGLISH.pdf": {
-   "status": "no response (timed out)",
-   "verdict": "broken"
+   "status": 200,
+   "verdict": "ok"
   },
   "https://web.archive.org/web/20260815183609/https://globalvoices.org/2024/10/06/inside-the-wardrobe-womens-clothing-increasingly-policed-in-tajikistan/": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20260911044534/https://www.iranicaonline.org/articles/jadidism/": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20260914063013/https://academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20260915032557/https://data.ipu.org/parliament/TM/TM-LC01/": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20260921094848/https://www.hrw.org/world-report/2025/country-chapters/turkmenistan": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20260921124003/https://www.hrw.org/world-report/2025/country-chapters/tajikistan": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20260922131301/https://www.hrw.org/report/2017/06/27/we-cant-refuse-pick-cotton/forced-and-child-labor-linked-world-bank-group": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20260922183101/https://www.rferl.org/a/tajikistan-islamic-hijab-ban-head-scarf/32979116.html": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20260924235115/https://www.rferl.org/a/turkmenistan-quietly-removes-curbs-women-driver-s-licenses/30983967.html": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20260925125957/https://www.unwomen.org/en/news-stories/feature-story/2025/07/ending-domestic-violence-in-kazakhstan-stories-from-survivors-and-allies": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20260926001507/https://www.rferl.org/a/kyrgyz-bride-kidnapping-ends-in-brutal-stabbing-prompting-outrage/29257873.html": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20260926022933/https://www.rferl.org/a/turkmenistan-women-no-celebration/32307424.html": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20260926035458/https://thediplomat.com/2022/05/turkmenistan-takes-policing-womens-bodies-to-the-next-level/": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20260926215940/https://www.hrw.org/news/2019/09/13/kazakhstan-feminist-group-denied-registration": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20261001075812/https://eurasianet.org/turkmenistan-stand-by-your-man": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20261001150950/https://www.hrw.org/report/2019/09/19/violence-every-step/weak-state-response-domestic-violence-tajikistan": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20261005153236/https://www.rferl.org/a/turkmenistan-restrictions-women-appearance-travel/31834476.html": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20261005153245/https://www.hrw.org/news/2021/12/10/kazakhstan-protect-womens-rights": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20261005171958/https://documents.un.org/doc/undoc/gen/n24/045/64/pdf/n2404564.pdf": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20261017172856/https://www.amnesty.org/en/latest/news/2023/04/uzbekistan-parliament-passes-long-overdue-legislation-criminalizing-domestic-violence/": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20261020235435/https://www.rferl.org/a/turkmenistan-color-clothing-women-rules-repression/33349460.html": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20261021161332/https://www.hrw.org/reports/2001/uzbekistan/uzbek0701.pdf": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20261021180008/https://www.hrw.org/world-report/2026/country-chapters/turkmenistan": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20261111103751/https://www.rferl.org/a/uzbekistan-forced-sterilization-widespread/25200182.html": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20261114125926/https://www.hrw.org/news/2026/10/14/kazakhstan-women-need-action-on-domestic-violence": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20261119155817/https://daviscenter.fas.harvard.edu/insights/thorny-road-emancipation-women-soviet-central-asia": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20261121171244/https://www.hrw.org/news/2024/04/23/kazakhstan-new-law-protect-women-improved-incomplete": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20261124014057/https://www.unwomen.org/en/news/stories/2013/2/new-law-in-kyrgyzstan-toughens-penalties-for-bride-kidnapping": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20261129072652/https://documents.un.org/doc/undoc/gen/n24/045/46/pdf/n2404546.pdf": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20261208131825/https://www.wilsoncenter.org/publication/the-kazakh-famine-1930-33-and-the-politics-history-the-post-soviet-space": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://web.archive.org/web/20261211054424/https://www.hrw.org/news/2026/12/02/uzbekistan-is-not-enforcing-domestic-violence-laws": {
    "status": "no response (timed out)",
-   "verdict": "broken"
+   "verdict": "archive.org refused the checker"
   },
   "https://www.amnesty.org/en/latest/news/2023/04/uzbekistan-parliament-passes-long-overdue-legislation-criminalizing-domestic-violence/": {
    "status": 200,

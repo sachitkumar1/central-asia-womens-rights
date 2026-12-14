@@ -268,9 +268,6 @@ export function NextChapter({ country }: { country: CountryCode }) {
             <span className="display next__name">{next.name}</span>
           </ViewTransition>
         </Link>
-        <p className="meta next__more">
-          Or <Link href="/compare">compare all five countries side by side</Link>.
-        </p>
       </div>
     </nav>
   );

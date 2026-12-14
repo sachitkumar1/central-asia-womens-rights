@@ -79,3 +79,8 @@ as the persistent "scene"; real archival photographs instead of 3D renders.
 - Repo-local git identity set to sachitkumar1 (noreply) because Vercel blocked deploys authored by global identity sachitkumar2.
 - Lighthouse mobile: home 100/100 (local prod build, after font + grain + content-visibility fixes; was 68), kyrgyzstan/compare/sources 100 on all categories (live).
 - Guide builder: scripts/build-guide.mjs -> ~/Downloads/Women's Rights in Central Asia - Source Guide.docx/.md. Rerun after link recheck.
+- Later feedback applied: compare intro sentence and "Or compare all five" line removed; footer credit line removed; citation chips merge same-work cites (MLA) with roomier wrapping; timeline pauses ~600px then moves at ~0.6px per px scrolled.
+- MLA cleanup: title case, one entry per URL (90 sources), overrides in content/authoring/mla-overrides.json.
+- Link check final (research/link-report.json): 114 ok; 7 block bots (World Bank data pages, CyberLeninka); 8 sites down at check time (countrystudies.us x5, adilet.zan.kz x2, dialnet); 31 Wayback links not retestable (archive.org refused our checker after many requests). Fragments: 188 confirmed; rest blocked/timed out.
+- Guide regenerated (90 sources, 288 paragraphs, 51 quotes, 12 images); validates; no dashes.
+- DONE except final report.
