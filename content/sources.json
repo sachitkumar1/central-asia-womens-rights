@@ -1,7 +1,42 @@
 [
  {
+  "id": "uz-hrw-cotton-2017",
+  "mla": "\"‘We Can’t Refuse to Pick Cotton’: Forced and Child Labor Linked to World Bank Group Investments in Uzbekistan.\" *Human Rights Watch*, 27 June 2017, www.hrw.org/report/2017/06/27/we-cant-refuse-pick-cotton/forced-and-child-labor-linked-world-bank-group. Accessed 13 Dec. 2026.",
+  "intext": "(\"“We Can’t Refuse to\")",
+  "title": "“We Can’t Refuse to Pick Cotton”: Forced and Child Labor Linked to World Bank Group Investments in Uzbekistan",
+  "authors": [],
+  "org": "Human Rights Watch; Uzbek-German Forum for Human Rights",
+  "publisher": "Human Rights Watch",
+  "date": "2017-06-27",
+  "year": 2017,
+  "type": "NGO report",
+  "kind": "html",
+  "url": "https://www.hrw.org/report/2017/06/27/we-cant-refuse-pick-cotton/forced-and-child-labor-linked-world-bank-group",
+  "archive_url": "https://web.archive.org/web/20260922131301/https://www.hrw.org/report/2017/06/27/we-cant-refuse-pick-cotton/forced-and-child-labor-linked-world-bank-group",
+  "accessed": "2026-12-13",
+  "country": "uz",
+  "notes": "Joint HRW/Uzbek-German Forum report on forced labor in the 2015 and 2016 cotton harvests, with testimony of women, nurses and monitors.",
+  "used_in": [
+   {
+    "page": "uz",
+    "path": "/uzbekistan",
+    "pageTitle": "Uzbekistan",
+    "section": "today",
+    "sectionTitle": "New laws, old pressures"
+   },
+   {
+    "page": "uz",
+    "path": "/uzbekistan",
+    "pageTitle": "Uzbekistan",
+    "section": "people",
+    "sectionTitle": "Women who shaped the story"
+   }
+  ],
+  "n": 1
+ },
+ {
   "id": "tj-unwomen-2016",
-  "mla": "\"Abandoned wives of Tajik migrants overcome hurdles through self-help groups.\" *UN Women*, Sept. 2016, www.unwomen.org/en/news/stories/2016/9/feature-story-abandoned-wives-of-tajik-migrants-overcome-hurdles. Accessed 13 Dec. 2026.",
+  "mla": "\"Abandoned Wives of Tajik Migrants Overcome Hurdles Through Self-help Groups.\" *UN Women*, Sept. 2016, www.unwomen.org/en/news/stories/2016/9/feature-story-abandoned-wives-of-tajik-migrants-overcome-hurdles. Accessed 13 Dec. 2026.",
   "intext": "(\"Abandoned wives of Tajik\")",
   "title": "Abandoned wives of Tajik migrants overcome hurdles through self-help groups",
   "authors": [],
@@ -39,11 +74,11 @@
     "sectionTitle": "Women who shaped the story"
    }
   ],
-  "n": 1
+  "n": 2
  },
  {
   "id": "tm-afp-driving-2025",
-  "mla": "Agence France-Presse. \"Driving ban puts brakes on young women in Turkmenistan.\" *Arab News*, 14 Mar. 2025, www.arabnews.com/world/driving-ban-puts-brakes-on-young-women-in-turkmenistan-2593568. Accessed 13 Dec. 2026.",
+  "mla": "Agence France-Presse. \"Driving Ban Puts Brakes on Young Women in Turkmenistan.\" *Arab News*, 14 Mar. 2025, www.arabnews.com/world/driving-ban-puts-brakes-on-young-women-in-turkmenistan-2593568. Accessed 13 Dec. 2026.",
   "intext": "(Agence France-Presse)",
   "title": "Driving ban puts brakes on young women in Turkmenistan",
   "authors": [],
@@ -74,7 +109,7 @@
     "sectionTitle": "Rules no one writes down"
    }
   ],
-  "n": 2
+  "n": 3
  },
  {
   "id": "kg-unwomen-altybaeva-2017",
@@ -111,11 +146,11 @@
     "sectionTitle": "Women who shaped the story"
    }
   ],
-  "n": 3
+  "n": 4
  },
  {
   "id": "tm-turkmennews-driving-2020",
-  "mla": "\"Ashgabat women exasperated at tacit ban on driving.\" *Turkmen.news*, 21 Sept. 2020, en.turkmen.news/2020/09/21/human-rights/ashgabat-women-exasperated-at-tacit-ban-on-driving/. Accessed 13 Dec. 2026.",
+  "mla": "\"Ashgabat Women Exasperated at Tacit Ban on Driving.\" *Turkmen.news*, 21 Sept. 2020, en.turkmen.news/2020/09/21/human-rights/ashgabat-women-exasperated-at-tacit-ban-on-driving/. Accessed 13 Dec. 2026.",
   "intext": "(\"Ashgabat women exasperated at\")",
   "title": "Ashgabat women exasperated at tacit ban on driving",
   "authors": [],
@@ -139,7 +174,7 @@
     "sectionTitle": "Rules no one writes down"
    }
   ],
-  "n": 4
+  "n": 5
  },
  {
   "id": "kz-novastan-redyurts",
@@ -169,7 +204,7 @@
     "sectionTitle": "Red yurts and a famine"
    }
   ],
-  "n": 5
+  "n": 6
  },
  {
   "id": "kg-rferl-2011",
@@ -234,11 +269,11 @@
     "sectionTitle": "Women who shaped the story"
    }
   ],
-  "n": 6
+  "n": 7
  },
  {
   "id": "tm-rferl-dresscode-2025",
-  "mla": "\"Dress Codes Tighten For Women In Turkmenistan, Where The State Tells You What To Wear.\" *Radio Free Europe/Radio Liberty*, 16 Mar. 2025, www.rferl.org/a/turkmenistan-color-clothing-women-rules-repression/33349460.html. Accessed 13 Dec. 2026.",
+  "mla": "\"Dress Codes Tighten for Women in Turkmenistan, Where the State Tells You What to Wear.\" *Radio Free Europe/Radio Liberty*, 16 Mar. 2025, www.rferl.org/a/turkmenistan-color-clothing-women-rules-repression/33349460.html. Accessed 13 Dec. 2026.",
   "intext": "(\"Dress Codes Tighten For\")",
   "title": "Dress Codes Tighten For Women In Turkmenistan, Where The State Tells You What To Wear",
   "authors": [],
@@ -269,7 +304,7 @@
     "sectionTitle": "Turkmenistan on one thread"
    }
   ],
-  "n": 7
+  "n": 8
  },
  {
   "id": "kz-springer-gender-edu",
@@ -336,11 +371,11 @@
     "sectionTitle": "Education"
    }
   ],
-  "n": 8
+  "n": 9
  },
  {
   "id": "tm-edgar-2003",
-  "mla": "Edgar, Adrienne Lynn. \"Emancipation of the Unveiled: Turkmen Women under Soviet Rule, 1924-29.\" *The Russian Review*, vol. 62, no. 1, pp. 132-149, Jan. 2003, islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf. Accessed 13 Dec. 2026.",
+  "mla": "Edgar, Adrienne Lynn. \"Emancipation of the Unveiled: Turkmen Women under Soviet Rule, 1924-29.\" *The Russian Review*, vol. 62, no. 1, Jan. 2003, pp. 132-49, islamspring2012.voices.wooster.edu/wp-content/uploads/sites/192/2018/09/edgar_empancipation-of-the-unveiled.pdf. Accessed 13 Dec. 2026.",
   "intext": "(Edgar)",
   "title": "Emancipation of the Unveiled: Turkmen Women under Soviet Rule, 1924-29",
   "authors": [
@@ -408,7 +443,7 @@
     "sectionTitle": "Turkmenistan on one thread"
    }
   ],
-  "n": 9
+  "n": 10
  },
  {
   "id": "kz-unwomen-2025",
@@ -448,41 +483,6 @@
     "pageTitle": "Compare",
     "section": "bride-kidnapping",
     "sectionTitle": "Bride kidnapping"
-   }
-  ],
-  "n": 10
- },
- {
-  "id": "tm-eurasianet-2022",
-  "mla": "Eurasianet (Akhal-Teke: A Turkmenistan Bulletin). \"Turkmenistan: Stand by your man.\" *Eurasianet*, 17 May 2022, eurasianet.org/turkmenistan-stand-by-your-man. Accessed 13 Dec. 2026.",
-  "intext": "(Eurasianet (Akhal-Teke: A Turkmenistan Bulletin))",
-  "title": "Turkmenistan: Stand by your man",
-  "authors": [],
-  "org": "Eurasianet (Akhal-Teke: A Turkmenistan Bulletin)",
-  "publisher": "Eurasianet",
-  "date": "2022-05-17",
-  "year": 2022,
-  "type": "news",
-  "kind": "html",
-  "url": "https://eurasianet.org/turkmenistan-stand-by-your-man",
-  "archive_url": "https://web.archive.org/web/20261001075812/https://eurasianet.org/turkmenistan-stand-by-your-man",
-  "accessed": "2026-12-13",
-  "country": "tm",
-  "notes": "Weekly Turkmenistan briefing: 2022 women's conference, 2015 abortion limit, critique of 2019 survey data.",
-  "used_in": [
-   {
-    "page": "tm",
-    "path": "/turkmenistan",
-    "pageTitle": "Turkmenistan",
-    "section": "today",
-    "sectionTitle": "Rules no one writes down"
-   },
-   {
-    "page": "tm",
-    "path": "/turkmenistan",
-    "pageTitle": "Turkmenistan",
-    "section": "timeline",
-    "sectionTitle": "Turkmenistan on one thread"
    }
   ],
   "n": 11
@@ -705,6 +705,34 @@
   "n": 15
  },
  {
+  "id": "tm-unfpa-survey-2022",
+  "mla": "*Health and Status of a Woman in the Family in Turkmenistan: Snapshot of the Report on the Results of the National Sample Survey*. UNFPA, 25 Aug. 2022, turkmenistan.unfpa.org/sites/default/files/pub-pdf/snapshot_eng_22.08.2022_0.pdf. Accessed 13 Dec. 2026.",
+  "intext": "(*Health and Status of*)",
+  "title": "Health and Status of a Woman in the Family in Turkmenistan: Snapshot of the Report on the Results of the National Sample Survey",
+  "authors": [],
+  "org": "UNFPA Turkmenistan",
+  "publisher": "UNFPA",
+  "date": "2022-08-25",
+  "year": 2022,
+  "type": "intergovernmental report",
+  "kind": "pdf",
+  "url": "https://turkmenistan.unfpa.org/sites/default/files/pub-pdf/snapshot_eng_22.08.2022_0.pdf",
+  "archive_url": "https://web.archive.org/web/20240925101030/https://turkmenistan.unfpa.org/sites/default/files/pub-pdf/snapshot_eng_22.08.2022_0.pdf",
+  "accessed": "2026-12-13",
+  "country": "tm",
+  "notes": "Six-page summary of the first national survey on violence against women (fieldwork 2020, WHO methodology).",
+  "used_in": [
+   {
+    "page": "tm",
+    "path": "/turkmenistan",
+    "pageTitle": "Turkmenistan",
+    "section": "today",
+    "sectionTitle": "Rules no one writes down"
+   }
+  ],
+  "n": 16
+ },
+ {
   "id": "tj-iranica-jadidism",
   "mla": "Hitchins, Keith. \"Jadidism.\" *Encyclopaedia Iranica*, 15 Dec. 2008, www.iranicaonline.org/articles/jadidism/. Accessed 13 Dec. 2026.",
   "intext": "(Hitchins)",
@@ -739,11 +767,11 @@
     "sectionTitle": "Tajikistan on one thread"
    }
   ],
-  "n": 16
+  "n": 17
  },
  {
   "id": "tj-rferl-2003",
-  "mla": "Hogan, Beatrice. \"Afghanistan: Soviet History Provides Lessons -- Good And Bad -- For Women.\" *Radio Free Europe/Radio Liberty*, 10 Oct. 2003, www.rferl.org/a/1104623.html. Accessed 13 Dec. 2026.",
+  "mla": "Hogan, Beatrice. \"Afghanistan: Soviet History Provides Lessons -- Good and Bad -- for Women.\" *Radio Free Europe/Radio Liberty*, 10 Oct. 2003, www.rferl.org/a/1104623.html. Accessed 13 Dec. 2026.",
   "intext": "(Hogan)",
   "title": "Afghanistan: Soviet History Provides Lessons -- Good And Bad -- For Women",
   "authors": [
@@ -781,41 +809,6 @@
     "pageTitle": "Tajikistan",
     "section": "timeline",
     "sectionTitle": "Tajikistan on one thread"
-   }
-  ],
-  "n": 17
- },
- {
-  "id": "uz-hrw-cotton-2017",
-  "mla": "Human Rights Watch; Uzbek-German Forum for Human Rights. \"‘We Can’t Refuse to Pick Cotton’: Forced and Child Labor Linked to World Bank Group Investments in Uzbekistan.\" *Human Rights Watch*, 27 June 2017, www.hrw.org/report/2017/06/27/we-cant-refuse-pick-cotton/forced-and-child-labor-linked-world-bank-group. Accessed 13 Dec. 2026.",
-  "intext": "(Human Rights Watch; Uzbek-German Forum for Human Rights)",
-  "title": "“We Can’t Refuse to Pick Cotton”: Forced and Child Labor Linked to World Bank Group Investments in Uzbekistan",
-  "authors": [],
-  "org": "Human Rights Watch; Uzbek-German Forum for Human Rights",
-  "publisher": "Human Rights Watch",
-  "date": "2017-06-27",
-  "year": 2017,
-  "type": "NGO report",
-  "kind": "html",
-  "url": "https://www.hrw.org/report/2017/06/27/we-cant-refuse-pick-cotton/forced-and-child-labor-linked-world-bank-group",
-  "archive_url": "https://web.archive.org/web/20260922131301/https://www.hrw.org/report/2017/06/27/we-cant-refuse-pick-cotton/forced-and-child-labor-linked-world-bank-group",
-  "accessed": "2026-12-13",
-  "country": "uz",
-  "notes": "Joint HRW/Uzbek-German Forum report on forced labor in the 2015 and 2016 cotton harvests, with testimony of women, nurses and monitors.",
-  "used_in": [
-   {
-    "page": "uz",
-    "path": "/uzbekistan",
-    "pageTitle": "Uzbekistan",
-    "section": "today",
-    "sectionTitle": "New laws, old pressures"
-   },
-   {
-    "page": "uz",
-    "path": "/uzbekistan",
-    "pageTitle": "Uzbekistan",
-    "section": "people",
-    "sectionTitle": "Women who shaped the story"
    }
   ],
   "n": 18
@@ -873,7 +866,7 @@
  },
  {
   "id": "tm-iwraw-2006",
-  "mla": "International Women's Rights Action Watch. \"Turkmenistan (shadow report to the CEDAW Committee, 35th session).\" *University of Minnesota Human Rights Library*, University of Minnesota, 2006, hrlibrary.umn.edu/iwraw/publications/countries/turkmenistan.htm. Accessed 13 Dec. 2026.",
+  "mla": "International Women's Rights Action Watch. \"Turkmenistan (Shadow Report to the CEDAW Committee, 35th Session).\" *University of Minnesota Human Rights Library*, University of Minnesota, 2006, hrlibrary.umn.edu/iwraw/publications/countries/turkmenistan.htm. Accessed 13 Dec. 2026.",
   "intext": "(International Women's Rights Action Watch)",
   "title": "Turkmenistan (shadow report to the CEDAW Committee, 35th session)",
   "authors": [],
@@ -1321,7 +1314,7 @@
  },
  {
   "id": "kz-loc-women",
-  "mla": "\"Kazakstan: The Role of Women.\" *Kazakstan: A Country Study (Country Studies series), via countrystudies.us*, Federal Research Division, Library of Congress, 1996, countrystudies.us/kazakstan/15.htm. Accessed 13 Dec. 2026.",
+  "mla": "\"Kazakstan: The Role of Women.\" *Kazakstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan: Country Studies*, edited by Glenn E. Curtis, Federal Research Division, Library of Congress, 1996, countrystudies.us/kazakstan/15.htm. Accessed 13 Dec. 2026.",
   "intext": "(\"Kazakstan\")",
   "title": "Kazakstan: The Role of Women",
   "authors": [],
@@ -1348,60 +1341,9 @@
   "n": 30
  },
  {
-  "id": "uz-hamilton-keller",
-  "mla": "Keller, Shoshana. \"Creating Soviet Central Asians, continued (Keller: Soviet Central Asians 3).\" *Central Asian History*, Hamilton College, academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3. Accessed 13 Dec. 2026.",
-  "intext": "(Keller, \"Creating Soviet Central Asians,\")",
-  "title": "Creating Soviet Central Asians, continued (Keller: Soviet Central Asians 3)",
-  "authors": [
-   "Keller, Shoshana"
-  ],
-  "org": "Hamilton College",
-  "publisher": "Hamilton College",
-  "date": null,
-  "year": null,
-  "type": "book excerpt",
-  "kind": "html",
-  "url": "https://academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3",
-  "archive_url": "https://web.archive.org/web/20260914063013/https://academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3",
-  "accessed": "2026-12-13",
-  "country": "uz",
-  "notes": "Undated teaching essay by historian Shoshana Keller on Soviet campaigns to 'liberate' Central Asian women; cites Kamp, Northrop and Edgar; section 'Liberating women'.",
-  "used_in": [
-   {
-    "page": "uz",
-    "path": "/uzbekistan",
-    "pageTitle": "Uzbekistan",
-    "section": "before-1917",
-    "sectionTitle": "Behind the paranji"
-   },
-   {
-    "page": "uz",
-    "path": "/uzbekistan",
-    "pageTitle": "Uzbekistan",
-    "section": "early-soviet",
-    "sectionTitle": "The hujum"
-   },
-   {
-    "page": "uz",
-    "path": "/uzbekistan",
-    "pageTitle": "Uzbekistan",
-    "section": "late-soviet",
-    "sectionTitle": "Unveiled, not unburdened"
-   },
-   {
-    "page": "compare",
-    "path": "/compare",
-    "pageTitle": "Compare",
-    "section": "bride-kidnapping",
-    "sectionTitle": "Bride kidnapping"
-   }
-  ],
-  "n": 31
- },
- {
   "id": "tj-hamilton-keller",
-  "mla": "Keller, Shoshana. \"Creating Soviet Central Asians, continued (Soviet Central Asians 3).\" *Histories of Central Asia, Hamilton College*, Hamilton College, academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3. Accessed 13 Dec. 2026.",
-  "intext": "(Keller, \"Creating Soviet Central Asians,\")",
+  "mla": "Keller, Shoshana. \"Creating Soviet Central Asians, Continued.\" *Histories of Central Asia*, Hamilton College, academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3. Accessed 13 Dec. 2026.",
+  "intext": "(Keller)",
   "title": "Creating Soviet Central Asians, continued (Soviet Central Asians 3)",
   "authors": [
    "Keller, Shoshana"
@@ -1445,9 +1387,37 @@
     "pageTitle": "Tajikistan",
     "section": "timeline",
     "sectionTitle": "Tajikistan on one thread"
+   },
+   {
+    "page": "uz",
+    "path": "/uzbekistan",
+    "pageTitle": "Uzbekistan",
+    "section": "before-1917",
+    "sectionTitle": "Behind the paranji"
+   },
+   {
+    "page": "uz",
+    "path": "/uzbekistan",
+    "pageTitle": "Uzbekistan",
+    "section": "early-soviet",
+    "sectionTitle": "The hujum"
+   },
+   {
+    "page": "uz",
+    "path": "/uzbekistan",
+    "pageTitle": "Uzbekistan",
+    "section": "late-soviet",
+    "sectionTitle": "Unveiled, not unburdened"
+   },
+   {
+    "page": "compare",
+    "path": "/compare",
+    "pageTitle": "Compare",
+    "section": "bride-kidnapping",
+    "sectionTitle": "Bride kidnapping"
    }
   ],
-  "n": 32
+  "n": 31
  },
  {
   "id": "tm-diplomat-2022",
@@ -1484,7 +1454,7 @@
     "sectionTitle": "Turkmenistan on one thread"
    }
   ],
-  "n": 33
+  "n": 32
  },
  {
   "id": "tj-khushkadamova",
@@ -1521,7 +1491,7 @@
     "sectionTitle": "War, widows and empty classrooms"
    }
   ],
-  "n": 34
+  "n": 33
  },
  {
   "id": "wb-lfp-f",
@@ -1570,7 +1540,7 @@
     "sectionTitle": "Work"
    }
   ],
-  "n": 35
+  "n": 34
  },
  {
   "id": "wb-lfp-m",
@@ -1612,11 +1582,11 @@
     "sectionTitle": "Who works, who leaves"
    }
   ],
-  "n": 36
+  "n": 35
  },
  {
   "id": "tm-rferl-beauty-ban-2022",
-  "mla": "Najibullah, Farangis. \"Beauty Ban: Turkmenistan Puts Severe Restrictions On Women's Appearance, Ability To Travel.\" *Radio Free Europe/Radio Liberty*, 4 May 2022, www.rferl.org/a/turkmenistan-restrictions-women-appearance-travel/31834476.html. Accessed 13 Dec. 2026.",
+  "mla": "Najibullah, Farangis. \"Beauty Ban: Turkmenistan Puts Severe Restrictions on Women's Appearance, Ability to Travel.\" *Radio Free Europe/Radio Liberty*, 4 May 2022, www.rferl.org/a/turkmenistan-restrictions-women-appearance-travel/31834476.html. Accessed 13 Dec. 2026.",
   "intext": "(Najibullah, \"Beauty Ban\")",
   "title": "Beauty Ban: Turkmenistan Puts Severe Restrictions On Women's Appearance, Ability To Travel",
   "authors": [
@@ -1677,11 +1647,11 @@
     "sectionTitle": "Rules on dress"
    }
   ],
-  "n": 37
+  "n": 36
  },
  {
   "id": "tj-rferl-hijab-2024",
-  "mla": "Najibullah, Farangis. \"Tajikistan Set To Outlaw Islamic Hijab After Years Of Unofficial Ban.\" *Radio Free Europe/Radio Liberty*, 4 June 2024, www.rferl.org/a/tajikistan-islamic-hijab-ban-head-scarf/32979116.html. Accessed 13 Dec. 2026.",
+  "mla": "Najibullah, Farangis. \"Tajikistan Set to Outlaw Islamic Hijab After Years of Unofficial Ban.\" *Radio Free Europe/Radio Liberty*, 4 June 2024, www.rferl.org/a/tajikistan-islamic-hijab-ban-head-scarf/32979116.html. Accessed 13 Dec. 2026.",
   "intext": "(Najibullah, \"Tajikistan Set To Outlaw\")",
   "title": "Tajikistan Set To Outlaw Islamic Hijab After Years Of Unofficial Ban",
   "authors": [
@@ -1714,7 +1684,7 @@
     "sectionTitle": "Tajikistan on one thread"
    }
   ],
-  "n": 38
+  "n": 37
  },
  {
   "id": "kg-unwomen-2013",
@@ -1749,11 +1719,11 @@
     "sectionTitle": "Kyrgyzstan on one thread"
    }
   ],
-  "n": 39
+  "n": 38
  },
  {
   "id": "tj-globalvoices-2024",
-  "mla": "Omarova, Alva. \"Inside the wardrobe: Women's clothing increasingly policed in Tajikistan.\" *Global Voices*, 6 Oct. 2024, globalvoices.org/2024/10/06/inside-the-wardrobe-womens-clothing-increasingly-policed-in-tajikistan/. Accessed 13 Dec. 2026.",
+  "mla": "Omarova, Alva. \"Inside the Wardrobe: Women's Clothing Increasingly Policed in Tajikistan.\" *Global Voices*, 6 Oct. 2024, globalvoices.org/2024/10/06/inside-the-wardrobe-womens-clothing-increasingly-policed-in-tajikistan/. Accessed 13 Dec. 2026.",
   "intext": "(Omarova)",
   "title": "Inside the wardrobe: Women's clothing increasingly policed in Tajikistan",
   "authors": [
@@ -1793,63 +1763,7 @@
     "sectionTitle": "Tajikistan on one thread"
    }
   ],
-  "n": 40
- },
- {
-  "id": "uz-odihr-2024",
-  "mla": "OSCE Office for Democratic Institutions and Human Rights. *Republic of Uzbekistan, Parliamentary Elections, 27 October 2024: ODIHR Election Observation Mission Final Report*. OSCE, 26 Feb. 2025, cdn.osce.org/sites/default/files/f/documents/c/2/586212.pdf. Accessed 13 Dec. 2026.",
-  "intext": "(OSCE Office for Democratic Institutions and Human Rights)",
-  "title": "Republic of Uzbekistan, Parliamentary Elections, 27 October 2024: ODIHR Election Observation Mission Final Report",
-  "authors": [],
-  "org": "OSCE Office for Democratic Institutions and Human Rights",
-  "publisher": "OSCE/ODIHR",
-  "date": "2025-02-26",
-  "year": 2025,
-  "type": "intergovernmental report",
-  "kind": "pdf",
-  "url": "https://cdn.osce.org/sites/default/files/f/documents/c/2/586212.pdf",
-  "archive_url": null,
-  "accessed": "2026-12-13",
-  "country": "uz",
-  "notes": "Final observation report; women's representation and the 40% candidate quota. Cover misprints the date as 26 February 2024; PDF metadata shows 26 February 2025.",
-  "used_in": [
-   {
-    "page": "uz",
-    "path": "/uzbekistan",
-    "pageTitle": "Uzbekistan",
-    "section": "then-now",
-    "sectionTitle": "One law, two eras"
-   },
-   {
-    "page": "uz",
-    "path": "/uzbekistan",
-    "pageTitle": "Uzbekistan",
-    "section": "today",
-    "sectionTitle": "New laws, old pressures"
-   },
-   {
-    "page": "uz",
-    "path": "/uzbekistan",
-    "pageTitle": "Uzbekistan",
-    "section": "in-numbers",
-    "sectionTitle": "Seats and classrooms"
-   },
-   {
-    "page": "uz",
-    "path": "/uzbekistan",
-    "pageTitle": "Uzbekistan",
-    "section": "timeline",
-    "sectionTitle": "Uzbekistan on one thread"
-   },
-   {
-    "page": "compare",
-    "path": "/compare",
-    "pageTitle": "Compare",
-    "section": "parliament",
-    "sectionTitle": "Women in parliament"
-   }
-  ],
-  "n": 41
+  "n": 39
  },
  {
   "id": "kg-rferl-datka-2014",
@@ -1900,7 +1814,7 @@
     "sectionTitle": "Women who shaped the story"
    }
   ],
-  "n": 42
+  "n": 40
  },
  {
   "id": "wb-parliament",
@@ -1963,7 +1877,7 @@
     "sectionTitle": "Women in parliament"
    }
   ],
-  "n": 43
+  "n": 41
  },
  {
   "id": "kg-hrw-2006",
@@ -2026,11 +1940,11 @@
     "sectionTitle": "Domestic violence laws"
    }
   ],
-  "n": 44
+  "n": 42
  },
  {
   "id": "uz-rferl-sterilization-2013",
-  "mla": "\"Report: Forced Sterilization Of Women Widespread In Uzbekistan.\" *Radio Free Europe/Radio Liberty*, 13 Dec. 2013, www.rferl.org/a/uzbekistan-forced-sterilization-widespread/25200182.html. Accessed 13 Dec. 2026.",
+  "mla": "\"Report: Forced Sterilization of Women Widespread in Uzbekistan.\" *Radio Free Europe/Radio Liberty*, 13 Dec. 2013, www.rferl.org/a/uzbekistan-forced-sterilization-widespread/25200182.html. Accessed 13 Dec. 2026.",
   "intext": "(\"Report\")",
   "title": "Report: Forced Sterilization Of Women Widespread In Uzbekistan",
   "authors": [],
@@ -2054,11 +1968,11 @@
     "sectionTitle": "A new national story"
    }
   ],
-  "n": 45
+  "n": 43
  },
  {
   "id": "kz-law-dv-2009",
-  "mla": "Republic of Kazakhstan. \"Law of the Republic of Kazakhstan ‘Concerning Prevention of Domestic Violence’ No 214-IV (unofficial translation).\" *Adilet legal information system*, Institute of Legislation and Legal Information of the Republic of Kazakhstan, 4 Dec. 2009, adilet.zan.kz/eng/docs/Z090000214_. Accessed 13 Dec. 2026.",
+  "mla": "Republic of Kazakhstan. \"Law of the Republic of Kazakhstan ‘Concerning Prevention of Domestic Violence’ No 214-IV (Unofficial Translation).\" *Adilet legal information system*, Institute of Legislation and Legal Information of the Republic of Kazakhstan, 4 Dec. 2009, adilet.zan.kz/eng/docs/Z090000214_. Accessed 13 Dec. 2026.",
   "intext": "(Republic of Kazakhstan, \"Law of the Republic\")",
   "title": "Law of the Republic of Kazakhstan \"Concerning Prevention of Domestic Violence\" No 214-IV (unofficial translation)",
   "authors": [],
@@ -2096,11 +2010,11 @@
     "sectionTitle": "Domestic violence laws"
    }
   ],
-  "n": 46
+  "n": 44
  },
  {
   "id": "kz-law-equal-rights-2009",
-  "mla": "Republic of Kazakhstan. \"Law of the Republic of Kazakhstan ‘On State Guarantees of Equal Rights and Equal Opportunities of Men and Women’ No 223-IV (unofficial translation).\" *Adilet legal information system*, Institute of Legislation and Legal Information of the Republic of Kazakhstan, 8 Dec. 2009, adilet.zan.kz/eng/docs/Z090000223_. Accessed 13 Dec. 2026.",
+  "mla": "Republic of Kazakhstan. \"Law of the Republic of Kazakhstan ‘on State Guarantees of Equal Rights and Equal Opportunities of Men and Women’ No 223-IV (Unofficial Translation).\" *Adilet legal information system*, Institute of Legislation and Legal Information of the Republic of Kazakhstan, 8 Dec. 2009, adilet.zan.kz/eng/docs/Z090000223_. Accessed 13 Dec. 2026.",
   "intext": "(Republic of Kazakhstan, \"Law of the Republic\")",
   "title": "Law of the Republic of Kazakhstan \"On State Guarantees of Equal Rights and Equal Opportunities of Men and Women\" No 223-IV (unofficial translation)",
   "authors": [],
@@ -2131,11 +2045,67 @@
     "sectionTitle": "Kazakhstan on one thread"
    }
   ],
-  "n": 47
+  "n": 45
+ },
+ {
+  "id": "uz-odihr-2024",
+  "mla": "*Republic of Uzbekistan, Parliamentary Elections, 27 October 2024: ODIHR Election Observation Mission Final Report*. OSCE, 26 Feb. 2025, cdn.osce.org/sites/default/files/f/documents/c/2/586212.pdf. Accessed 13 Dec. 2026.",
+  "intext": "(*Republic of Uzbekistan, Parliamentary*)",
+  "title": "Republic of Uzbekistan, Parliamentary Elections, 27 October 2024: ODIHR Election Observation Mission Final Report",
+  "authors": [],
+  "org": "OSCE Office for Democratic Institutions and Human Rights",
+  "publisher": "OSCE/ODIHR",
+  "date": "2025-02-26",
+  "year": 2025,
+  "type": "intergovernmental report",
+  "kind": "pdf",
+  "url": "https://cdn.osce.org/sites/default/files/f/documents/c/2/586212.pdf",
+  "archive_url": null,
+  "accessed": "2026-12-13",
+  "country": "uz",
+  "notes": "Final observation report; women's representation and the 40% candidate quota. Cover misprints the date as 26 February 2024; PDF metadata shows 26 February 2025.",
+  "used_in": [
+   {
+    "page": "uz",
+    "path": "/uzbekistan",
+    "pageTitle": "Uzbekistan",
+    "section": "then-now",
+    "sectionTitle": "One law, two eras"
+   },
+   {
+    "page": "uz",
+    "path": "/uzbekistan",
+    "pageTitle": "Uzbekistan",
+    "section": "today",
+    "sectionTitle": "New laws, old pressures"
+   },
+   {
+    "page": "uz",
+    "path": "/uzbekistan",
+    "pageTitle": "Uzbekistan",
+    "section": "in-numbers",
+    "sectionTitle": "Seats and classrooms"
+   },
+   {
+    "page": "uz",
+    "path": "/uzbekistan",
+    "pageTitle": "Uzbekistan",
+    "section": "timeline",
+    "sectionTitle": "Uzbekistan on one thread"
+   },
+   {
+    "page": "compare",
+    "path": "/compare",
+    "pageTitle": "Compare",
+    "section": "parliament",
+    "sectionTitle": "Women in parliament"
+   }
+  ],
+  "n": 46
  },
  {
   "id": "uz-lex-2019-law",
-  "mla": "Republic of Uzbekistan. \"Law of the Republic of Uzbekistan On Protection of Women from Harassment and Abuse (No. LRU-561).\" *National Database of Legislation (lex.uz), unofficial English translation*, Ministry of Justice of the Republic of Uzbekistan, 2 Sept. 2019, lex.uz/en/docs/5147718. Accessed 13 Dec. 2026.",
+  "mla": "Republic of Uzbekistan. \"Law of the Republic of Uzbekistan on Protection of Women from Harassment and Abuse (No. LRU-561).\" *National Database of Legislation (lex.uz), unofficial English translation*, Ministry of Justice of the Republic of Uzbekistan, 2 Sept. 2019, lex.uz/en/docs/5147718. Accessed 13 Dec. 2026.",
   "intext": "(Republic of Uzbekistan)",
   "title": "Law of the Republic of Uzbekistan On Protection of Women from Harassment and Abuse (No. LRU-561)",
   "authors": [],
@@ -2173,11 +2143,11 @@
     "sectionTitle": "Domestic violence laws"
    }
   ],
-  "n": 48
+  "n": 47
  },
  {
   "id": "kz-rferl-2024-verdict",
-  "mla": "RFE/RL's Kazakh Service. \"Former Kazakh Minister Gets 24 Years In Prison For Wife's Murder.\" *Radio Free Europe/Radio Liberty*, 13 May 2024, www.rferl.org/a/kazakh-minister-prison--murder-wife-bishimbaev/32944393.html. Accessed 13 Dec. 2026.",
+  "mla": "RFE/RL's Kazakh Service. \"Former Kazakh Minister Gets 24 Years in Prison for Wife's Murder.\" *Radio Free Europe/Radio Liberty*, 13 May 2024, www.rferl.org/a/kazakh-minister-prison--murder-wife-bishimbaev/32944393.html. Accessed 13 Dec. 2026.",
   "intext": "(RFE/RL's Kazakh Service)",
   "title": "Former Kazakh Minister Gets 24 Years In Prison For Wife's Murder",
   "authors": [],
@@ -2208,11 +2178,11 @@
     "sectionTitle": "Women who shaped the story"
    }
   ],
-  "n": 49
+  "n": 48
  },
  {
   "id": "tm-rferl-womensday-2023",
-  "mla": "RFE/RL's Turkmen Service. \"Not Much For Turkmen Women To Celebrate On International Women's Day.\" *Radio Free Europe/Radio Liberty*, 7 Mar. 2023, www.rferl.org/a/turkmenistan-women-no-celebration/32307424.html. Accessed 13 Dec. 2026.",
+  "mla": "RFE/RL's Turkmen Service. \"Not Much for Turkmen Women to Celebrate on International Women's Day.\" *Radio Free Europe/Radio Liberty*, 7 Mar. 2023, www.rferl.org/a/turkmenistan-women-no-celebration/32307424.html. Accessed 13 Dec. 2026.",
   "intext": "(RFE/RL's Turkmen Service, \"Not Much For Turkmen\")",
   "title": "Not Much For Turkmen Women To Celebrate On International Women's Day",
   "authors": [],
@@ -2243,7 +2213,7 @@
     "sectionTitle": "Women in the story"
    }
   ],
-  "n": 50
+  "n": 49
  },
  {
   "id": "uz-hrw-2001",
@@ -2320,7 +2290,7 @@
     "sectionTitle": "Rules on dress"
    }
   ],
-  "n": 51
+  "n": 50
  },
  {
   "id": "uz-diplomat-early-marriage-2024",
@@ -2350,7 +2320,7 @@
     "sectionTitle": "New laws, old pressures"
    }
   ],
-  "n": 52
+  "n": 51
  },
  {
   "id": "wb-ter-f",
@@ -2392,7 +2362,7 @@
     "sectionTitle": "Education"
    }
   ],
-  "n": 53
+  "n": 52
  },
  {
   "id": "wb-ter-m",
@@ -2427,11 +2397,11 @@
     "sectionTitle": "Seats and classrooms"
    }
   ],
-  "n": 54
+  "n": 53
  },
  {
   "id": "tj-asiaplus-2020",
-  "mla": "\"Small-scale entrepreneurship is a lifeline for Tajik women abandoned by their migrant husbands.\" *Asia-Plus (Dushanbe), citing Eurasianet*, Asia-Plus, 21 Aug. 2020, asiaplus.news/en/2020/08/21/small-scale-entrepreneurship-is-a-lifeline-for-tajik-women-abandoned-by-their-migrant-husbands/. Accessed 13 Dec. 2026.",
+  "mla": "\"Small-Scale Entrepreneurship Is a Lifeline for Tajik Women Abandoned by Their Migrant Husbands.\" *Asia-Plus*, 21 Aug. 2020, asiaplus.news/en/2020/08/21/small-scale-entrepreneurship-is-a-lifeline-for-tajik-women-abandoned-by-their-migrant-husbands/. Accessed 13 Dec. 2026.",
   "intext": "(\"Small-scale entrepreneurship is a\")",
   "title": "Small-scale entrepreneurship is a lifeline for Tajik women abandoned by their migrant husbands",
   "authors": [],
@@ -2462,7 +2432,7 @@
     "sectionTitle": "Who works, who leaves"
    }
   ],
-  "n": 55
+  "n": 54
  },
  {
   "id": "kg-loc-cs-11",
@@ -2520,7 +2490,7 @@
     "sectionTitle": "Kyrgyzstan on one thread"
    }
   ],
-  "n": 56
+  "n": 55
  },
  {
   "id": "kg-hrw-2021",
@@ -2557,7 +2527,7 @@
     "sectionTitle": "Kyrgyzstan on one thread"
    }
   ],
-  "n": 57
+  "n": 56
  },
  {
   "id": "kg-hrw-2024",
@@ -2594,7 +2564,7 @@
     "sectionTitle": "Kyrgyzstan on one thread"
    }
   ],
-  "n": 58
+  "n": 57
  },
  {
   "id": "tj-hrw-2019",
@@ -2659,7 +2629,7 @@
     "sectionTitle": "Education"
    }
   ],
-  "n": 59
+  "n": 58
  },
  {
   "id": "tj-loc-education",
@@ -2715,7 +2685,7 @@
     "sectionTitle": "Education"
    }
   ],
-  "n": 60
+  "n": 59
  },
  {
   "id": "tj-loc-gender",
@@ -2771,7 +2741,7 @@
     "sectionTitle": "Tajikistan on one thread"
    }
   ],
-  "n": 61
+  "n": 60
  },
  {
   "id": "kg-rferl-2018",
@@ -2801,7 +2771,7 @@
     "sectionTitle": "Strong laws, weak enforcement"
    }
   ],
-  "n": 62
+  "n": 61
  },
  {
   "id": "kg-opcion-2018",
@@ -2870,11 +2840,11 @@
     "sectionTitle": "Education"
    }
   ],
-  "n": 63
+  "n": 62
  },
  {
   "id": "tm-rferl-curbs-removed-2020",
-  "mla": "\"Turkmenistan quietly removes curbs on women's driver's licenses.\" *Radio Free Europe/Radio Liberty*, 4 Dec. 2020, www.rferl.org/a/turkmenistan-quietly-removes-curbs-women-driver-s-licenses/30983967.html. Accessed 13 Dec. 2026.",
+  "mla": "\"Turkmenistan Quietly Removes Curbs on Women's Driver's Licenses.\" *Radio Free Europe/Radio Liberty*, 4 Dec. 2020, www.rferl.org/a/turkmenistan-quietly-removes-curbs-women-driver-s-licenses/30983967.html. Accessed 13 Dec. 2026.",
   "intext": "(\"Turkmenistan quietly removes curbs\")",
   "title": "Turkmenistan quietly removes curbs on women's driver's licenses",
   "authors": [],
@@ -2905,7 +2875,7 @@
     "sectionTitle": "Turkmenistan on one thread"
    }
   ],
-  "n": 64
+  "n": 63
  },
  {
   "id": "tm-loc-cs-16",
@@ -2933,11 +2903,11 @@
     "sectionTitle": "Schools, jobs and a hidden price"
    }
   ],
-  "n": 65
+  "n": 64
  },
  {
   "id": "tm-loc-cs-23",
-  "mla": "\"Turkmenistan: Labor (Economy chapter).\" *Kazakstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan: Country Studies*, Federal Research Division, Library of Congress, 1996, countrystudies.us/turkmenistan/23.htm. Accessed 13 Dec. 2026.",
+  "mla": "\"Turkmenistan: Labor (Economy Chapter).\" *Kazakstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan: Country Studies*, Federal Research Division, Library of Congress, 1996, countrystudies.us/turkmenistan/23.htm. Accessed 13 Dec. 2026.",
   "intext": "(\"Turkmenistan\")",
   "title": "Turkmenistan: Labor (Economy chapter)",
   "authors": [],
@@ -2975,7 +2945,7 @@
     "sectionTitle": "Work"
    }
   ],
-  "n": 66
+  "n": 65
  },
  {
   "id": "tm-ipu-mejlis",
@@ -3031,7 +3001,7 @@
     "sectionTitle": "Women in parliament"
    }
   ],
-  "n": 67
+  "n": 66
  },
  {
   "id": "tm-loc-cs-11",
@@ -3087,11 +3057,46 @@
     "sectionTitle": "Motherhood as state policy"
    }
   ],
+  "n": 67
+ },
+ {
+  "id": "tm-eurasianet-2022",
+  "mla": "\"Turkmenistan: Stand by Your Man.\" *Eurasianet*, 17 May 2022, eurasianet.org/turkmenistan-stand-by-your-man. Accessed 13 Dec. 2026.",
+  "intext": "(\"Turkmenistan\")",
+  "title": "Turkmenistan: Stand by your man",
+  "authors": [],
+  "org": "Eurasianet (Akhal-Teke: A Turkmenistan Bulletin)",
+  "publisher": "Eurasianet",
+  "date": "2022-05-17",
+  "year": 2022,
+  "type": "news",
+  "kind": "html",
+  "url": "https://eurasianet.org/turkmenistan-stand-by-your-man",
+  "archive_url": "https://web.archive.org/web/20261001075812/https://eurasianet.org/turkmenistan-stand-by-your-man",
+  "accessed": "2026-12-13",
+  "country": "tm",
+  "notes": "Weekly Turkmenistan briefing: 2022 women's conference, 2015 abortion limit, critique of 2019 survey data.",
+  "used_in": [
+   {
+    "page": "tm",
+    "path": "/turkmenistan",
+    "pageTitle": "Turkmenistan",
+    "section": "today",
+    "sectionTitle": "Rules no one writes down"
+   },
+   {
+    "page": "tm",
+    "path": "/turkmenistan",
+    "pageTitle": "Turkmenistan",
+    "section": "timeline",
+    "sectionTitle": "Turkmenistan on one thread"
+   }
+  ],
   "n": 68
  },
  {
   "id": "tm-amnesty-2018",
-  "mla": "*Turkmenistan: Submission to the United Nations Committee on the Elimination of Discrimination against Women, 70th Session*. Amnesty International, May 2018, www.amnesty.org/fr/wp-content/uploads/2021/05/EUR6184742018ENGLISH.pdf. Accessed 13 Dec. 2026.",
+  "mla": "*Turkmenistan: Submission to the United Nations Committee on the Elimination of Discrimination Against Women, 70th Session*. Amnesty International, May 2018, www.amnesty.org/fr/wp-content/uploads/2021/05/EUR6184742018ENGLISH.pdf. Accessed 13 Dec. 2026.",
   "intext": "(*Turkmenistan*)",
   "title": "Turkmenistan: Submission to the United Nations Committee on the Elimination of Discrimination against Women, 70th Session",
   "authors": [],
@@ -3146,34 +3151,6 @@
   "n": 69
  },
  {
-  "id": "tm-unfpa-survey-2022",
-  "mla": "UNFPA Turkmenistan. *Health and Status of a Woman in the Family in Turkmenistan: Snapshot of the Report on the Results of the National Sample Survey*. UNFPA, 25 Aug. 2022, turkmenistan.unfpa.org/sites/default/files/pub-pdf/snapshot_eng_22.08.2022_0.pdf. Accessed 13 Dec. 2026.",
-  "intext": "(UNFPA Turkmenistan)",
-  "title": "Health and Status of a Woman in the Family in Turkmenistan: Snapshot of the Report on the Results of the National Sample Survey",
-  "authors": [],
-  "org": "UNFPA Turkmenistan",
-  "publisher": "UNFPA",
-  "date": "2022-08-25",
-  "year": 2022,
-  "type": "intergovernmental report",
-  "kind": "pdf",
-  "url": "https://turkmenistan.unfpa.org/sites/default/files/pub-pdf/snapshot_eng_22.08.2022_0.pdf",
-  "archive_url": "https://web.archive.org/web/20240925101030/https://turkmenistan.unfpa.org/sites/default/files/pub-pdf/snapshot_eng_22.08.2022_0.pdf",
-  "accessed": "2026-12-13",
-  "country": "tm",
-  "notes": "Six-page summary of the first national survey on violence against women (fieldwork 2020, WHO methodology).",
-  "used_in": [
-   {
-    "page": "tm",
-    "path": "/turkmenistan",
-    "pageTitle": "Turkmenistan",
-    "section": "today",
-    "sectionTitle": "Rules no one writes down"
-   }
-  ],
-  "n": 70
- },
- {
   "id": "kg-un-quotas-2021",
   "mla": "United Nations in Kyrgyzstan. *Kyrgyz Republic: Special Measures to Ensure That Gender Quotas Bring More Women into Local Politics*. United Nations, 2 June 2021, kyrgyzstan.un.org/sites/default/files/2021-08/UN%20Brief_Special%20Measures%20to%20Ensure%20Gender%20Quotas%20Bring%20More%20Women%20into%20Local%20Politics.pdf. Accessed 13 Dec. 2026.",
   "intext": "(United Nations in Kyrgyzstan)",
@@ -3220,7 +3197,7 @@
     "sectionTitle": "Women in parliament"
    }
   ],
-  "n": 71
+  "n": 70
  },
  {
   "id": "kz-cedaw-co-2019",
@@ -3269,7 +3246,7 @@
     "sectionTitle": "Domestic violence laws"
    }
   ],
-  "n": 72
+  "n": 71
  },
  {
   "id": "kg-cedaw-co-2021",
@@ -3346,7 +3323,7 @@
     "sectionTitle": "Work"
    }
   ],
-  "n": 73
+  "n": 72
  },
  {
   "id": "tm-cedaw-co-2018",
@@ -3388,7 +3365,7 @@
     "sectionTitle": "Rules on dress"
    }
   ],
-  "n": 74
+  "n": 73
  },
  {
   "id": "uz-cedaw-co-2015",
@@ -3423,7 +3400,7 @@
     "sectionTitle": "Uzbekistan on one thread"
    }
   ],
-  "n": 75
+  "n": 74
  },
  {
   "id": "tj-cedaw-co-7",
@@ -3486,7 +3463,7 @@
     "sectionTitle": "Women in parliament"
    }
   ],
-  "n": 76
+  "n": 75
  },
  {
   "id": "kz-cedaw-co-2026",
@@ -3549,7 +3526,7 @@
     "sectionTitle": "Women in parliament"
    }
   ],
-  "n": 77
+  "n": 76
  },
  {
   "id": "tj-cedaw-co-2018",
@@ -3584,7 +3561,7 @@
     "sectionTitle": "Who works, who leaves"
    }
   ],
-  "n": 78
+  "n": 77
  },
  {
   "id": "tm-cedaw-co-2024",
@@ -3647,7 +3624,7 @@
     "sectionTitle": "Women in parliament"
    }
   ],
-  "n": 79
+  "n": 78
  },
  {
   "id": "uz-cedaw-co-2022",
@@ -3696,7 +3673,7 @@
     "sectionTitle": "Marriage age"
    }
   ],
-  "n": 80
+  "n": 79
  },
  {
   "id": "tm-cedaw-co-2012",
@@ -3745,7 +3722,7 @@
     "sectionTitle": "Marriage age"
    }
   ],
-  "n": 81
+  "n": 80
  },
  {
   "id": "kz-cedaw-cc-2001",
@@ -3780,7 +3757,7 @@
     "sectionTitle": "Seats and work"
    }
   ],
-  "n": 82
+  "n": 81
  },
  {
   "id": "kz-cedaw-sp-2000",
@@ -3850,7 +3827,7 @@
     "sectionTitle": "Work"
    }
   ],
-  "n": 83
+  "n": 82
  },
  {
   "id": "kg-cedaw-inquiry-2018",
@@ -3920,7 +3897,7 @@
     "sectionTitle": "Bride kidnapping"
    }
   ],
-  "n": 84
+  "n": 83
  },
  {
   "id": "uz-hrw-dv-dec2026",
@@ -3955,11 +3932,11 @@
     "sectionTitle": "Uzbekistan on one thread"
    }
   ],
-  "n": 85
+  "n": 84
  },
  {
   "id": "uz-amnesty-dv-2023",
-  "mla": "\"Uzbekistan: Parliament passes long-overdue legislation criminalizing domestic violence.\" *Amnesty International*, 6 Apr. 2023, www.amnesty.org/en/latest/news/2023/04/uzbekistan-parliament-passes-long-overdue-legislation-criminalizing-domestic-violence/. Accessed 13 Dec. 2026.",
+  "mla": "\"Uzbekistan: Parliament Passes Long-overdue Legislation Criminalizing Domestic Violence.\" *Amnesty International*, 6 Apr. 2023, www.amnesty.org/en/latest/news/2023/04/uzbekistan-parliament-passes-long-overdue-legislation-criminalizing-domestic-violence/. Accessed 13 Dec. 2026.",
   "intext": "(\"Uzbekistan\")",
   "title": "Uzbekistan: Parliament passes long-overdue legislation criminalizing domestic violence",
   "authors": [],
@@ -4011,7 +3988,7 @@
     "sectionTitle": "Domestic violence laws"
    }
   ],
-  "n": 86
+  "n": 85
  },
  {
   "id": "tj-amnesty-2009",
@@ -4053,11 +4030,11 @@
     "sectionTitle": "Waiting for a crime to be named"
    }
   ],
-  "n": 87
+  "n": 86
  },
  {
   "id": "kz-wilson-famine",
-  "mla": "Volkava, Elena. \"The Kazakh Famine of 1930-33 and the Politics of History in the Post-Soviet Space.\" *wilsoncenter.org*, Woodrow Wilson International Center for Scholars, 2 May 2012, www.wilsoncenter.org/publication/the-kazakh-famine-1930-33-and-the-politics-history-the-post-soviet-space. Accessed 13 Dec. 2026.",
+  "mla": "Volkava, Elena. \"The Kazakh Famine of 1930-33 and the Politics of History in the Post-Soviet Space.\" *Wilson Center*, 2 May 2012, www.wilsoncenter.org/publication/the-kazakh-famine-1930-33-and-the-politics-history-the-post-soviet-space. Accessed 13 Dec. 2026.",
   "intext": "(Volkava)",
   "title": "The Kazakh Famine of 1930-33 and the Politics of History in the Post-Soviet Space",
   "authors": [
@@ -4090,7 +4067,7 @@
     "sectionTitle": "Kazakhstan on one thread"
    }
   ],
-  "n": 88
+  "n": 87
  },
  {
   "id": "tj-hrw-wr2025",
@@ -4153,7 +4130,7 @@
     "sectionTitle": "Work"
    }
   ],
-  "n": 89
+  "n": 88
  },
  {
   "id": "tm-hrw-wr2025",
@@ -4181,7 +4158,7 @@
     "sectionTitle": "Rules no one writes down"
    }
   ],
-  "n": 90
+  "n": 89
  },
  {
   "id": "tm-hrw-wr2026",
@@ -4223,6 +4200,6 @@
     "sectionTitle": "Domestic violence laws"
    }
   ],
-  "n": 91
+  "n": 90
  }
 ]

@@ -38,7 +38,8 @@ export default function SourcesPage() {
               <ol className="credits__list">
                 {images.map((img) => (
                   <li key={img.id} id={`img-${img.id}`}>
-                    <p className="credits__title">{img.title}</p>
+                    <p className="credits__title">{img.caption}</p>
+                    <p className="meta">Original title: {img.title}</p>
                     <p className="meta">
                       {img.creator}
                       {img.date ? `, ${img.date}` : ""}. {img.credit_line}.{" "}

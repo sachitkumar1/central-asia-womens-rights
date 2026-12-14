@@ -171,8 +171,8 @@ for (const page of pages) {
       if (b.type === "quote") quoteEntry(b.quote);
       else if (b.type === "image") {
         const img = imageById.get(b.image);
-        body.push(p([t("Image: ", { bold: true }), t(`${img.title}. See Part 5.`)]));
-        md.push(`- **Image:** ${img.title}. See Part 5.`, "");
+        body.push(p([t("Image: ", { bold: true }), t(`${img.caption} See Part 5.`)]));
+        md.push(`- **Image:** ${img.caption} See Part 5.`, "");
       } else if (b.type === "chart") chartEntry(b);
       else if (b.type === "then-now") {
         claimEntry(b.then, `Then and now, "${b.theme}", ${b.thenLabel}`);
@@ -232,13 +232,14 @@ const imgSection = [h("5. Image credits", HeadingLevel.HEADING_1)];
 md.push("## 5. Image credits", "");
 images.forEach((img, i) => {
   const where = img.appears.map((a) => `${a.pageTitle === "Home" ? "Home page" : a.pageTitle}, ${a.sectionTitle}`).join("; ");
-  imgSection.push(p([t(`${i + 1}. ${img.title}`, { bold: true })], { spacing: { before: 160, after: 40 }, keepNext: true }));
+  imgSection.push(p([t(`${i + 1}. ${img.caption}`, { bold: true })], { spacing: { before: 160, after: 40 }, keepNext: true }));
+  imgSection.push(label("Original title", img.title));
   imgSection.push(label("Creator", `${img.creator}${img.date ? `, ${img.date}` : ""}`));
   imgSection.push(label("License", [t(`${img.license} `, { size: 19 }), link("license", img.license_url || img.source_page, 19)]));
   imgSection.push(label("Credit", img.credit_line));
   imgSection.push(label("Source page", [link(img.source_page, img.source_page, 17)]));
   imgSection.push(label("Used on", where));
-  md.push(`${i + 1}. **${img.title}**  `, `   Creator: ${img.creator}${img.date ? `, ${img.date}` : ""}. License: ${img.license} (${img.license_url || img.source_page}). Credit: ${img.credit_line}. Source page: <${img.source_page}>. Used on: ${where}.`, "");
+  md.push(`${i + 1}. **${img.caption}**  `, `   Original title: ${img.title}. Creator: ${img.creator}${img.date ? `, ${img.date}` : ""}. License: ${img.license} (${img.license_url || img.source_page}). Credit: ${img.credit_line}. Source page: <${img.source_page}>. Used on: ${where}.`, "");
 });
 
 // ---------------- 6. Notes ----------------

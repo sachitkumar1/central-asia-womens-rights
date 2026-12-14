@@ -22,16 +22,23 @@ const warn = [];
 
 // ---------- load research ----------
 const sources = new Map();
+const alias = new Map(); // duplicate source id -> canonical id
 const facts = new Map();
 const quotes = new Map();
 for (const f of readdirSync(NOTES).filter((f) => f.endsWith(".json") && f !== "images.json")) {
   const d = readJson(join(NOTES, f));
-  for (const s of d.sources ?? []) sources.set(s.id, { ...s, country: f.replace(".json", "") });
+  for (const s of d.sources ?? []) {
+    // Two research notes can save the same page under different ids: keep one entry per URL.
+    const dup = [...sources.values()].find((x) => x.url && x.url === s.url);
+    if (dup) alias.set(s.id, dup.id);
+    else sources.set(s.id, { ...s, country: f.replace(".json", "") });
+  }
   for (const x of d.facts ?? []) facts.set(x.id, x);
   for (const q of d.quotes ?? []) quotes.set(q.id, q);
 }
 const images = existsSync(join(NOTES, "images.json")) ? readJson(join(NOTES, "images.json")) : [];
 const imageById = new Map(images.map((i) => [i.id, i]));
+for (const x of [...facts.values(), ...quotes.values()]) if (alias.has(x.source_id)) x.source_id = alias.get(x.source_id);
 const overrides = existsSync(join(AUTH, "mla-overrides.json")) ? readJson(join(AUTH, "mla-overrides.json")) : {};
 
 // ---------- MLA ----------
@@ -76,13 +83,29 @@ const SITES = [
   [/ungeneva\.org/, "UN Geneva"],
   [/unfpa\.org/, "UNFPA"],
   [/osce\.org/, "OSCE"],
+  [/wilsoncenter\.org/, "Wilson Center"],
 ];
 function siteFor(url) {
   for (const [re, name] of SITES) if (re.test(url ?? "")) return name;
   return null;
 }
+/** MLA capitalizes titles in title case. Words already containing capitals (names, acronyms) are kept. */
+const SMALL = new Set(["a", "an", "the", "and", "but", "or", "for", "nor", "on", "at", "to", "by", "of", "in", "up", "as", "vs.", "via", "with", "from", "into"]);
+function titleCase(t) {
+  const words = t.split(" ");
+  return words
+    .map((w, i) => {
+      const bare = w.replace(/^[^A-Za-z]+/, "").toLowerCase();
+      const afterColon = i > 0 && /[:?!]$/.test(words[i - 1]);
+      if (i !== 0 && i !== words.length - 1 && !afterColon && SMALL.has(bare)) return w.toLowerCase();
+      if (/[A-Z0-9]/.test(w.slice(1)) || /^[A-Z]/.test(w)) return w;
+      return w.replace(/[a-z]/, (c) => c.toUpperCase());
+    })
+    .join(" ");
+}
 /** MLA title: inner double quotes become single quotes; the closing period goes inside them. */
 function quotedTitle(t) {
+  t = titleCase(t);
   // the first of each pair of double quotes becomes an opening single quote, the second a closing one
   let open = true;
   const x = t.replace(/[\u201c\u201d"]/g, () => ((open = !open) ? "\u2019" : "\u2018"));
@@ -112,12 +135,12 @@ function mla(s, accessed) {
     return `${quotedTitle(s.title)} *${name}*, ${[editor, "Federal Research Division, Library of Congress", mlaDate(s.date)].filter(Boolean).join(", ")}, ${url}${acc}`;
   }
   const site = siteFor(s.url);
-  const orgAuthor = !people && s.org && s.publisher && s.org !== s.publisher && s.org !== site ? s.org : "";
+  const orgAuthor = !people && s.org && s.publisher && s.org !== s.publisher && !(site && s.org.startsWith(site)) ? s.org : "";
   const author = people || orgAuthor;
   const head = author ? `${end(author)} ` : "";
   if (s.kind === "pdf" && s.type !== "journal article") {
     const pub = site ?? (s.publisher && s.publisher !== orgAuthor ? s.publisher : "");
-    return `${head}*${s.title}*. ${[pub, date].filter(Boolean).join(", ")}, ${url}${acc}`;
+    return `${head}*${titleCase(s.title)}*. ${[pub, date].filter(Boolean).join(", ")}, ${url}${acc}`;
   }
   if (s.type === "journal article") {
     const [name, rest] = splitContainer(s.container);
@@ -143,7 +166,8 @@ function authorKey(s) {
     return `${last(s.authors[0])} et al.`;
   }
   if (isUN(s)) return "UN CEDAW Committee";
-  if (s.org && s.publisher && s.org !== s.publisher && s.org !== siteFor(s.url)) return s.org;
+  const site = siteFor(s.url);
+  if (s.org && s.publisher && s.org !== s.publisher && !(site && s.org.startsWith(site))) return s.org;
   return null;
 }
 let collisions = new Set();
