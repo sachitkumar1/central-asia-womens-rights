@@ -68,20 +68,26 @@ export function ScrollFx() {
           const progress = section.querySelector<HTMLElement>("[data-progress]");
           if (!track) return;
           const distance = () => Math.max(0, track.scrollWidth - window.innerWidth + 80);
-          const tween = gsap.to(track, {
-            x: () => -distance(),
-            ease: "none",
+          // A pause before the track moves (time to read the first events), slower travel
+          // (about 1.8 px of scrolling per px of movement), and a short pause at the end.
+          const HOLD_START = 0.1;
+          const HOLD_END = 0.1;
+          const tween = gsap.timeline({
             scrollTrigger: {
               trigger: section,
               start: "top top",
-              end: () => `+=${distance()}`,
+              end: () => `+=${Math.round(distance() * 1.8 + window.innerHeight * 0.6)}`,
               pin: true,
-              scrub: 0.7,
+              scrub: 1.2,
               invalidateOnRefresh: true,
               anticipatePin: 1,
               onUpdate: (st) => progress && (progress.style.transform = `scaleX(${st.progress})`),
             },
           });
+          tween
+            .to({}, { duration: HOLD_START })
+            .to(track, { x: () => -distance(), ease: "none", duration: 1 })
+            .to({}, { duration: HOLD_END });
           return () => tween.kill();
         });
         root.querySelectorAll<HTMLElement>("[data-fx~='seam']").forEach((el) => {
