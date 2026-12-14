@@ -21,7 +21,6 @@ export default function ComparePage() {
       <header className="compare__head night" data-theme="night">
         <div className="wrap">
           <h1 className="h1">Compare the five</h1>
-          <p className="lede compare__lede">Choose an issue to see where each country stands, and what the sources say.</p>
         </div>
       </header>
       <div className="felt felt-grain compare__body" data-theme="felt">
